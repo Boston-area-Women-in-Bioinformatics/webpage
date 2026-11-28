@@ -165,7 +165,7 @@ If not already clear from context, ask which issue (e.g. by issue number) is bei
 
 ## Step 2 — Write or Revise Section Content
 
-Apply the conventions above to any section the user wants written or changed. Do not touch the three boilerplate closing sections (`Get Involved`, `Executive Board`, `Social Media`) unless the user explicitly mentions a Slack invite update or other adjustment to `Get Involved`/`Social Media`.
+Apply the conventions above to any section the user wants written or changed. Do not touch the four boilerplate closing sections (`Get Involved`, `Don't Lose Us in Spam`, `Executive Board`, `Social Media`) unless the user explicitly mentions a Slack invite update or other adjustment to `Get Involved`/`Social Media`.
 
 **Executive Board is special** — in `.mdx` issues (008+), it renders live via `<ExecutiveBoard />` (`~/components/newsletter/ExecutiveBoard.astro`), which sources the current board directly from `exec` in `src/config/components/team.js`. It never needs manual edits — a board change is fixed by updating `team.js`, not the newsletter. Never replace it with a static image, and never add `<ExecutiveBoard />` to a plain `.md` issue (component imports only work in `.mdx` — see the `add-newsletter` command for why). Older issues (001–007) are `.md` and still use the static image; leave them as-is unless asked to migrate one.
 
@@ -174,7 +174,7 @@ Apply the conventions above to any section the user wants written or changed. Do
 Before finalizing, confirm:
 
 - Every `##` heading has a matching TOC entry, and every TOC entry points to a heading that exists
-- The three boilerplate sections are present, in order, at the end of the file, and listed in the TOC (`Get Involved` and `Social Media` verbatim; `Executive Board` as the `import ExecutiveBoard ...` + `<ExecutiveBoard />` component usage for `.mdx` issues, or the static image for legacy `.md` issues)
+- The four boilerplate sections are present, in order, at the end of the file, and listed in the TOC (`Get Involved` as the `<CTABox>`, `Don't Lose Us in Spam` inside `<WebOnly>` with `webOnly: true` on its TOC entry, and `Social Media`, all verbatim from the `add-newsletter` command; `Executive Board` as the `import ExecutiveBoard ...` + `<ExecutiveBoard />` component usage for `.mdx` issues, or the static image for legacy `.md` issues)
 - Every internal `boston-wib.org` link has the correct `utm_campaign` for this issue
 
 ## Step 4 — Freeze the Executive Board Snapshot (`.mdx` issues only, final step before sending)
