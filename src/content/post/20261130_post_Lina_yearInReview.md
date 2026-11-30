@@ -42,6 +42,19 @@ This year we learned a lot together, and out loud. Beginners ran their first sin
 
 Some of my favorite moments weren't technical at all. Members brought their families to Family Day at Danehy Park, and kids at the Cambridge Science Carnival built DNA bracelets at our booth. At the [Return to Work Panel](/events/return-to-work-panel-2026), three women talked honestly about stepping away from their careers and coming back. Career pauses aren't career endings.
 
+## What was hard
+
+The hardest part of leading BWIB is also what makes it work: we're entirely volunteer-run. Every January, new volunteers join full of energy and ready to bring their A game, and over the year some of them drift away. That's natural. Jobs change, families grow, life happens. But it means we're always balancing ambition against burnout, and it's something we keep wrestling with.
+
+We're also hitting the growing pains of a young nonprofit. Too much of how BWIB runs lives in a few people's heads and inboxes. And we like to make decisions democratically, which is a strength, but with too many voices in the room, some decisions stall.
+
+So in 2027 we're changing a few things:
+
+- **Clearer commitments.** Every role will spell out what it asks of you, so you know what you're signing up for.
+- **Fewer things, done well.** We'd rather not bite off more than we can chew.
+- **Better tools.** We're investing in tools that take routine work off volunteers' plates, from event management to a shared password manager.
+- **Less reliance on any one person.** Clear owners for decisions, and know-how that's written down, so BWIB keeps running when someone steps back.
+
 ## Building something that lasts
 
 Behind the scenes, we put more structure behind how BWIB is run. Our Nominating & Governance Committee built our first formal election process. Thank you to Katie Hughes, Katie D'Aco, and Petra Palenikova. On December 15 we hold our first Annual Members' Meeting.
