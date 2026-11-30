@@ -18,8 +18,6 @@ metadata:
   description: 'A look back at 2026 at Boston Women in Bioinformatics: the moments that stood out, the theme that ran through the year, and the volunteers behind it all.'
 ---
 
-<!-- TODO (Lina): replace this opening with 2–3 sentences in your own voice: a favorite moment, or what this year felt like from the VP seat. -->
-
 Every December we try to stop and look at the year as a whole, not just the next event on the calendar. Looking back at 2026, one thing stands out: almost everything we did started as one volunteer saying "what if we tried this?"
 
 ## The thread that ran through the year
@@ -32,9 +30,13 @@ The Fall Fundraiser was also our largest fundraising effort to date, and for an 
 
 We couldn't have done it without our sponsors. Thank you to our gold sponsors [Diamond Age](https://diamondage.com/), [Seqera](https://seqera.io/), and [Zifo](https://zifo.com/), our silver sponsors [ZS](https://www.zs.com/) and [Benchling](https://www.benchling.com/), and everyone who bought a ticket, entered the raffle, or donated. Your support funds our programming year-round.
 
+## Finding each other
+
+The year kicked off in January with our [New Year, New Connections](/events/2026/20260115_event) social, and that momentum carried us through the spring. In June, our [speed networking session](/events/2026/20260604_event) at the Festival of Genomics brought a fun crowd together for one-on-one conversations. That same week, Liyang Diao brought career coach Joanna Ghayad back for [Take Up Space](/events/take-up-space-2026) at Northeastern, a workshop on building presence and confidence in high-stakes moments.
+
 ## Learning in public
 
-This year we learned a lot together, and out loud. Beginners ran their first single-cell analysis in our two-day workshop. A four-part series built intuition for how large language models actually work. At the [Lightning Talks](/blog/quicktake/lightning-talks-2026-reflection) with BCBB, the topics ranged from vaccines to aging biology. Our blog and podcast had their busiest year yet, from the nine-part [Biobank Intro Series](/series/biobank-intro-series) to ten episodes of [A Coffee with CompBio](/series/a-coffee-with-compbio).
+This year we learned a lot together, and out loud. Beginners ran their first single-cell analysis in our two-day workshop. A four-part series built intuition for how large language models actually work. At the [Lightning Talks](/blog/quicktake/lightning-talks-2026-reflection) we co-hosted with [Boston Computational Biology & Bioinformatics (BCBB)](https://www.meetup.com/boston-computational-biology-and-bioinformatics-meetup/), the topics ranged from vaccines to aging biology. Our blog and podcast had their busiest year yet, from the nine-part [Biobank Intro Series](/series/biobank-intro-series) to ten episodes of [A Coffee with CompBio](/series/a-coffee-with-compbio).
 
 ## Making room for the whole person
 
