@@ -106,6 +106,24 @@ All three live in `src/components/newsletter/` and use pastel tints (`bg-*-50` l
   />
   ```
 
+**Open roles / volunteer recruitment section:** render it with `<OpenRoles />` (`~/components/newsletter/OpenRoles.astro`) instead of one `###` section per committee with long bullet lists — readers skim a grid of committee cards rather than wading through every description. Pass `committees` as structured data: `name`, `href` (committee page, `utm_campaign=resource-page`), a one-sentence `pitch`, `roles` (`{ title, count?, detail?, lead? }` — keep `detail` to one short line; `lead: true` adds a "Lead" badge for co-chair seats), an optional `note`, and an optional `contact` (`{ label, href }`). A committee with more than 4 roles automatically spans the full width with a two-column role list. List committees with leadership openings first.
+
+```mdx
+import OpenRoles from '~/components/newsletter/OpenRoles.astro';
+
+<OpenRoles
+  committees={[
+    {
+      name: 'Podcast',
+      href: 'https://boston-wib.org/about/committees/podcast?utm_source=newsletter&utm_medium=email&utm_campaign=resource-page',
+      pitch: 'Produce Coffee with CompBio.',
+      roles: [{ title: 'Co-chairs', count: '2', lead: true }, { title: 'Production Manager', detail: 'Edit and publish episodes.' }],
+      contact: { label: 'Email the co-chairs', href: 'mailto:podcast@boston-wib.org' },
+    },
+  ]}
+/>
+```
+
 **Blog Bytes section (`## Blog Bytes`):** (also used for the Women+ Leader Spotlight intro, with `emailImageWidth={200}` for the square headshot) render each post as a `<BlogCard />` (`~/components/newsletter/BlogCard.astro`), not a hand-written image + text flex block with a separate button below it. The card replaces the per-post `###` heading (its title is rendered as an `<h3>` inside the card). Cover image on the left (on top on mobile) is cropped with `object-cover` to the card's height, so a short blurb doesn't leave empty space beside a small image. `eyebrow` (optional) is the series/category line, e.g. `'Beyond the Pipeline · Part 1'`. `html` is a template-literal string (same reasoning as `HighlightBox`). Posts in a series with its own campaign use that campaign's `utm_campaign` (e.g. `beyond-the-pipeline`, `women-leader-spotlight`) instead of `newsletter-NNN`.
 
 ```mdx

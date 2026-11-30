@@ -1,0 +1,109 @@
+---
+// Scannable "open volunteer roles" grid for a newsletter issue: one card per
+// committee with a one-line pitch, a short role list, and a contact link, so
+// readers can skim every opening without wading through long per-committee
+// sections. Passed as structured props (not JSX children) for the same reason
+// as HighlightBox. Roles with `lead: true` get a "Lead" badge; a committee
+// with more than 4 roles spans the full grid width with a two-column role list. On the newsletter
+// email route it renders stacked inline-styled tables instead (see
+// src/utils/newsletterEmail.ts).
+import { EMAIL, isNewsletterEmailRender } from '~/utils/newsletterEmail';
+
+export interface Props {
+  committees: Array<{
+    name: string;
+    href: string;
+    pitch: string;
+    roles: Array<{ title: string; count?: string; detail?: string; lead?: boolean }>;
+    note?: string;
+    contact?: { label: string; href: string };
+  }>;
+}
+
+const { committees } = Astro.props;
+const isEmail = isNewsletterEmailRender(Astro.url);
+---
+
+{
+  isEmail ? (
+    committees.map((c) => (
+      <table
+        role="presentation"
+        width="100%"
+        cellpadding="0"
+        cellspacing="0"
+        border="0"
+        style={`border-collapse:collapse;background-color:${EMAIL.slate50};border-left:4px solid ${EMAIL.primary};margin:16px 0;`}
+      >
+        <tr>
+          <td style={`padding:16px 20px;font-family:${EMAIL.font};font-size:16px;line-height:1.5;color:${EMAIL.text};`}>
+            <p style={`margin:0 0 4px 0;font-size:20px;font-weight:700;`}>
+              <a href={c.href} style={`color:${EMAIL.heading};text-decoration:none;`}>
+                {c.name}
+              </a>
+            </p>
+            <p style={`margin:0 0 12px 0;color:${EMAIL.muted};`}>{c.pitch}</p>
+            {c.roles.map((r) => (
+              <p style="margin:0 0 8px 0;">
+                <strong>{r.title}</strong>
+                {r.count && <span style={`color:${EMAIL.muted};`}> ({r.count})</span>}
+                {r.lead && <span style={`color:${EMAIL.accentWarm};font-weight:600;font-size:13px;`}> LEAD</span>}
+                {r.detail && <span>: {r.detail}</span>}
+              </p>
+            ))}
+            {c.note && <p style={`margin:12px 0 0 0;font-size:14px;color:${EMAIL.muted};`}>{c.note}</p>}
+            {c.contact && (
+              <p style="margin:12px 0 0 0;">
+                <a href={c.contact.href} style={`color:${EMAIL.primary};font-weight:600;`}>
+                  {c.contact.label}
+                </a>
+              </p>
+            )}
+          </td>
+        </tr>
+      </table>
+    ))
+  ) : (
+    <div class="not-prose my-6 grid gap-4 md:grid-cols-2">
+      {committees.map((c) => (
+        <div
+          class={`flex flex-col rounded-lg border border-gray-200 border-t-4 border-t-primary bg-white p-5 dark:border-slate-700 dark:border-t-blue-300 dark:bg-slate-800 ${c.roles.length > 4 ? 'md:col-span-2' : ''}`}
+        >
+          <h3 class="m-0 text-xl font-bold">
+            <a href={c.href} class="text-slate-900 hover:underline dark:text-slate-100">
+              {c.name}
+            </a>
+          </h3>
+          <p class="mb-4 mt-1 text-base leading-snug text-slate-600 dark:text-slate-300">{c.pitch}</p>
+          <ul
+            class={`m-0 grid list-none gap-x-6 gap-y-3 p-0 text-base text-slate-800 dark:text-slate-200 ${c.roles.length > 4 ? 'sm:grid-cols-2' : ''}`}
+          >
+            {c.roles.map((r) => (
+              <li>
+                <span class="font-semibold">{r.title}</span>
+                {r.count && <span class="text-slate-500 dark:text-slate-400"> ({r.count})</span>}
+                {r.lead && (
+                  <span class="ml-1 rounded-full bg-orange-50 px-2 py-0.5 align-middle text-xs font-semibold uppercase text-accent-warm dark:bg-orange-900/30 dark:text-orange-300">
+                    Lead
+                  </span>
+                )}
+                {r.detail && (
+                  <span class="block text-sm leading-snug text-slate-600 dark:text-slate-300">{r.detail}</span>
+                )}
+              </li>
+            ))}
+          </ul>
+          {c.note && <p class="mb-0 mt-3 text-sm italic text-slate-500 dark:text-slate-400">{c.note}</p>}
+          {c.contact && (
+            <a
+              href={c.contact.href}
+              class="mt-auto pt-4 text-md font-semibold text-primary hover:underline dark:text-blue-300"
+            >
+              {c.contact.label} →
+            </a>
+          )}
+        </div>
+      ))}
+    </div>
+  )
+}
