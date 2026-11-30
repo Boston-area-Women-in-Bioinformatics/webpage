@@ -3,10 +3,10 @@
 // committee with a one-line pitch, a short role list, and a contact link, so
 // readers can skim every opening without wading through long per-committee
 // sections. Passed as structured props (not JSX children) for the same reason
-// as HighlightBox. Roles with `lead: true` get a "Lead" badge; a committee
-// with more than 4 roles spans the full grid width with a two-column role list. On the newsletter
-// email route it renders stacked inline-styled tables instead (see
-// src/utils/newsletterEmail.ts).
+// as HighlightBox. Roles with `lead: true` get a "Lead" badge and `time` shows
+// a rough time-commitment tag; a committee with more than 4 roles spans the
+// full grid width with a two-column role list. On the newsletter email route it
+// renders stacked inline-styled tables instead (see src/utils/newsletterEmail.ts).
 import { EMAIL, isNewsletterEmailRender } from '~/utils/newsletterEmail';
 
 export interface Props {
@@ -14,7 +14,7 @@ export interface Props {
     name: string;
     href: string;
     pitch: string;
-    roles: Array<{ title: string; count?: string; detail?: string; lead?: boolean }>;
+    roles: Array<{ title: string; count?: string; detail?: string; lead?: boolean; time?: string }>;
     note?: string;
     contact?: { label: string; href: string };
   }>;
@@ -48,6 +48,7 @@ const isEmail = isNewsletterEmailRender(Astro.url);
                 <strong>{r.title}</strong>
                 {r.count && <span style={`color:${EMAIL.muted};`}> ({r.count})</span>}
                 {r.lead && <span style={`color:${EMAIL.accentWarm};font-weight:600;font-size:13px;`}> LEAD</span>}
+                {r.time && <span style={`color:${EMAIL.muted};font-size:14px;`}> · {r.time}</span>}
                 {r.detail && <span>: {r.detail}</span>}
               </p>
             ))}
@@ -85,6 +86,11 @@ const isEmail = isNewsletterEmailRender(Astro.url);
                 {r.lead && (
                   <span class="ml-1 rounded-full bg-orange-50 px-2 py-0.5 align-middle text-xs font-semibold uppercase text-accent-warm dark:bg-orange-900/30 dark:text-orange-300">
                     Lead
+                  </span>
+                )}
+                {r.time && (
+                  <span class="ml-1 whitespace-nowrap rounded-full bg-blue-50 px-2 py-0.5 align-middle text-xs font-medium text-primary dark:bg-blue-900/30 dark:text-blue-200">
+                    {r.time}
                   </span>
                 )}
                 {r.detail && (
