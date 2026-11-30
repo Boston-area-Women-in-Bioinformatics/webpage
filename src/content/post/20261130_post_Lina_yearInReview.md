@@ -42,9 +42,9 @@ This year we learned a lot together, and out loud. Beginners ran their first sin
 
 Some of my favorite moments weren't technical at all. Members brought their families to Family Day at Danehy Park, and kids at the Cambridge Science Carnival built DNA bracelets at our booth. At the [Return to Work Panel](/events/return-to-work-panel-2026), three women talked honestly about stepping away from their careers and coming back. Career pauses aren't career endings.
 
-## What was hard
+## Challenges
 
-The hardest part of leading BWIB is also what makes it work: we're entirely volunteer-run. Every January, new volunteers join full of energy and ready to bring their A game, and over the year some of them drift away. That's natural. Jobs change, families grow, life happens. But it means we're always balancing everything we want to do for women in our field against the hours our volunteers actually have, and it's something we keep wrestling with.
+The challenge of leading BWIB is also what makes it special and quite literally operate: we're entirely volunteer-run. Every January, new volunteers join full of energy and ready to bring their A game, and over the year some of them drift away. That's natural, life happens. But it means we're always balancing everything we want to do for women in our field against the hours our volunteers actually have, and it's something we keep wrestling with.
 
 We're also hitting the growing pains of a young nonprofit. Too much of how BWIB runs lives in a few people's heads and inboxes. And we like to make decisions democratically, which is a strength, but with too many voices in the room, some decisions stall.
 
