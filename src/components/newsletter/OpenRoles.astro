@@ -5,7 +5,8 @@
 // sections. Passed as structured props (not JSX children) for the same reason
 // as HighlightBox. Roles with `lead: true` get a "Lead" badge and `time` shows
 // a rough time-commitment tag; a committee with more than 4 roles spans the
-// full grid width with a two-column role list. On the newsletter email route it
+// full grid width with a two-column role list, and a half-width card left
+// alone in its row stretches to fill it. On the newsletter email route it
 // renders stacked inline-styled tables instead (see src/utils/newsletterEmail.ts).
 import { EMAIL, isNewsletterEmailRender } from '~/utils/newsletterEmail';
 
@@ -22,6 +23,21 @@ export interface Props {
 
 const { committees } = Astro.props;
 const isEmail = isNewsletterEmailRender(Astro.url);
+
+// Which cards span both grid columns: committees with more than 4 roles, plus
+// any half-width card that would otherwise sit alone in its row (before a
+// full-width card, or last), so the two-column grid never leaves an empty gap.
+const fullWidth = committees.map((c) => c.roles.length > 4);
+let unpaired = -1;
+fullWidth.forEach((wide, i) => {
+  if (wide) {
+    if (unpaired >= 0) fullWidth[unpaired] = true;
+    unpaired = -1;
+  } else {
+    unpaired = unpaired >= 0 ? -1 : i;
+  }
+});
+if (unpaired >= 0) fullWidth[unpaired] = true;
 ---
 
 {
@@ -66,9 +82,9 @@ const isEmail = isNewsletterEmailRender(Astro.url);
     ))
   ) : (
     <div class="not-prose my-6 grid gap-4 md:grid-cols-2">
-      {committees.map((c) => (
+      {committees.map((c, i) => (
         <div
-          class={`flex flex-col rounded-lg border border-gray-200 border-t-4 border-t-primary bg-white p-5 dark:border-slate-700 dark:border-t-blue-300 dark:bg-slate-800 ${c.roles.length > 4 ? 'md:col-span-2' : ''}`}
+          class={`flex flex-col rounded-lg border border-gray-200 border-t-4 border-t-primary bg-white p-5 dark:border-slate-700 dark:border-t-blue-300 dark:bg-slate-800 ${fullWidth[i] ? 'md:col-span-2' : ''}`}
         >
           <h3 class="m-0 text-xl font-bold">
             <a href={c.href} class="text-slate-900 hover:underline dark:text-slate-100">
