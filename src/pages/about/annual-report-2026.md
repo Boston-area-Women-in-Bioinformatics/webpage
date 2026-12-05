@@ -274,7 +274,7 @@ The Advocacy Committee surveys the bioinformatics landscape to identify systemic
 
 ## Sponsorship Committee
 
-<span class="text-purple-700 dark:text-purple-300">Emily Brodd and Prisni Rath (co-chairs), Lina Faller, Liyang Diao</span>
+<span class="text-purple-700 dark:text-purple-300">Emily Brodd and Prisni Rath (co-chairs), Liyang Diao</span>
 
 ### Mission
 
