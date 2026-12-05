@@ -17,6 +17,9 @@ the December 2026 newsletter draft. Each chair should check their section and re
     <a href="#presidents-message" class="block text-lg font-semibold text-purple-900 dark:text-purple-200 hover:text-pink-700 dark:hover:text-pink-300 transition-colors duration-200 pl-4 border-l-4 border-transparent hover:border-pink-500 py-1">
       President's Message
     </a>
+    <a href="#2026-at-a-glance" class="block text-lg font-semibold text-purple-900 dark:text-purple-200 hover:text-pink-700 dark:hover:text-pink-300 transition-colors duration-200 pl-4 border-l-4 border-transparent hover:border-pink-500 py-1">
+      2026 at a Glance
+    </a>
     <a href="#events-committee" class="block text-lg font-semibold text-purple-900 dark:text-purple-200 hover:text-pink-700 dark:hover:text-pink-300 transition-colors duration-200 pl-4 border-l-4 border-transparent hover:border-pink-500 py-1">
       Events Committee
     </a>
@@ -70,6 +73,39 @@ Lina Faller, Vice President, Boston Women in Bioinformatics
 
 ---
 
+## 2026 at a Glance
+
+<!-- Numbers from Samantha Klasfeld's committee submission form (Dec 3, 2026). Sources: BWIB events list (Jan 15 to Dec 4), Lu.ma export (Nov 30), Slack analytics (Jan 1 to Nov 30), Google Group members (Nov), Google Analytics (Jan 1 to Dec 1; 2025: Jan 30 to Dec 30), LinkedIn page analytics (Jan 1 to Nov 30). Refresh before publishing. -->
+
+<div class="not-prose grid grid-cols-2 sm:grid-cols-3 gap-4 my-8">
+  <div class="rounded-lg border-2 border-purple-200 dark:border-purple-700 bg-gradient-to-br from-purple-50 to-pink-50 dark:from-slate-800 dark:to-slate-700 p-4 text-center">
+    <div class="text-3xl font-bold text-purple-900 dark:text-purple-200">26</div>
+    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">events, with something every month</div>
+  </div>
+  <div class="rounded-lg border-2 border-purple-200 dark:border-purple-700 bg-gradient-to-br from-purple-50 to-pink-50 dark:from-slate-800 dark:to-slate-700 p-4 text-center">
+    <div class="text-3xl font-bold text-purple-900 dark:text-purple-200">1,010</div>
+    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">people on our Lu.ma calendar, 567 of them new this year</div>
+  </div>
+  <div class="rounded-lg border-2 border-purple-200 dark:border-purple-700 bg-gradient-to-br from-purple-50 to-pink-50 dark:from-slate-800 dark:to-slate-700 p-4 text-center">
+    <div class="text-3xl font-bold text-purple-900 dark:text-purple-200">597</div>
+    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">Slack members, up from 398 in January</div>
+  </div>
+  <div class="rounded-lg border-2 border-purple-200 dark:border-purple-700 bg-gradient-to-br from-purple-50 to-pink-50 dark:from-slate-800 dark:to-slate-700 p-4 text-center">
+    <div class="text-3xl font-bold text-purple-900 dark:text-purple-200">845</div>
+    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">newsletter subscribers</div>
+  </div>
+  <div class="rounded-lg border-2 border-purple-200 dark:border-purple-700 bg-gradient-to-br from-purple-50 to-pink-50 dark:from-slate-800 dark:to-slate-700 p-4 text-center">
+    <div class="text-3xl font-bold text-purple-900 dark:text-purple-200">11,875</div>
+    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">website visitors (2025: 1,643)</div>
+  </div>
+  <div class="rounded-lg border-2 border-purple-200 dark:border-purple-700 bg-gradient-to-br from-purple-50 to-pink-50 dark:from-slate-800 dark:to-slate-700 p-4 text-center">
+    <div class="text-3xl font-bold text-purple-900 dark:text-purple-200">1,410</div>
+    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">new LinkedIn followers</div>
+  </div>
+</div>
+
+---
+
 ## Events Committee
 
 <span class="text-purple-700 dark:text-purple-300">Diveena Becker and Liyang Diao (co-chairs), Shayna Stein, Ozge Tasdemir Yilmaz, Lakshmi Kuttippurathu, Samantha Klasfeld</span>
@@ -88,6 +124,18 @@ The Events Committee creates diverse programming focused on professional develop
 - **Community Building**: New Year, New Connections social (January), 6 Byte and Bite lunches with a seventh at the Women's HealthX Conference (December 4), Bits & Brews (April), Festival of Genomics speed networking (June), Family Day at Danehy Park (August), and the Invisible Women book club (August)
 - **Fall Fundraiser**: _The Data, Tech, and Opportunities Driving a New Era of Women's Health_ (October 1), with a keynote by Dr. Kelle Moley of Eli Lilly and a panel on women's health data
 - **Outreach**: DNA by Design booth at the Cambridge Science Carnival (October)
+
+<!-- TODO (Events chairs): the chart counts 26 events from Jan 15 to Dec 4, including the Women's HealthX Byte and Bite. The bullet above says 25. Pick one number and use it in both places (and in the President's Message). -->
+
+<figure class="not-prose my-8">
+  <img src="/annual-report/2026/events-by-month.png" alt="Stacked bars of BWIB events by month and type, 26 in total, peaking at 6 in October" loading="lazy" class="w-full rounded-lg bg-white p-3 border border-gray-200 dark:border-slate-600" />
+  <figcaption class="mt-2 text-sm text-gray-500 dark:text-slate-400">Chart: Samantha Klasfeld</figcaption>
+</figure>
+
+<figure class="not-prose my-8">
+  <img src="/annual-report/2026/events-first-time-registrants.png" alt="Bars: 84% of New Year social and 48% of Fall Fundraiser registrants were attending their first BWIB event" loading="lazy" class="w-full rounded-lg bg-white p-3 border border-gray-200 dark:border-slate-600" />
+  <figcaption class="mt-2 text-sm text-gray-500 dark:text-slate-400">Chart: Samantha Klasfeld</figcaption>
+</figure>
 
 **What attendees said**
 
@@ -131,6 +179,16 @@ The Communications Committee keeps members informed across social media, the new
 **Website**
 
 - Published the survey results dashboard (June)
+
+<figure class="not-prose my-8">
+  <img src="/annual-report/2026/slack-growth.png" alt="Line chart: Slack members grew from 398 to 597 in 2026, and monthly active people from 118 to 167" loading="lazy" class="w-full rounded-lg bg-white p-3 border border-gray-200 dark:border-slate-600" />
+  <figcaption class="mt-2 text-sm text-gray-500 dark:text-slate-400">Chart: Samantha Klasfeld</figcaption>
+</figure>
+
+<figure class="not-prose my-8">
+  <img src="/annual-report/2026/website-traffic-newsletter-days.png" alt="Line chart of daily website visitors in 2026, with the biggest spikes on newsletter send days" loading="lazy" class="w-full rounded-lg bg-white p-3 border border-gray-200 dark:border-slate-600" />
+  <figcaption class="mt-2 text-sm text-gray-500 dark:text-slate-400">Chart: Samantha Klasfeld</figcaption>
+</figure>
 
 <!-- TODO (Communications chairs): add social media and Google Analytics numbers, new contributors, and other website work. -->
 
@@ -179,6 +237,7 @@ The Advocacy Committee surveys the bioinformatics landscape to identify systemic
 ### 2026 Accomplishments
 
 <!-- TODO (Advocacy co-chairs): scholarships, panels, resource dashboard, survey work. -->
+<!-- TODO (Lina/Sammy): once the co-chairs send 2–3 numbers, add a small row of stat tiles here (same style as 2026 at a Glance). -->
 
 ### Impact
 
@@ -201,6 +260,7 @@ The Advocacy Committee surveys the bioinformatics landscape to identify systemic
 ### 2026 Accomplishments
 
 <!-- TODO (Career Mentorship co-chairs): the mentorship program launched in January 2026. Add the number of pairs, how it went, and what you learned. -->
+<!-- TODO (Lina/Sammy): once Peili confirms, add a small row of stat tiles here (same style as 2026 at a Glance), e.g. mentor-mentee pairs in the first cohort and Leader Spotlights published. -->
 
 ### Impact
 
@@ -232,6 +292,7 @@ The Sponsorship Committee builds partnerships with companies and institutions ac
 - **Bronze ($500):** Sprout Informatics, Brandeis University, BioTeam, Boston University
 
 <!-- TODO (Diveena): confirm the $10,000 total against the treasurer's report before publishing. -->
+<!-- TODO (Sponsorship chart): Sammy's sponsorship-by-tier chart shows $9,500 from 8 Fall Fundraiser sponsors, while this section says $10,000 from 9. Add the chart once the total is reconciled. -->
 
 ### Impact
 
