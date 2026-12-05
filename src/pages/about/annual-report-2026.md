@@ -104,6 +104,11 @@ Lina Faller, Vice President, Boston Women in Bioinformatics
   </div>
 </div>
 
+<figure class="not-prose my-8">
+  <img src="/annual-report/2026/timeline-2026.jpg" alt="Watercolor timeline of all 26 BWIB events in 2026, from the New Year Social in January to Byte and Bite at Women's HealthX in December, colored by month and by event type" loading="lazy" class="w-full rounded-lg border border-gray-200 dark:border-slate-600" />
+  <figcaption class="mt-2 text-sm text-gray-500 dark:text-slate-400">Every BWIB event in 2026. Illustration: Lina Faller</figcaption>
+</figure>
+
 ---
 
 ## Events Committee
