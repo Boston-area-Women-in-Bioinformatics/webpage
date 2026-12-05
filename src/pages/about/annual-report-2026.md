@@ -139,10 +139,10 @@ The Events Committee creates diverse programming focused on professional develop
 
 **What attendees said**
 
-- "This was my first women in bioinformatics event and I was so impressed. I met so many interesting and talented women, and I feel so inspired!" (Women's Health panel)
-- "It was reassuring and validating. I appreciate them sharing their personal journeys and resources to navigate this limbo." (Return to Work Panel)
-- "It was a cozy and friendly gathering, fantastic for networking, making friends, and sharing experiences." (Byte and Bite lunch)
-- "Great vibe, great talks!" (BWIB x BCBB Lightning Talks)
+- "This was my first women in bioinformatics event and I was so impressed. I met so many interesting and talented women, and I feel so inspired!" ([Fall Fundraiser: Women's Health panel](https://luma.com/event/evt-Fu54jD1N4eMuW2G))
+- "It was reassuring and validating. I appreciate them sharing their personal journeys and resources to navigate this limbo." ([Return to Work Panel](https://luma.com/event/evt-ew18gzfxOFB5XSS))
+- "It was a cozy and friendly gathering, fantastic for networking, making friends, and sharing experiences." ([Byte and Bite lunch, May](https://luma.com/event/evt-5AxLKBFvAhgltvJ))
+- "Great vibe, great talks!" ([BWIB x BCBB Lightning Talks](https://luma.com/event/evt-I7FVRUTQO6Jb0zf))
 
 <!-- TODO (Events chairs): add registrations + rough attendance for the key events (Fall Fundraiser, Festival of Genomics, Lightning Talks, Women's Health panel, Return to Work panel, New Year social), and any operational changes. -->
 
