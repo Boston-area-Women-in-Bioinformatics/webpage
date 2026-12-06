@@ -217,7 +217,7 @@ The Communications Committee keeps members informed across social media, the new
 
 ### 2026 Accomplishments
 
-- Released 10 episodes of _A Coffee with CompBio_, covering topics including New Year resolutions, hacking your way into computational biology, Claude Code for bioinformatics, neurodiversity in bioinformatics, academia versus industry, networking, and the data gap in women's health
+- Released 10 episodes of _A Coffee with CompBio_, 474 minutes (almost 8 hours) of listening, covering topics including New Year resolutions, hacking your way into computational biology, Claude Code for bioinformatics, neurodiversity in bioinformatics, academia versus industry, networking, and the data gap in women's health
 
 <!-- TODO (Podcast chair): add listener numbers and guests. -->
 
