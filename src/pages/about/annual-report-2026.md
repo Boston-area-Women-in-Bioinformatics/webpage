@@ -78,28 +78,28 @@ Lina Faller, Vice President, Boston Women in Bioinformatics
 <!-- Numbers from Samantha Klasfeld's committee submission form (Dec 3, 2026). Sources: BWIB events list (Jan 15 to Dec 4), Lu.ma export (Nov 30), Slack analytics (Jan 1 to Nov 30), Google Group members (Nov), Google Analytics (Jan 1 to Dec 1; 2025: Jan 30 to Dec 30), LinkedIn page analytics (Jan 1 to Nov 30). Refresh before publishing. -->
 
 <div class="not-prose grid grid-cols-2 sm:grid-cols-3 gap-4 my-8">
-  <div class="rounded-lg border-2 border-purple-200 dark:border-purple-700 bg-gradient-to-br from-purple-50 to-pink-50 dark:from-slate-800 dark:to-slate-700 p-4 text-center">
-    <div class="text-3xl font-bold text-purple-900 dark:text-purple-200">26</div>
+  <div class="rounded-lg border-2 border-blue-500 dark:border-blue-400 bg-blue-50 dark:bg-gray-800 p-4 text-center">
+    <div class="text-3xl font-bold text-blue-600 dark:text-blue-400">26</div>
     <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">events, with something every month</div>
   </div>
-  <div class="rounded-lg border-2 border-purple-200 dark:border-purple-700 bg-gradient-to-br from-purple-50 to-pink-50 dark:from-slate-800 dark:to-slate-700 p-4 text-center">
-    <div class="text-3xl font-bold text-purple-900 dark:text-purple-200">1,010</div>
+  <div class="rounded-lg border-2 border-green-500 dark:border-green-400 bg-green-50 dark:bg-gray-800 p-4 text-center">
+    <div class="text-3xl font-bold text-green-600 dark:text-green-400">1,010</div>
     <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">people on our Lu.ma calendar, 567 of them new this year</div>
   </div>
-  <div class="rounded-lg border-2 border-purple-200 dark:border-purple-700 bg-gradient-to-br from-purple-50 to-pink-50 dark:from-slate-800 dark:to-slate-700 p-4 text-center">
-    <div class="text-3xl font-bold text-purple-900 dark:text-purple-200">597</div>
+  <div class="rounded-lg border-2 border-purple-500 dark:border-purple-400 bg-purple-50 dark:bg-gray-800 p-4 text-center">
+    <div class="text-3xl font-bold text-purple-600 dark:text-purple-400">597</div>
     <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">Slack members, up from 398 in January</div>
   </div>
-  <div class="rounded-lg border-2 border-purple-200 dark:border-purple-700 bg-gradient-to-br from-purple-50 to-pink-50 dark:from-slate-800 dark:to-slate-700 p-4 text-center">
-    <div class="text-3xl font-bold text-purple-900 dark:text-purple-200">845</div>
+  <div class="rounded-lg border-2 border-pink-500 dark:border-pink-400 bg-pink-50 dark:bg-gray-800 p-4 text-center">
+    <div class="text-3xl font-bold text-pink-600 dark:text-pink-400">845</div>
     <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">newsletter subscribers</div>
   </div>
-  <div class="rounded-lg border-2 border-purple-200 dark:border-purple-700 bg-gradient-to-br from-purple-50 to-pink-50 dark:from-slate-800 dark:to-slate-700 p-4 text-center">
-    <div class="text-3xl font-bold text-purple-900 dark:text-purple-200">11,875</div>
+  <div class="rounded-lg border-2 border-orange-500 dark:border-orange-400 bg-orange-50 dark:bg-gray-800 p-4 text-center">
+    <div class="text-3xl font-bold text-orange-600 dark:text-orange-400">11,875</div>
     <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">website visitors (2025: 1,643)</div>
   </div>
-  <div class="rounded-lg border-2 border-purple-200 dark:border-purple-700 bg-gradient-to-br from-purple-50 to-pink-50 dark:from-slate-800 dark:to-slate-700 p-4 text-center">
-    <div class="text-3xl font-bold text-purple-900 dark:text-purple-200">1,410</div>
+  <div class="rounded-lg border-2 border-teal-500 dark:border-teal-400 bg-teal-50 dark:bg-gray-800 p-4 text-center">
+    <div class="text-3xl font-bold text-teal-600 dark:text-teal-400">1,410</div>
     <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">new LinkedIn followers</div>
   </div>
 </div>
