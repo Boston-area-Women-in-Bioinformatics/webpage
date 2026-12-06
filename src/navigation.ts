@@ -23,16 +23,20 @@ export const headerData = {
           href: getPermalink('/about'),
         },
         {
-          text: '2025 Annual Report',
-          href: getPermalink('/about/annual-report-2025'),
-        },
-        {
           text: 'Committees',
           href: getPermalink('/about/committees'),
         },
         {
           text: 'FAQ',
           href: getPermalink('/about/faq'),
+        },
+        {
+          text: '2026 Annual Report',
+          href: getPermalink('/about/annual-report-2026'),
+        },
+        {
+          text: '2025 Annual Report',
+          href: getPermalink('/about/annual-report-2025'),
         },
       ],
     },
