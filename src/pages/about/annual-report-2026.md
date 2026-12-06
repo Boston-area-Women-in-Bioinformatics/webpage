@@ -53,7 +53,7 @@ the December 2026 newsletter draft. Each chair should check their section and re
 
 As we close 2026, we want to thank the volunteers, sponsors, speakers, partners, and members who made this year possible. Every event, post, and episode below started with someone giving their time.
 
-This year we hosted or co-hosted 25 events and shared 20 more from partner organizations. Our Fall Fundraiser brought the community together around the data gap in women's health, a theme that ran through the whole year, from our book club to our blog to the podcast.
+This year we hosted or co-hosted 26 events and shared 20 more from partner organizations. Our Fall Fundraiser brought the community together around the data gap in women's health, a theme that ran through the whole year, from our book club to our blog to the podcast.
 
 Last year we said we were developing a field status survey. In June we published [the results](/resources/survey-results), giving the community a data-driven look at our own field.
 
@@ -123,7 +123,7 @@ The Events Committee creates diverse programming focused on professional develop
 
 **Event Portfolio & Reach**
 
-- Hosted or co-hosted 25 events (counting each session of the LLM Literacy series), and shared 20 partner events with the community
+- Hosted or co-hosted 26 events (counting each session of the LLM Literacy series), and shared 20 partner events with the community
 - **Professional Development**: Networking Without the Ick (April), Take Up Space with Joanna Ghayad (June), Return to Work Panel (October), and Ask Us Anything with the Sprout Informatics co-founders (November)
 - **Technical Skill-Building**: AI-Assisted Coding (January), nf-core Hackathon Boston site (March), Single Cell Basics two-day scRNA-seq workshop sponsored by Sprout Informatics (April), BWIB x BCBB Lightning Talks sponsored by Seqera (June), and the four-part LLM Literacy for Computational Scientists series (September–October)
 - **Community Building**: New Year, New Connections social (January), 6 Byte and Bite lunches with a seventh at the Women's HealthX Conference (December 4), Bits & Brews (April), Festival of Genomics speed networking (June), Family Day at Danehy Park (August), and the Invisible Women book club (August)
