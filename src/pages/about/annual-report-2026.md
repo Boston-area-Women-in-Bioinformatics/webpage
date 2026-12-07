@@ -256,24 +256,59 @@ The Advocacy Committee surveys the bioinformatics landscape to identify systemic
 
 ## Career Mentorship Committee
 
-<span class="text-purple-700 dark:text-purple-300">Peili Zhang and Marissa Sumathipala (co-chairs), Aysheh Alrfooh</span>
+<span class="text-purple-700 dark:text-purple-300">Peili Zhang and Marissa Sumathipala (co-chairs), Aysheh Alrfooh, Dedeepya Mullapudi, Valisha Shah</span>
 
 ### Mission
 
-<!-- TODO (Career Mentorship co-chairs) -->
+The Career Mentorship Committee connects women and nonbinary people at different career stages through structured one-on-one mentorship that builds professional growth, confidence, and leadership readiness in bioinformatics.
 
 ### 2026 Accomplishments
 
-<!-- TODO (Career Mentorship co-chairs): the mentorship program launched in January 2026. Add the number of pairs, how it went, and what you learned. -->
-<!-- TODO (Lina/Sammy): once Peili confirms, add a small row of stat tiles here (same style as 2026 at a Glance), e.g. mentor-mentee pairs in the first cohort and Leader Spotlights published. -->
+<div class="not-prose grid grid-cols-1 sm:grid-cols-3 gap-4 my-8">
+  <div class="rounded-lg border-2 border-pink-500 dark:border-pink-400 bg-pink-50 dark:bg-gray-800 p-4 text-center">
+    <div class="text-3xl font-bold text-pink-600 dark:text-pink-400">10</div>
+    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">mentor-mentee pairs in our first cohort</div>
+  </div>
+  <div class="rounded-lg border-2 border-purple-500 dark:border-purple-400 bg-purple-50 dark:bg-gray-800 p-4 text-center">
+    <div class="text-3xl font-bold text-purple-600 dark:text-purple-400">100%</div>
+    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">of responding mentees rated the program 4 or 5 out of 5</div>
+  </div>
+  <div class="rounded-lg border-2 border-blue-500 dark:border-blue-400 bg-blue-50 dark:bg-gray-800 p-4 text-center">
+    <div class="text-3xl font-bold text-blue-600 dark:text-blue-400">2</div>
+    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">mentorship tracks in 2027, including a new one for students</div>
+  </div>
+</div>
+
+- Launched BWIB's first Career Mentorship Program, matching 10 mentees with 10 mentors in February 2026
+- Ran monthly check-in surveys for mentees (February, March, April, June, August) and an August check-in for mentors
+  - 10 of 10 mentees responded in February and March
+  - By August, several mentees had met their mentors up to 8 times, with half of respondents meeting 5 or more times
+  - 100% of mentees who responded rated their experience 4 or 5 out of 5
+  - At least one mentee landed a new job during the program
+- Sent program guidelines and match introductions to all participants
+- Reorganized the committee's Drive and set up a task tracker and a master log of all forms and response rates
+- Launched the Women+ Leader Spotlight blog series (Dedeepya Mullapudi), featuring [Dr. Brandi Davis-Dusenbery](/blog/interview/leading-with-curiosity-brandi-davis-dusenbery), with a second interview with Jennifer Wortman coming soon
+- Redesigned the program for 2027 into two tracks:
+  - Graduate students and senior undergraduates paired with mid-career mentors
+  - Mid-career professionals paired with senior leaders
+- Opened mentee eligibility to anyone who identifies as a woman or nonbinary
+- Welcomed new committee members Dedeepya Mullapudi and Valisha Shah
 
 ### Impact
 
-<!-- TODO (Career Mentorship co-chairs) -->
+The pilot showed strong demand from both mentees and senior leaders willing to mentor. All 10 mentees were matched, and most met with their mentors within the first two months. Lessons from the pilot shaped the 2027 program:
+
+- Clearer eligibility rules
+- Expanding mentor recruitment
+- A new track for students, who were the most common ineligible applicants in 2025, which showed us how much students want a mentorship program
 
 ### 2027 Plans
 
-<!-- TODO (Career Mentorship co-chairs) -->
+- Launch the second cohort in February 2027 with two tracks (applications close January 15) to meet the demand for mentorship among students. We are expanding the program and encouraging mid-career professionals to sign up as both a mentor and a mentee, so they can mentor students and receive mentorship from senior leaders.
+- Recruit mentors early and build a larger pool of senior leaders as mentors
+- Automate monthly check-ins and follow-ups to keep survey response rates up through the whole year
+- Host a kickoff event and at least one mentor panel or meet-and-greet with the Events Committee
+- Continue the Women+ Leader Spotlight series
 
 ---
 
