@@ -279,36 +279,45 @@ The Career Mentorship Committee connects women and nonbinary people at different
   </div>
 </div>
 
-- Launched BWIB's first Career Mentorship Program, matching 10 mentees with 10 mentors in February 2026
-- Ran monthly check-in surveys for mentees (February, March, April, June, August) and an August check-in for mentors
-  - 10 of 10 mentees responded in February and March
-  - By August, several mentees had met their mentors up to 8 times, with half of respondents meeting 5 or more times
-  - 100% of mentees who responded rated their experience 4 or 5 out of 5
-  - At least one mentee landed a new job during the program
-- Sent program guidelines and match introductions to all participants
-- Reorganized the committee's Drive and set up a task tracker and a master log of all forms and response rates
-- Launched the Women+ Leader Spotlight blog series (Dedeepya Mullapudi), featuring [Dr. Brandi Davis-Dusenbery](/blog/interview/leading-with-curiosity-brandi-davis-dusenbery), with a second interview with Jennifer Wortman coming soon
-- Redesigned the program for 2027 into two tracks:
-  - Graduate students and senior undergraduates paired with mid-career mentors
-  - Mid-career professionals paired with senior leaders
+- Ran BWIB's first Career Mentorship Program: 10 mentees matched with 10 mentors in February, with check-ins from February to August. By August, half of the mentees who responded had met their mentor 5 or more times, and at least one landed a new job.
+- Launched the Women+ Leader Spotlight series, featuring [Dr. Brandi Davis-Dusenbery](/blog/interview/leading-with-curiosity-brandi-davis-dusenbery), with Jennifer Wortman up next
 - Opened mentee eligibility to anyone who identifies as a woman or nonbinary
-- Welcomed new committee members Dedeepya Mullapudi and Valisha Shah
+- Welcomed Dedeepya Mullapudi and Valisha Shah to the committee
 
 ### Impact
 
-The pilot showed strong demand from both mentees and senior leaders willing to mentor. All 10 mentees were matched, and most met with their mentors within the first two months. Lessons from the pilot shaped the 2027 program:
-
-- Clearer eligibility rules
-- Expanding mentor recruitment
-- A new track for students, who were the most common ineligible applicants in 2025, which showed us how much students want a mentorship program
+The pilot showed strong demand from mentees and from senior leaders willing to mentor. Interest from students was higher than we expected, which tells us mentorship is a real need for them, so in 2027 students get their own track.
 
 ### 2027 Plans
 
-- Launch the second cohort in February 2027 with two tracks (applications close January 15) to meet the demand for mentorship among students. We are expanding the program and encouraging mid-career professionals to sign up as both a mentor and a mentee, so they can mentor students and receive mentorship from senior leaders.
-- Recruit mentors early and build a larger pool of senior leaders as mentors
-- Automate monthly check-ins and follow-ups to keep survey response rates up through the whole year
-- Host a kickoff event and at least one mentor panel or meet-and-greet with the Events Committee
-- Continue the Women+ Leader Spotlight series
+<figure class="not-prose my-8 rounded-lg border border-gray-200 dark:border-slate-600 p-6">
+  <figcaption class="mb-5 text-center text-lg font-bold text-gray-900 dark:text-slate-100">The 2027 mentorship ladder</figcaption>
+  <div class="mx-auto flex max-w-md flex-col items-center">
+    <div class="w-full rounded-lg border-2 border-blue-500 dark:border-blue-400 bg-blue-50 dark:bg-gray-800 p-4 text-center">
+      <div class="font-bold text-blue-700 dark:text-blue-300">Senior leaders</div>
+    </div>
+  <div class="flex items-center gap-2 py-1 text-sm text-gray-500 dark:text-slate-400" aria-hidden="true">
+    <span class="text-xl leading-none">&darr;</span><span>mentors</span>
+  </div>
+    <div class="w-full rounded-lg border-2 border-purple-500 dark:border-purple-400 bg-purple-50 dark:bg-gray-800 p-4 text-center">
+      <div class="font-bold text-purple-700 dark:text-purple-300">Mid-career professionals</div>
+      <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">Sign up as a mentee <em>and</em> a mentor</div>
+    </div>
+  <div class="flex items-center gap-2 py-1 text-sm text-gray-500 dark:text-slate-400" aria-hidden="true">
+    <span class="text-xl leading-none">&darr;</span><span>mentors</span>
+  </div>
+    <div class="relative w-full rounded-lg border-2 border-pink-500 dark:border-pink-400 bg-pink-50 dark:bg-gray-800 p-4 text-center">
+      <span class="absolute -top-3 right-3 rounded-full bg-pink-600 px-2 py-0.5 text-xs font-bold text-white">New in 2027</span>
+      <div class="font-bold text-pink-700 dark:text-pink-300">Graduate students &amp; senior undergraduates</div>
+    </div>
+  </div>
+  <p class="mt-5 text-center text-sm text-gray-600 dark:text-slate-400">Applications close January 15 &middot; Second cohort starts February 2027</p>
+</figure>
+
+- Recruit mentors early and grow the pool of senior leaders
+- Automate monthly check-ins to keep survey responses up all year
+- Host a kickoff event and a mentor panel or meet-and-greet with the Events Committee
+- Keep the Women+ Leader Spotlight series going
 
 ---
 
