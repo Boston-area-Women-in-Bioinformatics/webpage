@@ -21,6 +21,15 @@ const future_events = (
 
 const next_event = future_events[0];
 
+// Upcoming partner events, used for the "no BWIB events" fallback button
+const has_partner_events =
+  (
+    await getCollection('event', ({ data }: CollectionEntry<'event'>) => {
+      const eventEnd = data.endDate ? new Date(data.endDate) : new Date(data.dateTime);
+      return eventEnd > now && data.partnerEvent;
+    })
+  ).length > 0;
+
 // Breaking Title After Colon or Dash (only if event exists)
 let colonIndex: number | undefined;
 let dashIndex: number | undefined;
@@ -65,12 +74,19 @@ if (next_event) {
           icon: 'tabler:brand-slack',
           target: '_blank',
         },
-        {
-          variant: 'secondary',
-          text: 'View Past Events',
-          href: '/events/archive',
-          icon: 'tabler:history',
-        },
+        has_partner_events
+          ? {
+              variant: 'secondary',
+              text: 'View Partner Events',
+              href: '/events#partner-events',
+              icon: 'tabler:users-group',
+            }
+          : {
+              variant: 'secondary',
+              text: 'View Past Events',
+              href: '/events/archive',
+              icon: 'tabler:history',
+            },
       ]}
     />
   ) : (
