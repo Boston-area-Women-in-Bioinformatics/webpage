@@ -5,6 +5,7 @@ import { getCollection } from 'astro:content';
 //import { playlists } from '../utils/data';
 import FormattedDate from '~/components/events/FormattedDate.astro';
 import EventAddress from '~/components/events/EventAddress.astro';
+import EventImage from '~/components/events/EventImage.astro';
 import Button from '~/components/ui/Button.astro';
 import Hero2 from '~/components/widgets/Hero2.astro';
 //import { Icon } from 'astro-icon/components';
@@ -92,11 +93,12 @@ if (next_event) {
   ) : (
     <div class="relative m-auto max-w-6xl intersect-once intercept-no-queue motion-safe:md:intersect:animate-fade motion-safe:md:opacity-0 intersect-quarter lg:flex lg:items-center">
       <div class="lg:w-2/5">
-        <img
+        <EventImage
           src={next_event.data.image.src}
+          darkSrc={next_event.data.image.darkSrc}
           alt={next_event.data.image.alt}
           class={`${image_class} hidden lg:block`}
-          transition:name="playlist ${event.id} image"
+          transitionName="playlist ${event.id} image"
         />
       </div>
       <div class="sm:p-4 w-full lg:w-2/3 text-center xs:text-left">
@@ -136,11 +138,12 @@ if (next_event) {
           <Button variant="secondary" href={`/events`} text="Browse Events" icon="tabler:calendar" />
         </div>
       </div>
-      <img
+      <EventImage
         src={next_event.data.image.src}
+        darkSrc={next_event.data.image.darkSrc}
         alt={next_event.data.image.alt}
         class={`${image_class} mt-6 block lg:hidden w-full max-w-sm mx-auto`}
-        transition:name="playlist ${event.id} image"
+        transitionName="playlist ${event.id} image"
       />
     </div>
   )
