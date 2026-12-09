@@ -127,6 +127,7 @@ const hasBwibEvents = bwib_events.length > 0;
       </div>
       {partner_future_events.length > 0 && (
         <>
+          <div id="partner-events" class="scroll-mt-24" />
           <Headline title="Partner Events" />
           <div class="grid grid-cols-1 gap-6 mb-8 md:mt-3 md:mb-12 text-center">
             {partner_future_events.map((event) => (
@@ -170,6 +171,7 @@ const hasBwibEvents = bwib_events.length > 0;
     </>
   ) : (
     <>
+      <div id="partner-events" class="scroll-mt-24" />
       <Headline title="Upcoming Events" />
       <div class="grid grid-cols-1 gap-6 mb-8 md:mt-3 md:mb-12 text-center">
         {future_events.map((event) => (

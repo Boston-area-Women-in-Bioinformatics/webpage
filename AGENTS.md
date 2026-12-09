@@ -93,7 +93,7 @@ Every component lives in a folder grouped by content-type (`blog/`, `events/`, `
 
 **Event-specific components (`src/components/events/`):**
 
-- `widgets/UpcomingEvents.astro` — shows the **single next upcoming event** in a hero layout; used on the homepage. Has two buttons: "Learn More" (`btn-primary`) and "Browse Events" (`btn-secondary`), wrapped in a flex container.
+- `widgets/UpcomingEvents.astro` — shows the **single next upcoming event** in a hero layout; used on the homepage. Has two buttons: "Learn More" (`btn-primary`) and "Browse Events" (`btn-secondary`), wrapped in a flex container. When there are no BWIB events, it shows a "New Events Coming Soon" fallback whose secondary button links to `/events#partner-events` if any upcoming partner events exist, otherwise to `/events/archive`. `EventsTable.astro` puts the `partner-events` anchor on both places partner events can render.
 - `events/EventsTable.astro` — shows **all upcoming events** as cards on the `/events` page; past events section only renders when there are no upcoming events
 - `events/FormattedDate.astro` — renders event dates in New York time. `isMultiDay` compares dates using `toNYDateString` (NY timezone) to avoid UTC boundary bugs. All three branches (multi-day, same-day-with-end, single) append the timezone abbreviation (EDT/EST).
 - `events/EventAddress.astro` — joins the `location` lines with commas. Takes an optional `url` prop (from the event's `locationUrl` frontmatter); when set, the whole address renders as a link (`text-primary dark:text-blue-300`, map-pin icon, new tab). Used by `EventLayout.astro`, `EventsTable.astro`, and `UpcomingEvents.astro`; the archive page builds its own plain-text location string and doesn't link it.
