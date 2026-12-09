@@ -3,6 +3,7 @@ import Layout from '~/layouts/PageLayout.astro';
 import Signup from '~/components/events/Signup.astro';
 import FormattedDate from '~/components/events/FormattedDate.astro';
 import EventAddress from '~/components/events/EventAddress.astro';
+import EventImage from '~/components/events/EventImage.astro';
 import Button from '~/components/ui/Button.astro';
 
 import type { MetaData } from '~/types';
@@ -17,6 +18,7 @@ export interface Props {
   location: string[];
   locationUrl?: string;
   imgsrc: string;
+  imgDarkSrc?: string;
   imgalt: string;
   posterImage?: { src: string; alt: string };
   url?: string;
@@ -42,6 +44,7 @@ const {
   urlButtonLabel,
   data_luma_event_id,
   imgsrc,
+  imgDarkSrc,
   imgalt,
   posterImage,
   cost,
@@ -103,7 +106,7 @@ const sectionClass = posterImage
     <Column {...posterImage ? { class: 'min-w-0 md:flex-1' } : {}}>
       <div class={headerClass}>
         <div class={`grid grid-cols-1 gap-2 ${posterImage ? '' : 'md:grid-cols-2'}`}>
-          {!posterImage && <img src={imgsrc} alt={imgalt} class={imgcss} />}
+          {!posterImage && <EventImage src={imgsrc} darkSrc={imgDarkSrc} alt={imgalt} class={imgcss} />}
           <div class="p-1">
             {
               series && seriesPart && seriesTotal && (
