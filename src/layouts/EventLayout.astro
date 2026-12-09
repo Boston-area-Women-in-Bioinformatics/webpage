@@ -68,9 +68,11 @@ const title = frontmatter.title ?? 'New Event';
 
 // Breaking Title After Colon or Dash
 
-// Find the first colon or dash
+// Find the first colon or spaced dash. A dash must have spaces on both sides ("Workshop - Intro"), so
+// hyphenated words like "Bio-IT" or "Five-Year" don't split mid-word.
 const colonIndex = title.indexOf(':');
-const dashIndex = title.indexOf('-');
+const spacedDash = title.search(/\s[-–—]\s/);
+const dashIndex = spacedDash === -1 ? -1 : spacedDash + 1;
 
 // Choose the earliest one (if either exists)
 const breakIndex = [colonIndex, dashIndex].filter((i) => i !== -1).sort((a, b) => a - b)[0];
