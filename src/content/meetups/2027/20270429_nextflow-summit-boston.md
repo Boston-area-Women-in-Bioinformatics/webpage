@@ -27,16 +27,10 @@ The call for talk and poster abstracts is now open. **Submit your abstract by Fr
 
 Need inspiration? Topic ideas include:
 
-- Real-world applications of Nextflow
-- Lessons learned from pipeline development
-- Building with and contributing to nf-core
-- Bio/ML and foundation models in practice
-- Regulatory genomics and single-cell models
-- Protein and molecular design
-- AI across drug discovery and development
-- Agents and autonomous science
-- Connecting the wet lab and the dry lab
-- Clinical genomics and diagnostics
+- Nextflow in practice: real-world pipelines, lessons learned, and nf-core
+- Biology/Machine Learning foundation models, from regulatory genomics and single-cell to protein design
+- AI agents and autonomous science across drug discovery and development
+- Clinical genomics and connecting the wet lab with the dry lab
 - Data, GPUs and compute at scale
 
 ### Talks
