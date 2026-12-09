@@ -168,6 +168,7 @@ The markdown file should follow a specific format. In between the top two `---` 
 - `image`: object with two fields:
   - `src`: path to the image (e.g., `/photos/my-event.jpg`)
   - `alt`: alt text for the image — describe the purpose, not the appearance. Do not include the words "image" or "photo".
+  - `darkSrc` (optional): a dark-mode version of the image, shown instead of `src` when the site is in dark mode. Use it for logos with white or light text: make `src` a transparent PNG with dark text and `darkSrc` the same logo with white text. It works on the listing cards, the homepage, the archive and the event's own page.
 - `tags`: list of tags (not currently displayed, but required — can be an empty list `[]`)
 
 **Optional fields:**

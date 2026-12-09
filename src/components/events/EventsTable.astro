@@ -6,6 +6,7 @@ import { getCollection } from 'astro:content';
 import Headline from '~/components/ui/Headline.astro';
 import FormattedDate from '~/components/events/FormattedDate.astro';
 import EventAddress from '~/components/events/EventAddress.astro';
+import EventImage from '~/components/events/EventImage.astro';
 import Button from '~/components/ui/Button.astro';
 import Card from '~/components/ui/Card.astro';
 //import { Icon } from 'astro-icon/components';
@@ -48,11 +49,12 @@ const hasBwibEvents = bwib_events.length > 0;
         ) : (
           past_events.map((event) => (
             <Card padding="p-0" class="flex flex-col md:flex-row">
-              <img
+              <EventImage
                 src={event.data.image.src}
+                darkSrc={event.data.image.darkSrc}
                 alt={event.data.image.alt}
                 class={`w-full md:h-48 md:w-48 h-auto object-cover ${event.data.imgpos}`}
-                transition:name="playlist ${event.id} image"
+                transitionName="playlist ${event.id} image"
               />
               <div class="p-4 flex-1">
                 <h3
@@ -92,11 +94,12 @@ const hasBwibEvents = bwib_events.length > 0;
             padding="p-0"
             class="flex flex-col md:flex-row shadow-[0_0_15px_rgba(255,0,255,0.3),0_0_30px_rgba(0,255,255,0.2),0_0_45px_rgba(255,255,0,0.1)] hover:shadow-[0_0_20px_rgba(255,0,255,0.4),0_0_40px_rgba(0,255,255,0.3),0_0_60px_rgba(255,255,0,0.2)] transition-shadow duration-300"
           >
-            <img
+            <EventImage
               src={event.data.image.src}
+              darkSrc={event.data.image.darkSrc}
               alt={event.data.image.alt}
               class={`w-full md:h-48 md:w-48 h-auto object-cover ${event.data.imgpos}`}
-              transition:name={`playlist ${event.id} image`}
+              transitionName={`playlist ${event.id} image`}
             />
             <div class="p-4 flex-1">
               <h3
@@ -127,15 +130,17 @@ const hasBwibEvents = bwib_events.length > 0;
       </div>
       {partner_future_events.length > 0 && (
         <>
+          <div id="partner-events" class="scroll-mt-24" />
           <Headline title="Partner Events" />
           <div class="grid grid-cols-1 gap-6 mb-8 md:mt-3 md:mb-12 text-center">
             {partner_future_events.map((event) => (
               <Card padding="p-0" class="flex flex-col md:flex-row">
-                <img
+                <EventImage
                   src={event.data.image.src}
+                  darkSrc={event.data.image.darkSrc}
                   alt={event.data.image.alt}
                   class={`w-full md:h-48 md:w-48 h-auto object-cover ${event.data.imgpos} bg-white dark:bg-gray-800`}
-                  transition:name={`playlist ${event.id} image`}
+                  transitionName={`playlist ${event.id} image`}
                 />
                 <div class="p-4 flex-1">
                   <h3
@@ -170,15 +175,17 @@ const hasBwibEvents = bwib_events.length > 0;
     </>
   ) : (
     <>
+      <div id="partner-events" class="scroll-mt-24" />
       <Headline title="Upcoming Events" />
       <div class="grid grid-cols-1 gap-6 mb-8 md:mt-3 md:mb-12 text-center">
         {future_events.map((event) => (
           <Card padding="p-0" class="flex flex-col md:flex-row">
-            <img
+            <EventImage
               src={event.data.image.src}
+              darkSrc={event.data.image.darkSrc}
               alt={event.data.image.alt}
               class={`w-full md:h-48 md:w-48 h-auto object-cover ${event.data.imgpos} bg-white dark:bg-gray-800`}
-              transition:name={`playlist ${event.id} image`}
+              transitionName={`playlist ${event.id} image`}
             />
             <div class="p-4 flex-1">
               <h3

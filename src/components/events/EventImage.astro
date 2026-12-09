@@ -1,0 +1,37 @@
+---
+// Event listing/header image with an optional dark-mode variant (`image.darkSrc` in event frontmatter).
+// With `darkSrc`, both images render and the theme hides one. Each <img> sits in a `display: contents`
+// wrapper so the caller's responsive classes (e.g. `hidden lg:block`) don't fight `dark:hidden`. The dark
+// variant drops the caller's `bg-*` classes so it sits directly on the card.
+export interface Props {
+  src: string;
+  darkSrc?: string;
+  alt: string;
+  class?: string;
+  transitionName?: string;
+}
+
+const { src, darkSrc, alt, class: className, transitionName } = Astro.props;
+
+// The dark variant is drawn for a dark background, so drop any box background the caller set
+// (e.g. `bg-white dark:bg-gray-800`) and let it sit directly on the card.
+const darkClassName = className
+  ?.split(/\s+/)
+  .filter((c) => !/^(dark:)?bg-/.test(c))
+  .join(' ');
+---
+
+{
+  darkSrc ? (
+    <>
+      <span class="contents dark:hidden">
+        <img src={src} alt={alt} class={className} transition:name={transitionName} />
+      </span>
+      <span class="hidden dark:contents">
+        <img src={darkSrc} alt={alt} class={darkClassName} />
+      </span>
+    </>
+  ) : (
+    <img src={src} alt={alt} class={className} transition:name={transitionName} />
+  )
+}
