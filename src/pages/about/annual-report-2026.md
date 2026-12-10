@@ -192,7 +192,9 @@ Website reach grew about 7x in 2026, from 1,643 to 11,875 active users. Our new 
 
 ### 2027 Plans
 
-<!-- TODO (Communications chairs) -->
+- Continue to amplify the work of other committees
+- Track engagement better to share with the executive team
+- Keep the communications engine organized and sustainable
 
 ---
 
