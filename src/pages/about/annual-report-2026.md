@@ -42,19 +42,17 @@ layout: '~/layouts/MarkdownLayout.astro'
 
 ## President's Message
 
-<!-- TODO (Yevgenia and Lina): this is a starting draft built from the facts below. Rewrite it in your own words. -->
+As 2026 comes to a close, we want to thank our volunteers, sponsors, speakers, partners and members. Every event, post and podcast episode in this report started with someone giving their time.
 
-As we close 2026, we want to thank the volunteers, sponsors, speakers, partners, and members who made this year possible. Every event, post, and episode below started with someone giving their time.
+This year we hosted or co-hosted 26 events, with something on the calendar every month, and shared 20 more from partner organizations. The data gap in women's health kept coming up: in our book club, on the blog, on the podcast, and at our Fall Fundraiser, which had our best turnout yet.
 
-This year we hosted or co-hosted 26 events and shared 20 more from partner organizations. Our Fall Fundraiser brought the community together around the data gap in women's health, a theme that ran through the whole year, from our book club to our blog to the podcast.
+Last year we said we were working on a survey about the state of our field. In June we published [the results](/resources/survey-results), and anyone can explore them on our website.
 
-Last year we said we were developing a field status survey. In June we published [the results](/resources/survey-results), giving the community a data-driven look at our own field.
+Our Luma calendar more than doubled this year. Many of you came to your first BWIB event in 2026, and we hope to see you again in 2027.
 
-Our community grew too. Our Luma calendar more than doubled this year, and you can see how far our reach has grown in the numbers below.
+We also spent time on how BWIB is run. We held our first formal election, and on December 15 our members elected Liyang Diao as Vice President, Genevieve Baddoo as Treasurer and Sakina Saif as Secretary. <!-- TODO (Lina): confirm after the Dec 15 vote. -->
 
-We also put more structure behind how BWIB is run. Our Nominating & Governance Committee built our first formal election process, and on December 15 we hold our first Annual Members' Meeting.
-
-<!-- TODO: a paragraph on 2027 priorities. Candidates: membership pilot starting January 1, new officers (Liyang VP, Genevieve Treasurer, Sakina Secretary), committee recruiting, sponsor renewals. -->
+In 2027, Lina takes over as President, and Yevgenia stays on the board as Immediate Past President. Our mentorship program starts its second cohort, with a new track for students. Our New Year social, Lightning Talks and Fall Fundraiser are all coming back. Every committee is looking for volunteers, so if you've been thinking about getting involved, reach out to any of us.
 
 Thank you for being part of this community.
 
