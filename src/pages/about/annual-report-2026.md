@@ -274,7 +274,7 @@ The Advocacy Committee establishes pathways for women to ensure equitable leader
 
 ### Impact
 
-The survey dashboard gives our community a data-driven look at our own field, and partner communities helped us reach beyond BWIB to collect it. The Return to Work Panel reached women navigating career breaks, and one attendee called it "reassuring and validating."
+The survey dashboard gives our community a data-driven look at our own field, and partner communities helped us reach beyond BWIB to collect it. The Return to Work Panel reached women navigating career breaks.
 
 ### 2027 Plans
 
@@ -297,14 +297,10 @@ The Career Mentorship Committee connects women and nonbinary people at different
 
 ### 2026 Accomplishments
 
-<div class="not-prose grid grid-cols-1 sm:grid-cols-3 gap-4 my-8">
+<div class="not-prose grid grid-cols-1 sm:grid-cols-2 gap-4 my-8">
   <div class="rounded-lg border-2 border-pink-500 dark:border-pink-400 bg-pink-50 dark:bg-gray-800 p-4 text-center">
     <div class="text-3xl font-bold text-pink-600 dark:text-pink-400">10</div>
     <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">mentor-mentee pairs in our first cohort</div>
-  </div>
-  <div class="rounded-lg border-2 border-purple-500 dark:border-purple-400 bg-purple-50 dark:bg-gray-800 p-4 text-center">
-    <div class="text-3xl font-bold text-purple-600 dark:text-purple-400">4 or 5</div>
-    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">out of 5, from every mentee who rated the program</div>
   </div>
   <div class="rounded-lg border-2 border-blue-500 dark:border-blue-400 bg-blue-50 dark:bg-gray-800 p-4 text-center">
     <div class="text-3xl font-bold text-blue-600 dark:text-blue-400">2</div>
