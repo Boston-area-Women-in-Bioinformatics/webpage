@@ -158,7 +158,7 @@ The Events Committee brings the Boston bioinformatics and computational biology 
 
 ### Impact
 
-Events are one of the main ways new people find BWIB. At the New Year social, 84% of survey respondents were at their first BWIB event, and conference networking events bring in new faces from Boston and beyond. The Fall Fundraiser had our best turnout yet, with 82% of registrants checking in, and raised BWIB's profile with sponsors. It has already started partnership and sponsorship conversations for 2027.
+Events are one of the main ways new people find BWIB. At the New Year social, 84% of registrants said it was their first BWIB event, and conference networking events bring in new faces from Boston and beyond. The Fall Fundraiser had our best turnout yet, with 82% of registrants checking in, and raised BWIB's profile with sponsors. It has already started partnership and sponsorship conversations for 2027.
 
 ### 2027 Plans
 
