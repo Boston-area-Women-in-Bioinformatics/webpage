@@ -352,7 +352,7 @@ The pilot showed strong demand from mentees and from senior leaders willing to m
 
 ## Sponsorship Committee
 
-<span class="not-prose text-purple-700 dark:text-purple-300"><a href="https://www.linkedin.com/in/emily-lachtara/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Emily Brodd</a> and <a href="https://www.linkedin.com/in/prisni-r/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Prisni Rath</a> (co-chairs), <a href="https://www.linkedin.com/in/liyang-diao-90933461" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Liyang Diao</a></span>
+<span class="not-prose text-purple-700 dark:text-purple-300"><a href="https://www.linkedin.com/in/emily-lachtara/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Emily Brodd</a> (chair), <a href="https://www.linkedin.com/in/prisni-r/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Prisni Rath</a>, <a href="https://www.linkedin.com/in/liyang-diao-90933461" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Liyang Diao</a></span>
 
 ### Mission
 
