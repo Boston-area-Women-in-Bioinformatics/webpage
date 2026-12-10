@@ -4,13 +4,6 @@ tagline: '2026 Annual Report'
 layout: '~/layouts/MarkdownLayout.astro'
 ---
 
-<!--
-DRAFT. Do not link this page from the nav, the newsletter, or the blog until every TODO below is filled in.
-Collecting on branch annual-report-2026. Committee chairs (or Sammy, on their behalf) can push edits straight to this branch.
-Facts already filled in come from the website repo (event, blog, podcast, and newsletter files) and from
-the December 2026 newsletter draft. Each chair should check their section and replace the TODO comments.
--->
-
 <div class="not-prose bg-gradient-to-br from-purple-50 to-pink-50 dark:from-slate-800 dark:to-slate-700 border-2 border-purple-200 dark:border-purple-700 rounded-lg p-8 my-8 shadow-lg">
   <nav class="space-y-3">
     <h2 class="text-2xl font-bold text-purple-900 dark:text-purple-200 mb-4">Table of Contents</h2>
@@ -57,7 +50,7 @@ This year we hosted or co-hosted 26 events and shared 20 more from partner organ
 
 Last year we said we were developing a field status survey. In June we published [the results](/resources/survey-results), giving the community a data-driven look at our own field.
 
-Our community grew too. More than 1,000 people now follow BWIB on Lu.ma, and 567 of them joined this year. 807 people registered for at least one of our events, and attendees rated them 4.96 out of 5 on average. <!-- TODO: add LinkedIn and Slack numbers, as in the 2025 report. Lu.ma figures are from the 2026-11-30 export; the calendar count is cumulative since the 2025 move to Lu.ma. Don't use Lu.ma check-in counts: check-in isn't done consistently, so they undercount. -->
+Our community grew too. Our Luma calendar more than doubled this year, and you can see how far our reach has grown in the numbers below.
 
 We also put more structure behind how BWIB is run. Our Nominating & Governance Committee built our first formal election process, and on December 15 we hold our first Annual Members' Meeting.
 
@@ -75,7 +68,7 @@ Lina Faller, Vice President, Boston Women in Bioinformatics
 
 ## 2026 at a Glance
 
-<!-- Numbers from Samantha Klasfeld's committee submission form (Dec 3, 2026). Sources: BWIB events list (Jan 15 to Dec 4), Lu.ma export (Nov 30), Slack analytics (Jan 1 to Nov 30), Google Group members (Nov), Google Analytics (Jan 1 to Dec 1; 2025: Jan 30 to Dec 30), LinkedIn page analytics (Jan 1 to Nov 30). Refresh before publishing. -->
+<!-- Numbers from Samantha Klasfeld's committee submission form (Dec 3, 2026). Sources: BWIB events list (Jan 15 to Dec 4), Luma export (Nov 30), Slack analytics (Jan 1 to Nov 30), Google Group members (Nov), Google Analytics (Jan 1 to Dec 1; 2025: Jan 30 to Dec 30), LinkedIn page analytics (Jan 1 to Nov 30). Refresh before publishing. -->
 
 <div class="not-prose grid grid-cols-2 sm:grid-cols-3 gap-4 my-8">
   <div class="rounded-lg border-2 border-blue-500 dark:border-blue-400 bg-blue-50 dark:bg-gray-800 p-4 text-center">
@@ -84,11 +77,11 @@ Lina Faller, Vice President, Boston Women in Bioinformatics
   </div>
   <div class="rounded-lg border-2 border-green-500 dark:border-green-400 bg-green-50 dark:bg-gray-800 p-4 text-center">
     <div class="text-3xl font-bold text-green-600 dark:text-green-400">1,010</div>
-    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">people on our Lu.ma calendar, 567 of them new this year</div>
+    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">people on our Luma calendar, 567 of them new this year</div>
   </div>
   <div class="rounded-lg border-2 border-purple-500 dark:border-purple-400 bg-purple-50 dark:bg-gray-800 p-4 text-center">
-    <div class="text-3xl font-bold text-purple-600 dark:text-purple-400">597</div>
-    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">Slack members, up from 398 in January</div>
+    <div class="text-3xl font-bold text-purple-600 dark:text-purple-400">619</div>
+    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">Slack members, up from 403 in January</div>
   </div>
   <div class="rounded-lg border-2 border-pink-500 dark:border-pink-400 bg-pink-50 dark:bg-gray-800 p-4 text-center">
     <div class="text-3xl font-bold text-pink-600 dark:text-pink-400">845</div>
@@ -104,33 +97,48 @@ Lina Faller, Vice President, Boston Women in Bioinformatics
   </div>
 </div>
 
-<figure class="not-prose my-8">
-  <img src="/annual-report/2026/timeline-2026.jpg" alt="Watercolor timeline of all 26 BWIB events in 2026, from the New Year Social in January to Byte and Bite at Women's HealthX in December, colored by month and by event type" loading="lazy" class="w-full rounded-lg border border-gray-200 dark:border-slate-600" />
-  <figcaption class="mt-2 text-sm text-gray-500 dark:text-slate-400">Every BWIB event in 2026. Illustration: Lina Faller</figcaption>
-</figure>
-
 ---
 
 ## Events Committee
 
-<span class="text-purple-700 dark:text-purple-300">Diveena Becker and Liyang Diao (co-chairs), Shayna Stein, Ozge Tasdemir Yilmaz, Lakshmi Kuttippurathu, Samantha Klasfeld</span>
+<span class="not-prose text-purple-700 dark:text-purple-300"><a href="https://www.linkedin.com/in/diveena-becker-5945a771/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Diveena Becker</a> and <a href="https://www.linkedin.com/in/liyang-diao-90933461" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Liyang Diao</a> (co-chairs), <a href="https://www.linkedin.com/in/shayna-simonstein-02410525/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Shayna Stein</a>, <a href="https://www.linkedin.com/in/ozgeevrimtasdemiryilmaz/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Ozge Tasdemir Yilmaz</a>, <a href="https://www.linkedin.com/in/lakshmikc/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Lakshmi Kuttippurathu</a>, <a href="https://www.linkedin.com/in/samantha-klasfeld/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Samantha Klasfeld</a></span>
 
 ### Mission
 
-The Events Committee creates diverse programming focused on professional development, technical skill-building, and community engagement to serve the Boston-area bioinformatics community.
+The Events Committee brings the Boston bioinformatics and computational biology community together in person and online. We provide community and career support for women in the greater Boston area and beyond, offer networking and leadership opportunities, and encourage greater connections across the field.
 
 ### 2026 Accomplishments
 
-**Event Portfolio & Reach**
+<div class="not-prose grid grid-cols-1 sm:grid-cols-3 gap-4 my-8">
+  <div class="rounded-lg border-2 border-orange-500 dark:border-orange-400 bg-orange-50 dark:bg-gray-800 p-4 text-center">
+    <div class="text-3xl font-bold text-orange-600 dark:text-orange-400">807</div>
+    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">people registered for at least one BWIB event</div>
+  </div>
+  <div class="rounded-lg border-2 border-pink-500 dark:border-pink-400 bg-pink-50 dark:bg-gray-800 p-4 text-center">
+    <div class="text-3xl font-bold text-pink-600 dark:text-pink-400">4.96</div>
+    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">out of 5, the average attendee rating</div>
+  </div>
+  <div class="rounded-lg border-2 border-purple-500 dark:border-purple-400 bg-purple-50 dark:bg-gray-800 p-4 text-center">
+    <div class="text-3xl font-bold text-purple-600 dark:text-purple-400">20</div>
+    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">partner events shared with our community</div>
+  </div>
+</div>
 
-- Hosted or co-hosted 26 events (counting each session of the LLM Literacy series), and shared 20 partner events with the community
-- **Professional Development**: Networking Without the Ick (April), Take Up Space with Joanna Ghayad (June), Return to Work Panel (October), and Ask Us Anything with the Sprout Informatics co-founders (November)
-- **Technical Skill-Building**: AI-Assisted Coding (January), nf-core Hackathon Boston site (March), Single Cell Basics two-day scRNA-seq workshop sponsored by Sprout Informatics (April), BWIB x BCBB Lightning Talks sponsored by Seqera (June), and the four-part LLM Literacy for Computational Scientists series (September–October)
-- **Community Building**: New Year, New Connections social (January), 6 Byte and Bite lunches with a seventh at the Women's HealthX Conference (December 4), Bits & Brews (April), Festival of Genomics speed networking (June), Family Day at Danehy Park (August), and the Invisible Women book club (August)
-- **Fall Fundraiser**: _The Data, Tech, and Opportunities Driving a New Era of Women's Health_ (October 1), with a keynote by Dr. Kelle Moley of Eli Lilly and a panel on women's health data
-- **Outreach**: DNA by Design booth at the Cambridge Science Carnival (October)
+- **Fall Fundraiser:** _The Data, Tech, and Opportunities Driving a New Era of Women's Health_ (October 1), with a keynote by Dr. Kelle Moley of Eli Lilly and a panel on women's health data
+- **Technical workshops:** Single Cell Basics (sponsored by Sprout Informatics), the four-part LLM Literacy series, an nf-core Hackathon site, and Lightning Talks with BCBB (sponsored by Seqera)
+- **Career events:** Networking Without the Ick, Take Up Space, the Return to Work Panel, and an Ask Us Anything with Sprout Informatics
+- **Community:** 7 Byte and Bite lunches, Family Day at Danehy Park, and a book club
+- **Partnerships:** BWIB was named a Strategic Partner of the Women's HealthX conference, ran a DNA by Design booth at the Cambridge Science Carnival, and secured member discounts for DataDrivenPharma, Bio-IT World, and Brandeis University's Master's program in Bioinformatics
 
-<!-- TODO (Events chairs): the chart counts 26 events from Jan 15 to Dec 4, including the Women's HealthX Byte and Bite. The bullet above says 25. Pick one number and use it in both places (and in the President's Message). -->
+**Our biggest events**
+
+| Event                                 | Date   | Registered | Attended (approx.) |
+| ------------------------------------- | ------ | ---------- | ------------------ |
+| New Year social                       | Jan 15 | 197        | 100–125            |
+| Festival of Genomics networking       | Jun 4  |            | 40                 |
+| Lightning Talks with BCBB and Seqera  | Jun 29 | 140        | 70–80              |
+| Fall Fundraiser: Women's Health panel | Oct 1  | 112        | 92                 |
+| Return to Work Panel (virtual)        | Oct 17 | 70         | 30                 |
 
 <figure class="not-prose my-8">
   <img src="/annual-report/2026/events-by-month.png" alt="Stacked bars of BWIB events by month and type, 26 in total, peaking at 6 in October" loading="lazy" class="w-full rounded-lg bg-white p-3 border border-gray-200 dark:border-slate-600" />
@@ -147,23 +155,22 @@ The Events Committee creates diverse programming focused on professional develop
 - "This was my first women in bioinformatics event and I was so impressed. I met so many interesting and talented women, and I feel so inspired!" ([Fall Fundraiser: Women's Health panel](https://luma.com/event/evt-Fu54jD1N4eMuW2G))
 - "It was reassuring and validating. I appreciate them sharing their personal journeys and resources to navigate this limbo." ([Return to Work Panel](https://luma.com/event/evt-ew18gzfxOFB5XSS))
 - "It was a cozy and friendly gathering, fantastic for networking, making friends, and sharing experiences." ([Byte and Bite lunch, May](https://luma.com/event/evt-5AxLKBFvAhgltvJ))
-- "Great vibe, great talks!" ([BWIB x BCBB Lightning Talks](https://luma.com/event/evt-I7FVRUTQO6Jb0zf))
-
-<!-- TODO (Events chairs): add registrations + rough attendance for the key events (Fall Fundraiser, Festival of Genomics, Lightning Talks, Women's Health panel, Return to Work panel, New Year social), and any operational changes. -->
 
 ### Impact
 
-<!-- TODO (Events chairs) -->
+Events are one of the main ways new people find BWIB. At the New Year social, 84% of survey respondents were at their first BWIB event, and conference networking events bring in new faces from Boston and beyond. The Fall Fundraiser had our best turnout yet, with 82% of registrants checking in, and raised BWIB's profile with sponsors. It has already started partnership and sponsorship conversations for 2027.
 
 ### 2027 Plans
 
-<!-- TODO (Events chairs) -->
+- Keep our three keystone events: the New Year social (late January), Lightning Talks (spring), and the Fall Fundraiser
+- Partner with conferences on roundtables, networking events, and hackathons, with conference discounts for members
+- Keep the Byte and Bite lunches going, some with a special guest
 
 ---
 
 ## Communications Committee
 
-<span class="text-purple-700 dark:text-purple-300">Samantha Klasfeld and Sakina Saif (co-chairs), Dana Moochnick, Sharvari Narendra, Yaseswini Neelamraju, Isha Parikh, Shreya Rajasekar, Masoome Rezaei, Vishwa Talati, Davie Slocum, Tracy A. Vu</span>
+<span class="not-prose text-purple-700 dark:text-purple-300"><a href="https://www.linkedin.com/in/samantha-klasfeld/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Samantha Klasfeld</a> and <a href="https://www.linkedin.com/in/sakinasaif/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Sakina Saif</a> (co-chairs), <a href="https://www.linkedin.com/in/dana-moochnick" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Dana Moochnick</a>, <a href="https://www.linkedin.com/in/sharvarinarendra" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Sharvari Narendra</a>, <a href="https://www.linkedin.com/in/yaseswini-neelamraju-phd-14b7ba29/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Yaseswini Neelamraju</a>, <a href="https://www.linkedin.com/in/isha2106/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Isha Parikh</a>, <a href="https://www.linkedin.com/in/shreya-rajasekar/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Shreya Rajasekar</a>, <a href="https://www.linkedin.com/in/masoome-rezaei" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Masoome Rezaei</a>, <a href="https://www.linkedin.com/in/vishwa-talati" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Vishwa Talati</a>, <a href="https://www.linkedin.com/in/davie-slocum-92a60a166/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Davie Slocum</a>, <a href="https://www.linkedin.com/in/tracyavu" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Tracy A. Vu</a></span>
 
 ### Mission
 
@@ -171,35 +178,19 @@ The Communications Committee keeps members informed across social media, the new
 
 ### 2026 Accomplishments
 
-**Newsletter**
-
-- Published 10 newsletter issues (004–013), and added an email version built from the same source as the website
-
-**Blog**
-
-- Published the nine-part Biobank Intro Series, a tutorial on getting started with UK Biobank and All of Us data
-- Launched the Beyond the Pipeline series (October)
-- Published member spotlights, interviews, deep dives, quick takes, and event reflections, plus three Tuesday Tactics posts
-
-**Website**
-
-- Published the survey results dashboard (June)
-
-<figure class="not-prose my-8">
-  <img src="/annual-report/2026/slack-growth.png" alt="Line chart: Slack members grew from 398 to 597 in 2026, and monthly active people from 118 to 167" loading="lazy" class="w-full rounded-lg bg-white p-3 border border-gray-200 dark:border-slate-600" />
-  <figcaption class="mt-2 text-sm text-gray-500 dark:text-slate-400">Chart: Samantha Klasfeld</figcaption>
-</figure>
+- Published 10 newsletter issues
+- Published the nine-part Biobank Intro Series (getting started with UK Biobank and All of Us data), launched the Beyond the Pipeline series, and ran member spotlights, interviews, and Tuesday Tactics
+- Added resources to the website, including upskilling links and partner communities
+- Launched BWIB's Instagram account
 
 <figure class="not-prose my-8">
   <img src="/annual-report/2026/website-traffic-newsletter-days.png" alt="Line chart of daily website visitors in 2026, with the biggest spikes on newsletter send days" loading="lazy" class="w-full rounded-lg bg-white p-3 border border-gray-200 dark:border-slate-600" />
-  <figcaption class="mt-2 text-sm text-gray-500 dark:text-slate-400">Chart: Samantha Klasfeld</figcaption>
+  <figcaption class="mt-2 text-sm text-gray-500 dark:text-slate-400">Our website traffic peaks on newsletter days. Chart: Samantha Klasfeld</figcaption>
 </figure>
-
-<!-- TODO (Communications chairs): add social media and Google Analytics numbers, new contributors, and other website work. -->
 
 ### Impact
 
-<!-- TODO (Communications chairs) -->
+Website reach grew about 7x in 2026, from 1,643 to 11,875 active users. Our new LinkedIn company page gained 1,410 followers, mostly Boston-based biotech and research professionals, and more than half of them are senior-level or above. Together with the newsletter (845 subscribers), Instagram, and Slack (up from 403 to 619 members), we can now reach a large part of the community for every event and post.
 
 ### 2027 Plans
 
@@ -209,7 +200,7 @@ The Communications Committee keeps members informed across social media, the new
 
 ## Podcast Committee
 
-<span class="text-purple-700 dark:text-purple-300">Saba Nafees (chair), Amulya Shastry, Dina Issakova, Sharvari Narendra</span>
+<span class="not-prose text-purple-700 dark:text-purple-300"><a href="https://www.linkedin.com/in/saba-nafees" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Saba Nafees</a> (chair), <a href="https://www.linkedin.com/in/amulya-shastry/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Amulya Shastry</a>, <a href="https://www.linkedin.com/in/dinaissakova/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Dina Issakova</a>, <a href="https://www.linkedin.com/in/sharvarinarendra" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Sharvari Narendra</a></span>
 
 ### Mission
 
@@ -218,8 +209,9 @@ The Communications Committee keeps members informed across social media, the new
 ### 2026 Accomplishments
 
 - Released 10 episodes of _A Coffee with CompBio_, 474 minutes (almost 8 hours) of listening, covering topics including New Year resolutions, hacking your way into computational biology, Claude Code for bioinformatics, neurodiversity in bioinformatics, academia versus industry, networking, and the data gap in women's health
+- More than 900 listens this year. The most popular episode was _Hacking Your Way into Computational Biology_, followed by _Claude Code for Bioinformatics_
 
-<!-- TODO (Podcast chair): add listener numbers and guests. -->
+<!-- TODO (Podcast chair): listens are 931 as of early December (Lorena's screenshot, dated 10/12/2026 in day/month format). Add guests. -->
 
 ### Impact
 
@@ -233,30 +225,71 @@ The Communications Committee keeps members informed across social media, the new
 
 ## Advocacy Committee
 
-<span class="text-purple-700 dark:text-purple-300">Amulya Shastry and Viveka Patil (co-chairs), Preshita Dave</span>
+<span class="not-prose text-purple-700 dark:text-purple-300"><a href="https://www.linkedin.com/in/amulya-shastry/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Amulya Shastry</a> and <a href="https://www.linkedin.com/in/viveka-patil-934b3123b" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Viveka Patil</a> (co-chairs), <a href="https://www.linkedin.com/in/preshitadave/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Preshita Dave</a>, <a href="https://www.linkedin.com/in/sharvarinarendra" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Sharvari Narendra</a></span>
 
 ### Mission
 
-The Advocacy Committee surveys the bioinformatics landscape to identify systemic gaps and biases in policies affecting women++, and advocates for and supports women++ in bioinformatics.
+The Advocacy Committee establishes pathways for women to ensure equitable leadership and decision-making roles by collecting, analyzing, and summarizing data on the state of gender diversity in bioinformatics and adjacent fields.
 
 ### 2026 Accomplishments
 
-<!-- TODO (Advocacy co-chairs): scholarships, panels, resource dashboard, survey work. -->
-<!-- TODO (Lina/Sammy): once the co-chairs send 2–3 numbers, add a small row of stat tiles here (same style as 2026 at a Glance). -->
+<figure class="not-prose my-8 rounded-lg border border-gray-200 dark:border-slate-600 p-6">
+  <figcaption class="mb-5 text-center text-lg font-bold text-gray-900 dark:text-slate-100">From data to action: Advocacy in 2026</figcaption>
+  <ol class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+    <li class="rounded-lg border-2 border-blue-500 dark:border-blue-400 bg-blue-50 dark:bg-gray-800 p-4">
+      <div class="flex items-center gap-2">
+        <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-blue-600 text-sm font-bold text-white">1</span>
+        <span class="text-sm font-bold uppercase tracking-wide text-blue-700 dark:text-blue-300">Listen</span>
+      </div>
+      <div class="mt-2 font-bold text-gray-900 dark:text-slate-100">Landscape survey</div>
+      <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">Promoted with the Cambridge Biotech Club, BCBB, and ASM to reach beyond BWIB</div>
+    </li>
+    <li class="rounded-lg border-2 border-purple-500 dark:border-purple-400 bg-purple-50 dark:bg-gray-800 p-4">
+      <div class="flex items-center gap-2">
+        <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-purple-600 text-sm font-bold text-white">2</span>
+        <span class="text-sm font-bold uppercase tracking-wide text-purple-700 dark:text-purple-300">Share</span>
+      </div>
+      <div class="mt-2 font-bold text-gray-900 dark:text-slate-100"><a href="/resources/survey-results" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Survey results dashboard</a></div>
+      <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">Published in June, so anyone can explore the state of our field</div>
+    </li>
+    <li class="rounded-lg border-2 border-pink-500 dark:border-pink-400 bg-pink-50 dark:bg-gray-800 p-4">
+      <div class="flex items-center gap-2">
+        <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-pink-600 text-sm font-bold text-white">3</span>
+        <span class="text-sm font-bold uppercase tracking-wide text-pink-700 dark:text-pink-300">Act</span>
+      </div>
+      <div class="mt-2 font-bold text-gray-900 dark:text-slate-100"><a href="https://luma.com/event/evt-ew18gzfxOFB5XSS" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Return to Work Panel</a></div>
+      <div class="mt-1 text-sm text-gray-700 dark:text-slate-300"><span class="font-bold">70</span> registered and about <span class="font-bold">30</span> joined live, for women coming back from career breaks</div>
+    </li>
+    <li class="rounded-lg border-2 border-orange-500 dark:border-orange-400 bg-orange-50 dark:bg-gray-800 p-4">
+      <div class="flex items-center gap-2">
+        <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-orange-600 text-sm font-bold text-white">4</span>
+        <span class="text-sm font-bold uppercase tracking-wide text-orange-700 dark:text-orange-300">Build</span>
+      </div>
+      <div class="mt-2 font-bold text-gray-900 dark:text-slate-100">Scholarship &amp; resources</div>
+      <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">A scholarship designed for underrepresented groups, students, and women returning to work, plus two resource dashboards in progress</div>
+    </li>
+  </ol>
+  <p class="mt-5 text-center text-sm text-gray-600 dark:text-slate-400">Next: fund the scholarships and launch Return to Work, part 2</p>
+</figure>
 
 ### Impact
 
-<!-- TODO (Advocacy co-chairs) -->
+The survey dashboard gives our community a data-driven look at our own field, and partner communities helped us reach beyond BWIB to collect it. The Return to Work Panel reached women navigating career breaks, and one attendee called it "reassuring and validating."
 
 ### 2027 Plans
 
-<!-- TODO (Advocacy co-chairs) -->
+<!-- TODO (Advocacy co-chairs): Viveka is still reviewing these goals (Amulya, Dec 5). -->
+
+- **Return to Work, part 2:** build a list of small open-source projects, with nf-core and other open-source foundations, that people returning to work can use to build their portfolio
+- **Scholarships:** raise the funds to launch the scholarships we designed in 2026
+- **Recognizing women leaders:** explore an annual recognition of women leaders in bioinformatics and computational biology
+- **Women speakers at conferences:** analyze speaker gender ratios at major conferences and work with organizers toward equal representation
 
 ---
 
 ## Career Mentorship Committee
 
-<span class="text-purple-700 dark:text-purple-300">Peili Zhang and Marissa Sumathipala (co-chairs), Aysheh Alrfooh, Dedeepya Mullapudi, Valisha Shah</span>
+<span class="not-prose text-purple-700 dark:text-purple-300">Peili Zhang and <a href="https://www.linkedin.com/in/marissa-sumathipala/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Marissa Sumathipala</a> (co-chairs), <a href="https://www.linkedin.com/in/aysheh-alrfooh/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Aysheh Alrfooh</a>, <a href="https://www.linkedin.com/in/dedeepyaurl/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Dedeepya Mullapudi</a>, <a href="https://www.linkedin.com/in/valisha/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Valisha Shah</a></span>
 
 ### Mission
 
@@ -270,8 +303,8 @@ The Career Mentorship Committee connects women and nonbinary people at different
     <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">mentor-mentee pairs in our first cohort</div>
   </div>
   <div class="rounded-lg border-2 border-purple-500 dark:border-purple-400 bg-purple-50 dark:bg-gray-800 p-4 text-center">
-    <div class="text-3xl font-bold text-purple-600 dark:text-purple-400">100%</div>
-    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">of responding mentees rated the program 4 or 5 out of 5</div>
+    <div class="text-3xl font-bold text-purple-600 dark:text-purple-400">4 or 5</div>
+    <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">out of 5, from every mentee who rated the program</div>
   </div>
   <div class="rounded-lg border-2 border-blue-500 dark:border-blue-400 bg-blue-50 dark:bg-gray-800 p-4 text-center">
     <div class="text-3xl font-bold text-blue-600 dark:text-blue-400">2</div>
@@ -323,7 +356,7 @@ The pilot showed strong demand from mentees and from senior leaders willing to m
 
 ## Sponsorship Committee
 
-<span class="text-purple-700 dark:text-purple-300">Emily Brodd and Prisni Rath (co-chairs), Liyang Diao</span>
+<span class="not-prose text-purple-700 dark:text-purple-300"><a href="https://www.linkedin.com/in/emily-lachtara/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Emily Brodd</a> and <a href="https://www.linkedin.com/in/prisni-r/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Prisni Rath</a> (co-chairs), <a href="https://www.linkedin.com/in/liyang-diao-90933461" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Liyang Diao</a></span>
 
 ### Mission
 
@@ -331,17 +364,15 @@ The Sponsorship Committee builds partnerships with companies and institutions ac
 
 ### 2026 Accomplishments
 
-- Raised $10,000 from 9 sponsors across industry and academia
-- Secured 3 Gold, 2 Silver, and 4 Bronze sponsors, including 2 universities (Brandeis, Boston University)
+- Raised $10,000 from 9 sponsors across industry and academia, including 2 universities
 
-**Sponsors**
+<div class="not-prose my-6 space-y-3 rounded-lg border border-gray-200 dark:border-slate-600 p-4">
+  <div class="flex flex-wrap items-center gap-2"><span class="w-16 text-sm font-bold text-gray-700 dark:text-slate-300">Gold</span><span class="rounded-full border border-amber-400 bg-amber-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">Seqera</span><span class="rounded-full border border-amber-400 bg-amber-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">Diamond Age</span><span class="rounded-full border border-amber-400 bg-amber-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">Zifo Technologies</span></div>
+  <div class="flex flex-wrap items-center gap-2"><span class="w-16 text-sm font-bold text-gray-700 dark:text-slate-300">Silver</span><span class="rounded-full border border-slate-400 bg-slate-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">Benchling</span><span class="rounded-full border border-slate-400 bg-slate-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">ZS</span></div>
+  <div class="flex flex-wrap items-center gap-2"><span class="w-16 text-sm font-bold text-gray-700 dark:text-slate-300">Bronze</span><span class="rounded-full border border-orange-400 bg-orange-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">Sprout Informatics</span><span class="rounded-full border border-orange-400 bg-orange-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">Brandeis University</span><span class="rounded-full border border-orange-400 bg-orange-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">BioTeam</span><span class="rounded-full border border-orange-400 bg-orange-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">Boston University</span></div>
+</div>
 
-- **Gold ($2,000):** Seqera, Diamond Age, Zifo Technologies
-- **Silver ($1,000):** Benchling, ZS
-- **Bronze ($500):** Sprout Informatics, Brandeis University, BioTeam, Boston University
-
-<!-- TODO (Diveena): confirm the $10,000 total against the treasurer's report before publishing. -->
-<!-- TODO (Sponsorship chart): Sammy's sponsorship-by-tier chart shows $9,500 from 8 Fall Fundraiser sponsors, while this section says $10,000 from 9. Add the chart once the total is reconciled. -->
+<!-- TODO (Diveena): confirm the $10,000 total against the treasurer's report before publishing. Sammy's chart shows $9,500 from 8 Fall Fundraiser sponsors. -->
 
 ### Impact
 
@@ -349,42 +380,66 @@ Sponsor funding covered the fall fundraiser events and other organizational expe
 
 ### 2027 Plans
 
-- Renew 2026 sponsors early in the year, prioritizing Gold and Silver partners
-- Build a model of sponsorship that does not directly contribute to or revolve around an event/fundraiser
-- Formalize year-long sponsor benefits and the invoicing process to shorten time to payment
-- Grow total sponsorship to $15,000 by adding 5 new sponsors
-- Recruit additional committee volunteers to expand outreach capacity!
+- Renew 2026 sponsors early, starting with Gold and Silver
+- Offer year-round sponsorships that aren't tied to a single event
+- Grow total sponsorship to $15,000 with 5 new sponsors
+- Recruit more committee volunteers
 
 ---
 
 ## Finance Committee
 
-<span class="text-purple-700 dark:text-purple-300">Diveena Becker (chair), Lorena Pantano, Francine Camacho</span>
+<span class="not-prose text-purple-700 dark:text-purple-300"><a href="https://www.linkedin.com/in/diveena-becker-5945a771/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Diveena Becker</a> (chair), <a href="https://www.linkedin.com/in/lpantano/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Lorena Pantano</a>, <a href="https://www.linkedin.com/in/francinecamacho" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Francine Camacho</a></span>
 
 ### Mission
 
-<!-- TODO (Finance chair) -->
+The Finance Committee oversees BWIB's financial stewardship, from budgeting and cash flow to financial filings and evaluating the feasibility of new programs and events.
 
 ### 2026 Accomplishments
 
-<!-- TODO (Finance chair): income and expenses overview, filings.
-Notes from the Nov 24 board meeting treasurer's report, for Diveena to confirm and decide what to publish:
-- Core operating cost ~$169/yr (website, MA annual report, MA Form PC)
-- Fall Fundraiser grossed ~$14K
-- Diverse revenue (sponsors, tickets, donations, t-shirts, Networking Without the Ick), which already meets the public-charity support test
-- Board approved an operating reserve policy (Nov 24)
-- Membership dues pilot starts January 1, 2027
--->
+- BWIB ends the year in good financial health, with income from sponsors, our Fall Fundraiser, ticket sales, and individual donations
+- The Fall Fundraiser was our largest source of income this year
+- Our core running costs stay low
+- In November, the Board approved an operating reserve so BWIB can cover its basic costs for the next three years
+
+<figure class="not-prose my-8 rounded-lg border border-gray-200 dark:border-slate-600 p-6">
+  <figcaption class="mb-5 text-center text-lg font-bold text-gray-900 dark:text-slate-100">How BWIB is funded</figcaption>
+  <div class="mx-auto flex max-w-2xl flex-col gap-4">
+    <div class="flex flex-col items-stretch gap-2 sm:flex-row sm:items-center">
+      <div class="flex-1 rounded-lg border-2 border-blue-500 dark:border-blue-400 bg-blue-50 dark:bg-gray-800 p-3 text-center text-sm font-bold text-gray-900 dark:text-slate-100">Fall Fundraiser, sponsors, event tickets, and donations</div>
+      <div class="text-center text-xl leading-none text-gray-400 dark:text-slate-500" aria-hidden="true"><span class="sm:hidden">&darr;</span><span class="hidden sm:inline">&rarr;</span></div>
+      <div class="flex-1 rounded-lg border-2 border-purple-500 dark:border-purple-400 bg-purple-50 dark:bg-gray-800 p-3 text-center text-sm text-gray-800 dark:text-slate-200"><span class="font-bold">Programming:</span> events, workshops, and community activities</div>
+    </div>
+    <div class="flex flex-col items-stretch gap-2 sm:flex-row sm:items-center">
+      <div class="flex-1 rounded-lg border-2 border-pink-500 dark:border-pink-400 bg-pink-50 dark:bg-gray-800 p-3 text-center text-sm font-bold text-gray-900 dark:text-slate-100">Membership dues <span class="ml-2 rounded-full bg-pink-600 px-2 py-0.5 text-xs font-bold text-white">New in 2027</span></div>
+      <div class="text-center text-xl leading-none text-gray-400 dark:text-slate-500" aria-hidden="true"><span class="sm:hidden">&darr;</span><span class="hidden sm:inline">&rarr;</span></div>
+      <div class="flex-1 rounded-lg border-2 border-purple-500 dark:border-purple-400 bg-purple-50 dark:bg-gray-800 p-3 text-center text-sm text-gray-800 dark:text-slate-200"><span class="font-bold">Core operations:</span> our website and state filings</div>
+    </div>
+    <div class="flex flex-col items-stretch gap-2 sm:flex-row sm:items-center">
+      <div class="flex-1 rounded-lg border-2 border-green-500 dark:border-green-400 bg-green-50 dark:bg-gray-800 p-3 text-center text-sm font-bold text-gray-900 dark:text-slate-100">Operating reserve</div>
+      <div class="text-center text-xl leading-none text-gray-400 dark:text-slate-500" aria-hidden="true"><span class="sm:hidden">&darr;</span><span class="hidden sm:inline">&rarr;</span></div>
+      <div class="flex-1 rounded-lg border-2 border-purple-500 dark:border-purple-400 bg-purple-50 dark:bg-gray-800 p-3 text-center text-sm text-gray-800 dark:text-slate-200"><span class="font-bold">Stability:</span> our basic costs covered for the next three years</div>
+    </div>
+  </div>
+</figure>
+
+### What We Learned
+
+Payment processing fees add up on big events, so we'll plan for them in future ticket prices.
+
+<!-- TODO (Diveena): matches the draft sent to Diveena on Dec 5 (Slack); not confirmed yet. Ask at the Dec 11 Luma Plus meeting. -->
 
 ### 2027 Plans
 
-<!-- TODO (Finance chair) -->
+- Hand over to our new Treasurer, Genevieve Baddoo, in January
+- File our 2026 federal and Massachusetts returns
+- Launch the membership pilot, so dues cover operations and event income funds programming
 
 ---
 
 ## Nominating & Governance Committee
 
-<span class="text-purple-700 dark:text-purple-300">Lina Faller (chair), Katie Hughes, Katie D'Aco, Petra Palenikova</span>
+<span class="not-prose text-purple-700 dark:text-purple-300"><a href="https://www.linkedin.com/in/linafaller/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Lina Faller</a> (chair), <a href="https://www.linkedin.com/in/hugheskj/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Katie Hughes</a>, <a href="https://www.linkedin.com/in/katiedaco/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Katie D'Aco</a>, <a href="https://www.linkedin.com/in/petra-palenikova-aa6330142/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Petra Palenikova</a></span>
 
 ### Mission
 
@@ -392,15 +447,14 @@ The Nominating & Governance Committee runs BWIB's elections and keeps how we gov
 
 ### 2026 Accomplishments
 
-- Built BWIB's first formal election process
+- Built BWIB's first formal election process, approved by the Board in November
 - Defined who BWIB's voting members are
 - Recruited a full 2027 officer slate
 - Organized our first Annual Members' Meeting (December 15)
-- Wrote the election procedure the Board approved in November
 
 ### 2027 Plans
 
-- The committee is chaired by the incoming Vice President, and is recruiting 1–2 members to run the 2027 election
+- Recruit 1–2 members to run the 2027 election, with the incoming Vice President as chair
 
 ---
 
