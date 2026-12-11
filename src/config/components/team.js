@@ -358,14 +358,12 @@ const team = {
       // Name: First and last name
       name: 'Dina Issakova',
       // Namelink: Member's Personal Website
-      //nameLink: 'https://www.linkedin.com/in/nishita-kalepalli/',
+      nameLink: 'https://www.linkedin.com/in/dinaissakova/',
       // Job Title
       title: 'Podcast Committee',
-      // Leadership team member Photo
-      //avatar: '/team/nishita-kalepalli.png',
       // Social links
       social: {
-        //linkedin: 'https://www.linkedin.com/in/nishita-kalepalli/',
+        linkedin: 'https://www.linkedin.com/in/dinaissakova/',
       },
     },
     // Lakshmi Kuttippurathu
@@ -524,10 +522,10 @@ const team = {
     // Davie Slocum
     {
       name: 'Davie Slocum',
-      nameLink: 'linkedin.com/in/davie-slocum-92a60a166',
+      nameLink: 'https://www.linkedin.com/in/davie-slocum-92a60a166/',
       title: 'Communications Committee',
       social: {
-        linkedin: 'linkedin.com/in/davie-slocum-92a60a166',
+        linkedin: 'https://www.linkedin.com/in/davie-slocum-92a60a166/',
       },
     },
     // Tracy A. Vu
