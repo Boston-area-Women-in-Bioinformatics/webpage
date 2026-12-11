@@ -34,10 +34,6 @@ export const headerData = {
           text: '2026 Annual Report',
           href: getPermalink('/about/annual-report-2026'),
         },
-        {
-          text: '2025 Annual Report',
-          href: getPermalink('/about/annual-report-2025'),
-        },
       ],
     },
     {
