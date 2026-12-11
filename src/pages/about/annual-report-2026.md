@@ -37,6 +37,9 @@ layout: '~/layouts/MarkdownLayout.astro'
     <a href="#nominating-governance-committee" class="block text-lg font-semibold text-purple-900 dark:text-purple-200 hover:text-pink-700 dark:hover:text-pink-300 transition-colors duration-200 pl-4 border-l-4 border-transparent hover:border-pink-500 py-1">
       Nominating & Governance Committee
     </a>
+    <a href="#past-reports" class="block text-lg font-semibold text-purple-900 dark:text-purple-200 hover:text-pink-700 dark:hover:text-pink-300 transition-colors duration-200 pl-4 border-l-4 border-transparent hover:border-pink-500 py-1">
+      Past Reports
+    </a>
   </nav>
 </div>
 
@@ -455,3 +458,10 @@ The Nominating & Governance Committee runs BWIB's elections and keeps how we gov
 ---
 
 Report compiled December 2026
+
+<section id="past-reports" class="not-prose my-12 rounded-lg border-2 border-dashed border-gray-300 dark:border-slate-600 bg-gray-50 dark:bg-slate-800 p-6 text-center">
+  <p class="text-xs font-semibold uppercase tracking-widest text-gray-500 dark:text-slate-300">Archive</p>
+  <h2 class="mt-1 text-xl font-bold text-gray-900 dark:text-slate-100">Past Reports</h2>
+  <p class="mt-2 text-gray-600 dark:text-slate-200">Looking for last year's report?</p>
+  <a href="/about/annual-report-2025" class="mt-4 inline-flex items-center gap-2 rounded-md border border-gray-300 dark:border-slate-500 bg-white dark:bg-slate-700 px-4 py-2 font-semibold text-gray-800 dark:text-slate-100 hover:border-primary hover:text-primary dark:hover:border-blue-300 dark:hover:text-blue-300 transition-colors duration-200">2025 Annual Report <span aria-hidden="true">&rarr;</span></a>
+</section>
