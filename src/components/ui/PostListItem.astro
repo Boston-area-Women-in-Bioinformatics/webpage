@@ -66,6 +66,8 @@ const getObjectPosition = (position?: 'top' | 'center' | 'bottom' | 'left' | 'ri
 };
 
 const objectPosition = getObjectPosition(post.imagePosition);
+// Letterbox fill behind `contain` images: match the newsletter card's dark background instead of a white frame.
+const imageBg = isNewsletter ? 'bg-white dark:bg-slate-800' : 'bg-white';
 ---
 
 <article
@@ -76,11 +78,13 @@ const objectPosition = getObjectPosition(post.imagePosition);
       (link ? (
         <a class="relative flex items-center justify-center group" href={link ?? 'javascript:void(0)'}>
           {isNew && <NewBadge />}
-          <div class="relative h-0 pb-[56.25%] md:pb-0 md:h-48 lg:h-52 overflow-hidden bg-white rounded shadow-lg w-full">
+          <div
+            class={`relative h-0 pb-[56.25%] md:pb-0 md:h-48 lg:h-52 overflow-hidden ${imageBg} rounded shadow-lg w-full`}
+          >
             {isRemoteImage ? (
               <img
                 src={image}
-                class={`absolute inset-0 ${objectFit} w-full h-full mb-6 rounded shadow-lg bg-white`}
+                class={`absolute inset-0 ${objectFit} w-full h-full mb-6 rounded shadow-lg ${imageBg}`}
                 style={`object-position: ${objectPosition};`}
                 alt={altText}
                 width="900"
@@ -91,7 +95,7 @@ const objectPosition = getObjectPosition(post.imagePosition);
             ) : (
               <Image
                 src={image}
-                class={`absolute inset-0 ${objectFit} w-full h-full mb-6 rounded shadow-lg bg-white`}
+                class={`absolute inset-0 ${objectFit} w-full h-full mb-6 rounded shadow-lg ${imageBg}`}
                 style={`object-position: ${objectPosition};`}
                 widths={[400, 900]}
                 width={900}
@@ -106,11 +110,13 @@ const objectPosition = getObjectPosition(post.imagePosition);
         </a>
       ) : (
         <div class="flex items-center justify-center">
-          <div class="relative h-0 pb-[56.25%] md:pb-0 md:h-48 lg:h-52 overflow-hidden bg-white rounded shadow-lg w-full">
+          <div
+            class={`relative h-0 pb-[56.25%] md:pb-0 md:h-48 lg:h-52 overflow-hidden ${imageBg} rounded shadow-lg w-full`}
+          >
             {isRemoteImage ? (
               <img
                 src={image}
-                class={`absolute inset-0 ${objectFit} w-full h-full mb-6 rounded shadow-lg bg-white`}
+                class={`absolute inset-0 ${objectFit} w-full h-full mb-6 rounded shadow-lg ${imageBg}`}
                 style={`object-position: ${objectPosition};`}
                 alt={altText}
                 width="900"
@@ -121,7 +127,7 @@ const objectPosition = getObjectPosition(post.imagePosition);
             ) : (
               <Image
                 src={image}
-                class={`absolute inset-0 ${objectFit} w-full h-full mb-6 rounded shadow-lg bg-white`}
+                class={`absolute inset-0 ${objectFit} w-full h-full mb-6 rounded shadow-lg ${imageBg}`}
                 style={`object-position: ${objectPosition};`}
                 widths={[400, 900]}
                 width={900}

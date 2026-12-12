@@ -106,6 +106,24 @@ All three live in `src/components/newsletter/` and use pastel tints (`bg-*-50` l
   />
   ```
 
+**Open roles / volunteer recruitment section:** render it with `<OpenRoles />` (`~/components/newsletter/OpenRoles.astro`) instead of one `###` section per committee with long bullet lists — readers skim a grid of committee cards rather than wading through every description. Pass `committees` as structured data: `name`, `href` (committee page, `utm_campaign=resource-page`), a one-sentence `pitch`, `roles` (`{ title, count?, detail?, lead?, time? }` — keep `detail` to one short line; `lead: true` adds a "Lead" badge for co-chair seats; `time` is a rough time-commitment tag like `'~1–2 hrs/mo'` — give ranges, not exact hours, and say in the intro that estimates are approximate), an optional `note`, and an optional `contact` (`{ label, href }`). A committee with more than 4 roles automatically spans the full width with a two-column role list. List committees with leadership openings first.
+
+```mdx
+import OpenRoles from '~/components/newsletter/OpenRoles.astro';
+
+<OpenRoles
+  committees={[
+    {
+      name: 'Podcast',
+      href: 'https://boston-wib.org/about/committees/podcast?utm_source=newsletter&utm_medium=email&utm_campaign=resource-page',
+      pitch: 'Produce Coffee with CompBio.',
+      roles: [{ title: 'Co-chairs', count: '2', lead: true }, { title: 'Production Manager', detail: 'Edit and publish episodes.' }],
+      contact: { label: 'Email the co-chairs', href: 'mailto:podcast@boston-wib.org' },
+    },
+  ]}
+/>
+```
+
 **Blog Bytes section (`## Blog Bytes`):** (also used for the Women+ Leader Spotlight intro, with `emailImageWidth={200}` for the square headshot) render each post as a `<BlogCard />` (`~/components/newsletter/BlogCard.astro`), not a hand-written image + text flex block with a separate button below it. The card replaces the per-post `###` heading (its title is rendered as an `<h3>` inside the card). Cover image on the left (on top on mobile) is cropped with `object-cover` to the card's height, so a short blurb doesn't leave empty space beside a small image. `eyebrow` (optional) is the series/category line, e.g. `'Beyond the Pipeline · Part 1'`. `html` is a template-literal string (same reasoning as `HighlightBox`). Posts in a series with its own campaign use that campaign's `utm_campaign` (e.g. `beyond-the-pipeline`, `women-leader-spotlight`) instead of `newsletter-NNN`.
 
 ```mdx
@@ -165,7 +183,7 @@ If not already clear from context, ask which issue (e.g. by issue number) is bei
 
 ## Step 2 — Write or Revise Section Content
 
-Apply the conventions above to any section the user wants written or changed. Do not touch the three boilerplate closing sections (`Get Involved`, `Executive Board`, `Social Media`) unless the user explicitly mentions a Slack invite update or other adjustment to `Get Involved`/`Social Media`.
+Apply the conventions above to any section the user wants written or changed. Do not touch the four boilerplate closing sections (`Get Involved`, `Don't Lose Us in Spam`, `Executive Board`, `Social Media`) unless the user explicitly mentions a Slack invite update or other adjustment to `Get Involved`/`Social Media`.
 
 **Executive Board is special** — in `.mdx` issues (008+), it renders live via `<ExecutiveBoard />` (`~/components/newsletter/ExecutiveBoard.astro`), which sources the current board directly from `exec` in `src/config/components/team.js`. It never needs manual edits — a board change is fixed by updating `team.js`, not the newsletter. Never replace it with a static image, and never add `<ExecutiveBoard />` to a plain `.md` issue (component imports only work in `.mdx` — see the `add-newsletter` command for why). Older issues (001–007) are `.md` and still use the static image; leave them as-is unless asked to migrate one.
 
@@ -174,7 +192,7 @@ Apply the conventions above to any section the user wants written or changed. Do
 Before finalizing, confirm:
 
 - Every `##` heading has a matching TOC entry, and every TOC entry points to a heading that exists
-- The three boilerplate sections are present, in order, at the end of the file, and listed in the TOC (`Get Involved` and `Social Media` verbatim; `Executive Board` as the `import ExecutiveBoard ...` + `<ExecutiveBoard />` component usage for `.mdx` issues, or the static image for legacy `.md` issues)
+- The four boilerplate sections are present, in order, at the end of the file, and listed in the TOC (`Get Involved` as the `<CTABox>`, `Don't Lose Us in Spam` inside `<WebOnly>` with `webOnly: true` on its TOC entry, and `Social Media`, all verbatim from the `add-newsletter` command; `Executive Board` as the `import ExecutiveBoard ...` + `<ExecutiveBoard />` component usage for `.mdx` issues, or the static image for legacy `.md` issues)
 - Every internal `boston-wib.org` link has the correct `utm_campaign` for this issue
 
 ## Step 4 — Freeze the Executive Board Snapshot (`.mdx` issues only, final step before sending)
