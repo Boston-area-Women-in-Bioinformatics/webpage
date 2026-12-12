@@ -2,7 +2,7 @@
 import Layout from '~/layouts/PageLayout.astro';
 import { SITE } from '~/config/site/config.js';
 import { SLACK_INVITE_URL, LINKEDIN_URL, INSTAGRAM_URL, LUMA_URL } from '~/config/social';
-// import Hero2 from '~/components/widgets/Hero2.astro'; // restore with mentorship section below
+import Hero2 from '~/components/widgets/Hero2.astro';
 import Features2 from '~/components/widgets/Features2.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
 //import eventImg from '~/../public/photos/2025/WIB_10Year_group_photo1.jpg'; // adjust path as needed
@@ -88,14 +88,13 @@ const metadata = {
     </div>
   </section>
 
-  {
-    /* Career Mentorship Program Call to Action — uncomment to restore for next cohort announcement
+  <!-- Career Mentorship Program Call to Action -->
   <section class="py-10 md:py-14 bg-gray-50 dark:bg-slate-800">
     <div class="max-w-7xl mx-auto px-4 md:px-6">
       <Hero2
         title="Career Mentorship Program"
         subtitle="Empowering women in bioinformatics to advance into leadership roles across academia and industry."
-        tagline="2025-2026 Cohort Matches Are Out!"
+        tagline="2027 Registration Opens Soon!"
         imageBefore={false}
         imageGap="lg:gap-8"
         padding="py-8 md:py-10 lg:py-0"
@@ -108,8 +107,9 @@ const metadata = {
         <Fragment slot="content">
           <div class="text-center lg:text-left mb-6">
             <p class="text-lg text-gray-700 dark:text-gray-300 mb-4">
-              The mentor-mentee matches for our 2025-2026 cohort have been sent out! Check your email for your match
-              details and next steps.
+              Building on our inaugural 2026 cohort, the 2027 Career Mentorship Program is coming! We welcome
+              pre-career, early-career, and mid-career mentees, and mid-career and senior leaders as mentors.
+              Registration is expected to open between December 14 and Christmas 2026.
             </p>
           </div>
           <div class="mt-6 text-center lg:text-left">
@@ -124,8 +124,6 @@ const metadata = {
       </Hero2>
     </div>
   </section>
-  */
-  }
 
   <!-- Upcoming Events Section -->
   <section class="py-10 md:py-14 bg-blue-50 dark:bg-blue-950 dark:text-gray-200">
