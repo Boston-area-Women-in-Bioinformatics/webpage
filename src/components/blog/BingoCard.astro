@@ -1,0 +1,268 @@
+---
+/**
+ * Interactive 5x5 bingo card for a blog post (.mdx).
+ *
+ * - The free space is always the center square and is always marked.
+ * - The other 24 items are shuffled once per browser and saved in localStorage
+ *   under `storageKey` (use a new key each year, e.g. `bwib-bingo-2027`).
+ *   Reset clears marks only; it never reshuffles.
+ * - "Copy my card link" encodes the order + marks in a `#card=` hash so a member
+ *   can open the same card in another browser.
+ * - Supports one card per page.
+ */
+interface Props {
+  items: string[];
+  storageKey: string;
+  title?: string;
+  freeLabel?: string;
+}
+
+const { items, storageKey, title, freeLabel = 'Free space' } = Astro.props;
+
+if (items.length !== 24) {
+  throw new Error(`BingoCard needs exactly 24 items (plus the free space); got ${items.length}.`);
+}
+
+// Server render: items in listed order, free space in the center. The script swaps in the shuffle.
+const cells = [...items.slice(0, 12), null, ...items.slice(12)];
+---
+
+<div data-bingo data-storage-key={storageKey} data-items={JSON.stringify(items)} class="not-prose my-8">
+  {title && <h2 class="text-2xl md:text-3xl font-bold font-heading text-center mb-4 dark:text-white">{title}</h2>}
+
+  <p
+    data-bingo-status
+    class="text-center text-sm sm:text-base text-gray-600 dark:text-slate-200 mb-4 transition-all"
+    aria-live="polite"
+  >
+  </p>
+
+  <div class="grid grid-cols-5 gap-1 sm:gap-2 max-w-2xl mx-auto print:gap-0">
+    {
+      cells.map((label, cell) =>
+        label === null ? (
+          <button
+            type="button"
+            data-cell={cell}
+            data-free
+            aria-pressed="true"
+            disabled
+            class="bingo-cell aspect-square flex items-center justify-center text-center p-1 sm:p-2 rounded-md sm:rounded-lg border-2 border-primary bg-primary text-white font-bold text-xs sm:text-sm leading-tight print:rounded-none print:border-black print:bg-white print:text-black"
+          >
+            ★ {freeLabel}
+          </button>
+        ) : (
+          <button
+            type="button"
+            data-cell={cell}
+            aria-pressed="false"
+            class="bingo-cell aspect-square flex items-center justify-center text-center p-1 sm:p-2 rounded-md sm:rounded-lg border-2 border-gray-200 dark:border-slate-600 bg-white dark:bg-slate-800 text-gray-800 dark:text-slate-100 text-[0.6rem] leading-tight sm:text-sm hover:border-primary dark:hover:border-blue-300 transition-colors print:rounded-none print:border-black print:bg-white print:text-black"
+          >
+            {label}
+          </button>
+        )
+      )
+    }
+  </div>
+
+  <div class="flex flex-wrap justify-center gap-3 mt-6 print:hidden">
+    <button type="button" data-bingo-copy class="btn-primary">Copy my card link</button>
+    <button type="button" data-bingo-print class="btn-secondary">Print</button>
+    <button type="button" data-bingo-reset class="btn-secondary">Reset board</button>
+  </div>
+
+  <div data-bingo-link-wrap class="hidden max-w-2xl mx-auto mt-4 print:hidden">
+    <label class="block text-sm text-gray-600 dark:text-slate-200 mb-1" for="bingo-link">
+      Copy this link to open your card in another browser:
+    </label>
+    <input
+      id="bingo-link"
+      data-bingo-link
+      type="text"
+      readonly
+      class="w-full rounded-md border border-gray-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-sm p-2 text-gray-800 dark:text-slate-100"
+    />
+  </div>
+</div>
+
+<!--
+  is:inline is required: post Content is rendered via render() in src/utils/blog.ts (not in the page),
+  so Astro never adds bundled component <script>s to the page. Plain JS only (no TypeScript).
+-->
+<script is:inline>
+  (function () {
+    const root = document.querySelector('[data-bingo]');
+    if (!root) return;
+
+    const FREE_CELL = 12;
+    const N = 24;
+    const LINES = [];
+    for (let i = 0; i < 5; i++) {
+      LINES.push([0, 1, 2, 3, 4].map((j) => i * 5 + j)); // rows
+      LINES.push([0, 1, 2, 3, 4].map((j) => j * 5 + i)); // columns
+    }
+    LINES.push([0, 6, 12, 18, 24], [4, 8, 12, 16, 20]); // diagonals
+
+    const MARKED = ['!border-primary', '!bg-blue-100', 'dark:!bg-blue-900', 'font-semibold'];
+    const WIN = ['ring-2', 'sm:ring-4', 'ring-accent', 'dark:ring-white'];
+    // Status line: normal vs. BINGO! styling (swapped, not layered, so size/color classes don't conflict)
+    const STATUS_NORMAL = ['text-sm', 'sm:text-base', 'text-gray-600', 'dark:text-slate-200'];
+    const STATUS_BINGO = ['text-2xl', 'sm:text-4xl', 'font-bold', 'font-heading', 'text-accent', 'dark:text-blue-300'];
+
+    // State: { order: order[k] = item index in the k-th non-free cell, marked: item indices }
+    const isValidOrder = (order) =>
+      Array.isArray(order) &&
+      order.length === N &&
+      new Set(order).size === N &&
+      order.every((n) => Number.isInteger(n) && n >= 0 && n < N);
+
+    const shuffled = () => {
+      const a = Array.from({ length: N }, (_, k) => k);
+      for (let k = a.length - 1; k > 0; k--) {
+        const j = Math.floor(Math.random() * (k + 1));
+        [a[k], a[j]] = [a[j], a[k]];
+      }
+      return a;
+    };
+
+    // Share code: 24 base-36 chars (order) + '.' + marked bitmask (by item index) in base 36.
+    const encode = (s) =>
+      s.order.map((n) => n.toString(36)).join('') + '.' + s.marked.reduce((mask, k) => mask | (1 << k), 0).toString(36);
+
+    const decode = (code) => {
+      const [o, m] = code.split('.');
+      if (!o || o.length !== N || m === undefined) return null;
+      const order = [...o].map((c) => parseInt(c, 36));
+      const mask = parseInt(m || '0', 36);
+      if (!isValidOrder(order) || Number.isNaN(mask) || mask < 0 || mask >= 1 << N) return null;
+      const marked = Array.from({ length: N }, (_, k) => k).filter((k) => mask & (1 << k));
+      return { order, marked };
+    };
+
+    const key = root.dataset.storageKey;
+    const items = JSON.parse(root.dataset.items);
+    const cells = [...root.querySelectorAll('[data-cell]')];
+    const status = root.querySelector('[data-bingo-status]');
+
+    const load = () => {
+      try {
+        const s = JSON.parse(localStorage.getItem(key) ?? 'null');
+        if (s && isValidOrder(s.order) && Array.isArray(s.marked)) {
+          return { order: s.order, marked: s.marked.filter((k) => Number.isInteger(k) && k >= 0 && k < N) };
+        }
+      } catch {
+        /* fall through */
+      }
+      return null;
+    };
+    const save = (s) => {
+      try {
+        localStorage.setItem(key, JSON.stringify(s));
+      } catch {
+        /* storage unavailable (e.g. private mode); card still works for this visit */
+      }
+    };
+
+    let state = load();
+
+    // A shared #card= link takes priority over this browser's saved card. Returns true if the card changed.
+    const importFromHash = () => {
+      const match = location.hash.match(/^#card=([0-9a-z.]+)$/i);
+      if (!match) return false;
+      let changed = false;
+      const incoming = decode(match[1].toLowerCase());
+      if (incoming) {
+        const differs = state && encode(state) !== encode(incoming);
+        if (!differs || confirm('Replace the bingo card saved in this browser with the card from this link?')) {
+          state = incoming;
+          save(state);
+          changed = true;
+        }
+      }
+      history.replaceState(null, '', location.pathname + location.search);
+      return changed;
+    };
+    importFromHash();
+
+    if (!state) {
+      state = { order: shuffled(), marked: [] };
+      save(state);
+    }
+
+    const itemAt = (cell) => state.order[cell < FREE_CELL ? cell : cell - 1];
+
+    const render = () => {
+      const marked = new Set(state.marked);
+      const isMarked = (cell) => cell === FREE_CELL || marked.has(itemAt(cell));
+
+      cells.forEach((btn) => {
+        const cell = Number(btn.dataset.cell);
+        btn.classList.remove(...WIN);
+        if (cell === FREE_CELL) return;
+        const on = isMarked(cell);
+        btn.textContent = items[itemAt(cell)];
+        btn.setAttribute('aria-pressed', String(on));
+        MARKED.forEach((c) => btn.classList.toggle(c, on));
+      });
+
+      const wins = LINES.filter((line) => line.every(isMarked));
+      wins.flat().forEach((cell) => cells[cell].classList.add(...WIN));
+
+      const done = marked.size + 1;
+      const bingo = wins.length > 0;
+      STATUS_NORMAL.forEach((c) => status.classList.toggle(c, !bingo));
+      STATUS_BINGO.forEach((c) => status.classList.toggle(c, bingo));
+      status.textContent = bingo
+        ? `BINGO! ${wins.length > 1 ? `${wins.length} lines · ` : ''}${done} / 25 done`
+        : `${done} / 25 done`;
+    };
+
+    cells.forEach((btn) => {
+      const cell = Number(btn.dataset.cell);
+      if (cell === FREE_CELL) return;
+      btn.addEventListener('click', () => {
+        const item = itemAt(cell);
+        const marked = new Set(state.marked);
+        if (marked.has(item)) marked.delete(item);
+        else marked.add(item);
+        state = { order: state.order, marked: [...marked].sort((a, b) => a - b) };
+        save(state);
+        render();
+      });
+    });
+
+    root.querySelector('[data-bingo-reset]').addEventListener('click', () => {
+      if (!confirm('Clear all your marks? Your squares stay in the same order.')) return;
+      state = { order: state.order, marked: [] };
+      save(state);
+      render();
+    });
+
+    root.querySelector('[data-bingo-print]').addEventListener('click', () => window.print());
+
+    const copyBtn = root.querySelector('[data-bingo-copy]');
+    const linkWrap = root.querySelector('[data-bingo-link-wrap]');
+    const linkInput = root.querySelector('[data-bingo-link]');
+    copyBtn.addEventListener('click', async () => {
+      const url = `${location.origin}${location.pathname}#card=${encode(state)}`;
+      linkInput.value = url;
+      try {
+        await navigator.clipboard.writeText(url);
+        const label = copyBtn.textContent;
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => (copyBtn.textContent = label), 2000);
+      } catch {
+        linkWrap.classList.remove('hidden');
+        linkInput.select();
+      }
+    });
+
+    render();
+
+    // Pasting a #card= link into a tab that already has this page open changes only the hash,
+    // which doesn't reload the page — so pick it up here too.
+    window.addEventListener('hashchange', () => {
+      if (importFromHash()) render();
+    });
+  })();
+</script>
