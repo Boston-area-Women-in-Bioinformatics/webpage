@@ -4,8 +4,9 @@
 // readers can skim every opening without wading through long per-committee
 // sections. Passed as structured props (not JSX children) for the same reason
 // as HighlightBox. Roles with `lead: true` get a "Lead" badge and `time` shows
-// a rough time-commitment tag; a committee with more than 4 roles spans the
-// full grid width with a two-column role list, and a half-width card left
+// a rough time-commitment tag; a committee with more than 4 roles (or
+// `wide: true`) spans the full grid width with a two-column role list, and a
+// half-width card left
 // alone in its row stretches to fill it. On the newsletter email route it
 // renders stacked inline-styled tables instead (see src/utils/newsletterEmail.ts).
 import { EMAIL, isNewsletterEmailRender } from '~/utils/newsletterEmail';
@@ -18,16 +19,19 @@ export interface Props {
     roles: Array<{ title: string; count?: string; detail?: string; lead?: boolean; time?: string }>;
     note?: string;
     contact?: { label: string; href: string };
+    /** Force full width (two-column role list). Defaults to true when there are more than 4 roles. */
+    wide?: boolean;
   }>;
 }
 
 const { committees } = Astro.props;
 const isEmail = isNewsletterEmailRender(Astro.url);
+const isWide = (c: Props['committees'][number]) => c.wide ?? c.roles.length > 4;
 
-// Which cards span both grid columns: committees with more than 4 roles, plus
+// Which cards span both grid columns: wide committees (see isWide), plus
 // any half-width card that would otherwise sit alone in its row (before a
 // full-width card, or last), so the two-column grid never leaves an empty gap.
-const fullWidth = committees.map((c) => c.roles.length > 4);
+const fullWidth = committees.map(isWide);
 let unpaired = -1;
 fullWidth.forEach((wide, i) => {
   if (wide) {
@@ -93,7 +97,7 @@ if (unpaired >= 0) fullWidth[unpaired] = true;
           </h3>
           <p class="mb-4 mt-1 text-base leading-snug text-slate-600 dark:text-slate-300">{c.pitch}</p>
           <ul
-            class={`m-0 grid list-none gap-x-6 gap-y-3 p-0 text-base text-slate-800 dark:text-slate-200 ${c.roles.length > 4 ? 'sm:grid-cols-2' : ''}`}
+            class={`m-0 grid list-none gap-x-6 gap-y-3 p-0 text-base text-slate-800 dark:text-slate-200 ${isWide(c) ? 'sm:grid-cols-2' : ''}`}
           >
             {c.roles.map((r) => (
               <li>
