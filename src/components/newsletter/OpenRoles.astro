@@ -121,11 +121,9 @@ if (unpaired >= 0) fullWidth[unpaired] = true;
           </ul>
           {c.note && <p class="mb-0 mt-3 text-sm italic text-slate-500 dark:text-slate-400">{c.note}</p>}
           {c.contact && (
-            <a
-              href={c.contact.href}
-              class="mt-auto pt-4 text-md font-semibold text-primary hover:underline dark:text-blue-300"
-            >
-              {c.contact.label} →
+            <a href={c.contact.href} class="mt-auto pt-4 font-semibold text-primary hover:underline dark:text-blue-300">
+              {/* non-breaking space keeps the arrow from wrapping onto its own line */}
+              {c.contact.label}&nbsp;→
             </a>
           )}
         </div>
