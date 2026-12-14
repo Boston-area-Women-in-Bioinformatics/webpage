@@ -1,5 +1,5 @@
 ---
-publishDate: 2026-12-13
+publishDate: 2026-12-14
 title: 'Women+ Leader Spotlight: Jennifer Wortman'
 slug: 'blog/interview/women-leader-spotlight-jennifer-wortman'
 author: 'Dedeepya Mullapudi'
