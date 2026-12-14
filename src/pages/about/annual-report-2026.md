@@ -45,17 +45,15 @@ layout: '~/layouts/MarkdownLayout.astro'
 
 ## President's Message
 
-As 2026 comes to a close, we want to thank our volunteers, sponsors, speakers, partners and members. Every event, post and podcast episode in this report started with someone giving their time.
+In many ways, 2026 has been a transformational year for Boston Women in Bioinformatics. This year was full of events and speakers, workshops and podcast episodes. Our best attended events were our New Year social in January, the Lightning Talks we co-hosted with BCBB, and our 2nd Annual Fall Fundraiser, which highlighted the gaps and opportunities in women's health, exactly where this organization is meant to lead.
 
-This year we hosted or co-hosted 26 events, with something on the calendar every month, and shared 20 more from partner organizations. The data gap in women's health kept coming up: in our book club, on the blog, on the podcast, and at our Fall Fundraiser, which had our best turnout yet.
+It is a great moment to pause and thank our volunteers, speakers, partners, and sponsors, who gave so generously of their time and funds to make our year the success it has been. BWIB is 100% volunteer-run, and it fills me with awe to see people donate their time and effort to make the organization work better and better.
 
-Last year we said we were working on a survey about the state of our field. In June we published [the results](/resources/survey-results), and anyone can explore them on our website.
+My hope for 2026 was to grow BWIB into a more sustained organization, and we have certainly made great strides. Our non-profit status has allowed us to raise money to fund events, research, and hands-on workshops. We fully staffed our Board and held meetings where we discussed and voted on important organizational decisions. I am so thankful to all the Board members for giving their time and expertise.
 
-Our Luma calendar more than doubled this year. Many of you came to your first BWIB event in 2026, and we hope to see you again in 2027.
+I came to the role of President last year with some big shoes to fill, taking over for Lorena Pantano, who had run the organization for 10 years. As I transition to the role of Immediate Past President and hand over leadership, I am a little more tired, a bit scattered, but always inspired by the will and dedication of our Executive Committee, my Co-Chair and Vice President, Lina Faller, and all the people who make BWIB the destination for computational biologists and bioinformaticians seeking to find sisterhood and community, in Boston and around the world.
 
-We also spent time on how BWIB is run. We held our first formal election, and on December 15 our members elected Liyang Diao as Vice President, Genevieve Baddoo as Treasurer and Sakina Saif as Secretary. <!-- TODO (Lina): confirm after the Dec 15 vote. -->
-
-In 2027, Lina takes over as President, and Yevgenia stays on the board as Immediate Past President. Our mentorship program starts its second cohort, with a new track for students. Our New Year social, Lightning Talks and Fall Fundraiser are all coming back. Every committee is looking for volunteers, so if you've been thinking about getting involved, reach out to any of us.
+I will close this message with a plea: Every committee is looking for volunteers. So if you have benefited from our work, this year or in the past 11, please consider helping out. I promise you will find it rewarding and fulfilling.
 
 Thank you for being part of this community.
 
@@ -63,7 +61,13 @@ Thank you for being part of this community.
 
 Yevgenia Khodor Tolan, President, Boston Women in Bioinformatics
 
-Lina Faller, Vice President, Boston Women in Bioinformatics
+### Looking ahead to 2027
+
+This year we also held our first formal election. On December 15, our members elected Liyang Diao as Vice President, Genevieve Baddoo as Treasurer and Sakina Saif as Secretary. <!-- TODO (Lina): confirm after the Dec 15 vote. -->
+
+In 2027, I take over as President, and Yevgenia stays on the board as Immediate Past President. Our mentorship program starts its second cohort, with a new track for students, and the New Year social, Lightning Talks and Fall Fundraiser are all coming back. If you've been thinking about getting involved, reach out to me or any of our committee chairs. I'm looking forward to the year ahead with all of you.
+
+Lina Faller, incoming President, Boston Women in Bioinformatics
 
 ---
 
