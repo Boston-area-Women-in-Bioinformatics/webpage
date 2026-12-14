@@ -59,6 +59,8 @@ Thank you for being part of this community.
 
 **With gratitude,**
 
+<img src="/annual-report/2026/yevgenia-signature.png" alt="Yevgenia" height="68" class="not-prose my-2 h-[68px] w-auto dark:invert" loading="lazy" />
+
 Yevgenia Khodor Tolan, President, Boston Women in Bioinformatics
 
 ### Looking ahead to 2027
@@ -66,6 +68,8 @@ Yevgenia Khodor Tolan, President, Boston Women in Bioinformatics
 This year we also held our first formal election. On December 15, our members elected Liyang Diao as Vice President, Genevieve Baddoo as Treasurer and Sakina Saif as Secretary. <!-- TODO (Lina): confirm after the Dec 15 vote. -->
 
 In 2027, I take over as President, and Yevgenia stays on the board as Immediate Past President. Our mentorship program starts its second cohort, with a new track for students, and the New Year social, Lightning Talks and Fall Fundraiser are all coming back. If you've been thinking about getting involved, reach out to me or any of our committee chairs. I'm looking forward to the year ahead with all of you.
+
+<img src="/annual-report/2026/lina-signature.png" alt="Lina" height="56" class="not-prose my-2 h-[56px] w-auto dark:invert" loading="lazy" />
 
 Lina Faller, incoming President, Boston Women in Bioinformatics
 
