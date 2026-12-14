@@ -215,22 +215,13 @@ Website reach grew about 7x in 2026, from 1,643 to 11,875 active users. Our new 
 
 ### Mission
 
-<!-- TODO (Podcast chair) -->
+The Podcast Committee produces _A Coffee with CompBio_, sharing conversations about career paths, challenges, and insights in computational biology.
 
 ### 2026 Accomplishments
 
 - Released 10 episodes of _A Coffee with CompBio_, 474 minutes (almost 8 hours) of listening, covering topics including New Year resolutions, hacking your way into computational biology, Claude Code for bioinformatics, neurodiversity in bioinformatics, academia versus industry, networking, and the data gap in women's health
 - More than 900 listens this year. The most popular episode was _Hacking Your Way into Computational Biology_, followed by _Claude Code for Bioinformatics_
 
-<!-- TODO (Podcast chair): listens are 931 as of early December (Lorena's screenshot, dated 10/12/2026 in day/month format). Add guests. -->
-
-### Impact
-
-<!-- TODO (Podcast chair) -->
-
-### 2027 Plans
-
-<!-- TODO (Podcast chair) -->
 
 ---
 
@@ -371,7 +362,7 @@ The Sponsorship Committee builds partnerships with companies and institutions ac
 
 ### 2026 Accomplishments
 
-- Raised $10,000 from 9 sponsors across industry and academia, including 2 universities
+- Raised nearly $10,000 from sponsors across industry and academia, including 2 universities
 
 <div class="not-prose my-6 space-y-3 rounded-lg border border-gray-200 dark:border-slate-600 p-4">
   <div class="flex flex-wrap items-center gap-2"><span class="w-16 text-sm font-bold text-gray-700 dark:text-slate-300">Gold</span><span class="rounded-full border border-amber-400 bg-amber-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">Seqera</span><span class="rounded-full border border-amber-400 bg-amber-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">Diamond Age</span><span class="rounded-full border border-amber-400 bg-amber-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">Zifo Technologies</span></div>
@@ -379,7 +370,6 @@ The Sponsorship Committee builds partnerships with companies and institutions ac
   <div class="flex flex-wrap items-center gap-2"><span class="w-16 text-sm font-bold text-gray-700 dark:text-slate-300">Bronze</span><span class="rounded-full border border-orange-400 bg-orange-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">Sprout Informatics</span><span class="rounded-full border border-orange-400 bg-orange-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">Brandeis University</span><span class="rounded-full border border-orange-400 bg-orange-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">BioTeam</span><span class="rounded-full border border-orange-400 bg-orange-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">Boston University</span></div>
 </div>
 
-<!-- TODO (Diveena): confirm the $10,000 total against the treasurer's report before publishing. Sammy's chart shows $9,500 from 8 Fall Fundraiser sponsors. -->
 
 ### Impact
 
