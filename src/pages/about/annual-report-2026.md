@@ -77,8 +77,6 @@ Lina Faller, incoming President, Boston Women in Bioinformatics
 
 ## 2026 at a Glance
 
-<!-- Numbers from Samantha Klasfeld's committee submission form (Dec 3, 2026). Sources: BWIB events list (Jan 15 to Dec 4), Luma export (Nov 30), Slack analytics (Jan 1 to Nov 30), Google Group members (Nov), Google Analytics (Jan 1 to Dec 1; 2025: Jan 30 to Dec 30), LinkedIn page analytics (Jan 1 to Nov 30). Refresh before publishing. -->
-
 <div class="not-prose grid grid-cols-2 sm:grid-cols-3 gap-4 my-8">
   <div class="rounded-lg border-2 border-blue-500 dark:border-blue-400 bg-blue-50 dark:bg-gray-800 p-4 text-center">
     <div class="text-3xl font-bold text-blue-600 dark:text-blue-400">26</div>
@@ -222,7 +220,6 @@ The Podcast Committee produces _A Coffee with CompBio_, sharing conversations ab
 - Released 10 episodes of _A Coffee with CompBio_, 474 minutes (almost 8 hours) of listening, covering topics including New Year resolutions, hacking your way into computational biology, Claude Code for bioinformatics, neurodiversity in bioinformatics, academia versus industry, networking, and the data gap in women's health
 - More than 900 listens this year. The most popular episode was _Hacking Your Way into Computational Biology_, followed by _Claude Code for Bioinformatics_
 
-
 ---
 
 ## Advocacy Committee
@@ -279,8 +276,6 @@ The Advocacy Committee establishes pathways for women to ensure equitable leader
 The survey dashboard gives our community a data-driven look at our own field, and partner communities helped us reach beyond BWIB to collect it. The Return to Work Panel reached women navigating career breaks.
 
 ### 2027 Plans
-
-<!-- TODO (Advocacy co-chairs): Viveka is still reviewing these goals (Amulya, Dec 5). -->
 
 - **Return to Work, part 2:** build a list of small open-source projects, with nf-core and other open-source foundations, that people returning to work can use to build their portfolio
 - **Scholarships:** raise the funds to launch the scholarships we designed in 2026
@@ -370,7 +365,6 @@ The Sponsorship Committee builds partnerships with companies and institutions ac
   <div class="flex flex-wrap items-center gap-2"><span class="w-16 text-sm font-bold text-gray-700 dark:text-slate-300">Bronze</span><span class="rounded-full border border-orange-400 bg-orange-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">Sprout Informatics</span><span class="rounded-full border border-orange-400 bg-orange-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">Brandeis University</span><span class="rounded-full border border-orange-400 bg-orange-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">BioTeam</span><span class="rounded-full border border-orange-400 bg-orange-50 dark:bg-gray-800 px-3 py-1 text-sm text-gray-800 dark:text-slate-200">Boston University</span></div>
 </div>
 
-
 ### Impact
 
 Sponsor funding covered the fall fundraiser events and other organizational expenses, so BWIB could keep programming accessible to members. These partnerships also connect our community directly with employers and academic institutions, which creates visibility and career pathways for women in bioinformatics.
@@ -424,8 +418,6 @@ The Finance Committee oversees BWIB's financial stewardship, from budgeting and 
 
 Payment processing fees add up on big events, so we'll plan for them in future ticket prices.
 
-<!-- TODO (Diveena): matches the draft sent to Diveena on Dec 5 (Slack); not confirmed yet. Ask at the Dec 11 Luma Plus meeting. -->
-
 ### 2027 Plans
 
 - Hand over to our new Treasurer, Genevieve Baddoo, in January
@@ -440,7 +432,7 @@ Payment processing fees add up on big events, so we'll plan for them in future t
 
 ### Mission
 
-The Nominating & Governance Committee runs BWIB's elections and keeps how we govern ourselves clear, fair, and in line with our bylaws. <!-- TODO (Lina): check this wording. -->
+The Nominating & Governance Committee runs BWIB's elections and keeps how we govern ourselves clear, fair, and in line with our bylaws.
 
 ### 2026 Accomplishments
 
