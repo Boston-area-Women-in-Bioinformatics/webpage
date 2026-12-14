@@ -102,7 +102,7 @@ Lina Faller, Vice President, Boston Women in Bioinformatics
 
 ## Events Committee
 
-<span class="not-prose text-purple-700 dark:text-purple-300"><a href="https://www.linkedin.com/in/diveena-becker-5945a771/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Diveena Becker</a> and <a href="https://www.linkedin.com/in/liyang-diao-90933461" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Liyang Diao</a> (co-chairs), <a href="https://www.linkedin.com/in/shayna-simonstein-02410525/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Shayna Stein</a>, <a href="https://www.linkedin.com/in/ozgeevrimtasdemiryilmaz/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Ozge Tasdemir Yilmaz</a>, <a href="https://www.linkedin.com/in/lakshmikc/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Lakshmi Kuttippurathu</a>, <a href="https://www.linkedin.com/in/samantha-klasfeld/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Samantha Klasfeld</a></span>
+<span class="not-prose text-purple-700 dark:text-purple-300"><a href="https://www.linkedin.com/in/diveena-becker-5945a771/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Diveena Becker</a> and <a href="https://www.linkedin.com/in/liyang-diao-90933461" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Liyang Diao</a> (co-chairs), <a href="https://www.linkedin.com/in/petra-palenikova-aa6330142/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Petra Palenikova</a>, <a href="https://www.linkedin.com/in/samantha-klasfeld/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Samantha Klasfeld</a>, <a href="https://www.linkedin.com/in/lakshmikc/" class="underline decoration-dotted underline-offset-4 hover:decoration-solid">Lakshmi Kuttippurathu</a>, Iqra Amin</span>
 
 ### Mission
 
@@ -126,9 +126,9 @@ The Events Committee brings the Boston bioinformatics and computational biology 
 </div>
 
 - **Fall Fundraiser:** _The Data, Tech, and Opportunities Driving a New Era of Women's Health_ (October 1), with a keynote by Dr. Kelle Moley of Eli Lilly and a panel on women's health data
-- **Technical workshops:** Single Cell Basics (sponsored by Sprout Informatics), the four-part LLM Literacy series, an nf-core Hackathon site, and Lightning Talks with BCBB (sponsored by Seqera)
+- **Technical workshops:** Single Cell Basics (sponsored by Sprout Informatics), the four-part LLM Literacy series, and an nf-core Hackathon site
 - **Career events:** Networking Without the Ick, Take Up Space, the Return to Work Panel, and an Ask Us Anything with Sprout Informatics
-- **Community:** 7 Byte and Bite lunches, Family Day at Danehy Park, and a book club
+- **Community:** Lightning Talks with BCBB (sponsored by Seqera), 7 Byte and Bite lunches, Family Day at Danehy Park, and a book club
 - **Partnerships:** BWIB was named a Strategic Partner of the Women's HealthX conference, ran a DNA by Design booth at the Cambridge Science Carnival, and secured member discounts for DataDrivenPharma, Bio-IT World, and Brandeis University's Master's program in Bioinformatics
 
 **Our biggest events**
