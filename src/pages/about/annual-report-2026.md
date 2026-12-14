@@ -128,7 +128,7 @@ The Events Committee brings the Boston bioinformatics and computational biology 
     <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">out of 5, the average attendee rating</div>
   </div>
   <div class="rounded-lg border-2 border-purple-500 dark:border-purple-400 bg-purple-50 dark:bg-gray-800 p-4 text-center">
-    <div class="text-3xl font-bold text-purple-600 dark:text-purple-400">20</div>
+    <div class="text-3xl font-bold text-purple-600 dark:text-purple-400">20+</div>
     <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">partner events shared with our community</div>
   </div>
 </div>
