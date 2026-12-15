@@ -6,7 +6,7 @@ author: 'Dedeepya Mullapudi'
 authorUrl: 'https://www.linkedin.com/in/dedeepyaurl/'
 image: '/team/Jennifer_Wortman.jpeg'
 imageAlt: 'Jennifer Wortman, featured in BWIB’s November Women+ Leader Spotlight'
-imageDescription: 'Dr. Jennifer Wortman, President & Managing Director at BioTeam.'
+imageDescription: 'Jennifer Wortman, President & Managing Director at BioTeam.'
 imagePosition: contain
 category: 'Interview'
 tags:
