@@ -23,6 +23,7 @@ function toClientEvent(e: CollectionEntry<'event'>) {
     endDate: e.data.endDate?.toISOString() ?? null,
     location: e.data.location || [],
     imageSrc: e.data.image.src,
+    imageDarkSrc: e.data.image.darkSrc ?? null,
     imageAlt: e.data.image.alt,
     imgpos: e.data.imgpos ?? '',
     href: e.data.detailsUrl ?? `/events/${e.data.slug ?? e.id}`,
@@ -66,6 +67,7 @@ for (const [seriesName, parts] of seriesGroups) {
       endDate: (last.data.endDate ?? last.data.dateTime).toISOString(),
       location: first.data.location || [],
       imageSrc: first.data.image.src,
+      imageDarkSrc: first.data.image.darkSrc ?? null,
       imageAlt: first.data.image.alt,
       imgpos: first.data.imgpos ?? '',
       href: first.data.detailsUrl ?? `/events/${first.data.slug ?? first.id}`,
@@ -248,13 +250,20 @@ const metadata = {
         ? `<span class="text-xs font-medium text-gray-500 dark:text-slate-400 mb-1 block">Part ${event.seriesPart} of ${event.seriesTotal}</span>`
         : '';
 
+    // Mirrors EventImage.astro: with a dark-mode variant, render both and let the theme hide one.
+    const imgClass = `w-full md:h-48 md:w-48 h-auto object-cover ${event.imgpos}`;
+    const imageHtml = event.imageDarkSrc
+      ? `<span class="contents dark:hidden"><img src="${event.imageSrc}" alt="${event.imageAlt}" class="${imgClass}" loading="lazy" /></span>` +
+        `<span class="hidden dark:contents"><img src="${event.imageDarkSrc}" alt="${event.imageAlt}" class="${imgClass}" loading="lazy" /></span>`
+      : `<img src="${event.imageSrc}" alt="${event.imageAlt}" class="${imgClass}" loading="lazy" />`;
+
     const dateHtml = event.isSeriesSummary
       ? `${formatDate(event.dateTime)} – ${formatDate(event.endDate)}`
       : formatDate(event.dateTime);
 
     return `
       <div class="rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-700 shadow overflow-hidden flex flex-col md:flex-row">
-        <img src="${event.imageSrc}" alt="${event.imageAlt}" class="w-full md:h-48 md:w-48 h-auto object-cover ${event.imgpos}" loading="lazy" />
+        ${imageHtml}
         <div class="p-4 flex-1">
           ${seriesBadge}
           ${partnerBadge}

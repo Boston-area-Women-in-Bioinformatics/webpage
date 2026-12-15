@@ -7,7 +7,7 @@ chairs:
   - 'Peili Zhang'
   - 'Marissa Sumathipala'
 members:
-  - 'Aysheh Alrfooh'
+  - 'Dedeepya Mullapudi'
 ---
 
 ## About

@@ -183,6 +183,8 @@ const eventCollection = defineCollection({
         image: z.object({
           src: z.string(),
           alt: z.string(),
+          // Optional dark-mode variant (e.g. a logo with white text); EventImage.astro swaps by theme.
+          darkSrc: z.string().optional(),
         }),
         imgpos: z.string().optional().default('object-top object-cover'),
         // Optional poster/flyer shown only on the individual event page
