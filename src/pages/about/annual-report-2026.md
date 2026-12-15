@@ -65,7 +65,7 @@ Yevgenia Khodor Tolan, President, Boston Women in Bioinformatics
 
 ### Looking ahead to 2027
 
-This year we also held our first formal election. On December 15, our members elected Liyang Diao as Vice President, Genevieve Baddoo as Treasurer and Sakina Saif as Secretary. <!-- TODO (Lina): confirm after the Dec 15 vote. -->
+This year we also held our first formal election. At our first Annual Members' Meeting on December 15, our members unanimously elected Liyang Diao as Vice President, Genevieve Baddoo as Treasurer and Sakina Saif as Secretary. They also confirmed Katie Hughes and Francine Camacho, who are continuing on the Board for the second year of their terms. Congratulations to all five, and thank you to everyone who voted!
 
 In 2027, I take over as President, and Yevgenia stays on the board as Immediate Past President. Our mentorship program starts its second cohort, with a new track for students, and the New Year social, Lightning Talks and Fall Fundraiser are all coming back. If you've been thinking about getting involved, reach out to me or any of our committee chairs. I'm looking forward to the year ahead with all of you.
 
@@ -438,8 +438,8 @@ The Nominating & Governance Committee runs BWIB's elections and keeps how we gov
 
 - Built BWIB's first formal election process, approved by the Board in November
 - Defined who BWIB's voting members are
-- Recruited a full 2027 officer slate
-- Organized our first Annual Members' Meeting (December 15)
+- Recruited a full 2027 officer slate, with all three officers elected unanimously
+- Organized our first Annual Members' Meeting on December 15, where members also confirmed two continuing directors
 
 ### 2027 Plans
 
