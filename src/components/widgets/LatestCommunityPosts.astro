@@ -188,7 +188,7 @@ const instanceId = `carousel-${Math.random().toString(36).slice(2, 9)}`;
                   getPostCardData(post, false);
                 return (
                   <a href={href} class="relative flex w-full flex-shrink-0 flex-col bg-white dark:bg-slate-700">
-                    {isNew && <NewBadge />}
+                    {isNew && <NewBadge class="absolute top-3 left-3 z-10" />}
                     {cardImage &&
                       (isRemoteImage ? (
                         <img
