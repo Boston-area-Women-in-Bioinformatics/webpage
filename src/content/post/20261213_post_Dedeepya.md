@@ -1,6 +1,6 @@
 ---
 publishDate: 2026-12-14
-title: 'Women+ Leader Spotlight: Jennifer Wortman'
+title: 'Embracing Change: Jennifer Wortman on Career Growth and Leadership'
 slug: 'blog/interview/women-leader-spotlight-jennifer-wortman'
 author: 'Dedeepya Mullapudi'
 authorUrl: 'https://www.linkedin.com/in/dedeepyaurl/'
