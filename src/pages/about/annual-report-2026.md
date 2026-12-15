@@ -10,6 +10,9 @@ layout: '~/layouts/MarkdownLayout.astro'
     <a href="#presidents-message" class="block text-lg font-semibold text-purple-900 dark:text-purple-200 hover:text-pink-700 dark:hover:text-pink-300 transition-colors duration-200 pl-4 border-l-4 border-transparent hover:border-pink-500 py-1">
       President's Message
     </a>
+    <a href="#looking-ahead-to-2027" class="block text-lg font-semibold text-purple-900 dark:text-purple-200 hover:text-pink-700 dark:hover:text-pink-300 transition-colors duration-200 pl-4 border-l-4 border-transparent hover:border-pink-500 py-1">
+      Looking Ahead to 2027
+    </a>
     <a href="#2026-at-a-glance" class="block text-lg font-semibold text-purple-900 dark:text-purple-200 hover:text-pink-700 dark:hover:text-pink-300 transition-colors duration-200 pl-4 border-l-4 border-transparent hover:border-pink-500 py-1">
       2026 at a Glance
     </a>
@@ -34,7 +37,7 @@ layout: '~/layouts/MarkdownLayout.astro'
     <a href="#finance-committee" class="block text-lg font-semibold text-purple-900 dark:text-purple-200 hover:text-pink-700 dark:hover:text-pink-300 transition-colors duration-200 pl-4 border-l-4 border-transparent hover:border-pink-500 py-1">
       Finance Committee
     </a>
-    <a href="#nominating-governance-committee" class="block text-lg font-semibold text-purple-900 dark:text-purple-200 hover:text-pink-700 dark:hover:text-pink-300 transition-colors duration-200 pl-4 border-l-4 border-transparent hover:border-pink-500 py-1">
+    <a href="#nominating--governance-committee" class="block text-lg font-semibold text-purple-900 dark:text-purple-200 hover:text-pink-700 dark:hover:text-pink-300 transition-colors duration-200 pl-4 border-l-4 border-transparent hover:border-pink-500 py-1">
       Nominating & Governance Committee
     </a>
     <a href="#past-reports" class="block text-lg font-semibold text-purple-900 dark:text-purple-200 hover:text-pink-700 dark:hover:text-pink-300 transition-colors duration-200 pl-4 border-l-4 border-transparent hover:border-pink-500 py-1">
