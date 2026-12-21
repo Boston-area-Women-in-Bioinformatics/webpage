@@ -14,10 +14,68 @@ const link = (href: string, text: string) => `<a href="${href}" class="text-prim
 const faqs = [
   {
     category: 'Membership',
+    id: 'membership-dues',
+    items: [
+      {
+        question: 'What is BWIB membership?',
+        answer:
+          'A paid BWIB membership gives you a say in how the organization is run, including a vote in Board elections and a place at our annual meeting. Members also get the benefits listed below. You can still be part of our community for free.',
+      },
+      {
+        question: 'How much does it cost?',
+        answer: '$50 a year for students and postdocs, and $100 a year for professionals.',
+      },
+      {
+        question: 'Who counts as a student?',
+        answer:
+          'Undergraduate and graduate students, postdoctoral associates and postdoctoral fellows can sign up at the student rate. Please register with your university or institution email address.',
+      },
+      {
+        question: 'When can I sign up, and how?',
+        answer: `Sign up anytime on our ${link('https://luma.com/bwib', 'Luma calendar')}. Choose the Student or Professional membership. Questions? Email ${link('mailto:membership@boston-wib.org', 'membership@boston-wib.org')}.`,
+      },
+      {
+        question: 'Does my membership run for the calendar year?',
+        answer: 'No. Your membership lasts 12 months from the day you join.',
+      },
+      {
+        question: 'Can I get a refund?',
+        answer: 'Membership dues are non-refundable.',
+      },
+      {
+        question: 'Are my dues tax-deductible?',
+        answer: 'All or some of your dues may be tax-deductible. Please check with your tax professional.',
+      },
+      {
+        question: 'What are the benefits of membership?',
+        answer:
+          'Early registration for our three flagship events, discounted registration for paid events, full access to our Slack channels, and a place at our annual meeting.',
+      },
+      {
+        question: 'What stays free for everyone?',
+        answer: `Our ${link('/newsletter', 'newsletter')}, our Byte and Bite lunches, and the #general channel on Slack.`,
+      },
+      {
+        question: 'Do volunteers keep access to their committee Slack channels?',
+        answer:
+          'Yes. Committee and working channels are based on your volunteer role, not on whether you have paid dues.',
+      },
+      {
+        question: 'Who can vote in BWIB elections?',
+        answer: 'Every dues-paying member.',
+      },
+      {
+        question: 'Can I run for the Board or join a committee without paying?',
+        answer: `Yes. Board and committee roles are open to volunteers. See our ${link('/about/committees', 'Committees page')} to get involved.`,
+      },
+    ],
+  },
+  {
+    category: 'Joining the Community',
     items: [
       {
         question: 'How do I join?',
-        answer: `There is no formal membership process. You can start by signing up for our ${link('/newsletter', 'newsletter')}, joining our ${link(SLACK_INVITE_URL, 'Slack workspace')}, and following us on social media. Attending an event is the best way to get connected.`,
+        answer: `Anyone can join our community for free. You can start by signing up for our ${link('/newsletter', 'newsletter')}, joining our ${link(SLACK_INVITE_URL, 'Slack workspace')}, and following us on social media. Attending an event is the best way to get connected. Starting in 2027, you can also become a paid member. See ${link('#membership-dues', 'Membership')} above.`,
       },
       {
         question: "Can I join if I don't live in Boston?",
@@ -82,7 +140,7 @@ const faqs = [
       {
         question: 'How is BWIB funded?',
         answer:
-          'BWIB is funded through a combination of event sponsorships, corporate partnerships, and individual donations. We are a 501(c)(3) nonprofit organization and rely on community support to sustain our programming.',
+          'BWIB is funded through a combination of event sponsorships, corporate partnerships, individual donations, and, starting in 2027, membership dues. We are a 501(c)(3) nonprofit organization and rely on community support to sustain our programming.',
       },
       {
         question: 'Is BWIB affiliated with any university or company?',
@@ -108,7 +166,9 @@ const faqs = [
     {
       faqs.map((section) => (
         <section>
-          <h2 class="text-2xl font-bold font-heading text-gray-900 dark:text-white mb-6">{section.category}</h2>
+          <h2 id={section.id} class="text-2xl font-bold font-heading text-gray-900 dark:text-white mb-6 scroll-mt-24">
+            {section.category}
+          </h2>
           <div class="space-y-3">
             {section.items.map((faq) => (
               <details class="group border border-gray-200 dark:border-slate-700 rounded-lg overflow-hidden">
@@ -146,6 +206,9 @@ const faqs = [
         Still have questions? Reach out to us at <a
           href="mailto:communications@boston-wib.org"
           class="text-primary hover:underline">communications@boston-wib.org</a
+        >. For membership questions, email <a
+          href="mailto:membership@boston-wib.org"
+          class="text-primary hover:underline">membership@boston-wib.org</a
         >.
       </p>
     </div>
