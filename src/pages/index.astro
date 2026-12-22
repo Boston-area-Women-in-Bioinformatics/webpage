@@ -26,6 +26,8 @@ const latestPodcast = allLatestPosts.find((p) => p.category?.slug === 'podcast')
 
 const thirtyDaysAgo = new Date();
 thirtyDaysAgo.setDate(thirtyDaysAgo.getDate() - 30);
+// Date 2027 mentorship registration opened; drives the homepage "New" badge for 30 days
+const mentorshipRegistrationOpened = new Date('2026-12-21');
 
 const newsletterDate = latestNewsletter?.publishDate ? new Date(latestNewsletter.publishDate) : new Date(0);
 const podcastDate = latestPodcast?.publishDate ? new Date(latestPodcast.publishDate) : new Date(0);
@@ -94,7 +96,7 @@ const metadata = {
       <Hero2
         title="Career Mentorship Program"
         subtitle="Empowering women in bioinformatics to advance into leadership roles across academia and industry."
-        tagline="2027 Registration Opens Soon!"
+        tagline="2027 Registration Now Open!"
         imageBefore={false}
         imageGap="lg:gap-8"
         padding="py-8 md:py-10 lg:py-0"
@@ -107,10 +109,33 @@ const metadata = {
         <Fragment slot="content">
           <div class="text-center lg:text-left mb-6">
             <p class="text-lg text-gray-700 dark:text-gray-300 mb-4">
-              Building on our inaugural 2026 cohort, the 2027 Career Mentorship Program is coming! We welcome
-              pre-career, early-career, and mid-career mentees, and mid-career and senior leaders as mentors.
-              Registration is expected to open between December 14 and Christmas 2026.
+              Building on our inaugural 2026 cohort, registration for the 2027 Career Mentorship Program is now open! We
+              welcome pre-career, early-career, and mid-career mentees, and mid-career and senior leaders as mentors.
             </p>
+          </div>
+          <div class="flex flex-wrap justify-center lg:justify-start gap-4">
+            <div class="relative">
+              {mentorshipRegistrationOpened >= thirtyDaysAgo && <NewBadge class="absolute -top-4 -left-3 z-10" />}
+              <a
+                href="https://docs.google.com/forms/d/e/1FAIpQLScy7-hNYJ-67xuaFuceVsPyJnc2ZMsKbdkAm-RkO5ojzWUaDQ/viewform"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary"
+              >
+                Register as Mentee
+              </a>
+            </div>
+            <div class="relative">
+              {mentorshipRegistrationOpened >= thirtyDaysAgo && <NewBadge class="absolute -top-4 -left-3 z-10" />}
+              <a
+                href="https://docs.google.com/forms/d/e/1FAIpQLSfAGtkssC7aE_3eU6MAuXdLKY3xEApdziFv-Xu5Svktk4ZMOw/viewform"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-secondary"
+              >
+                Register as Mentor
+              </a>
+            </div>
           </div>
           <div class="mt-6 text-center lg:text-left">
             <a
