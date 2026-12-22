@@ -23,16 +23,16 @@ export const headerData = {
           href: getPermalink('/about'),
         },
         {
-          text: '2025 Annual Report',
-          href: getPermalink('/about/annual-report-2025'),
-        },
-        {
           text: 'Committees',
           href: getPermalink('/about/committees'),
         },
         {
           text: 'FAQ',
           href: getPermalink('/about/faq'),
+        },
+        {
+          text: '2026 Annual Report',
+          href: getPermalink('/about/annual-report-2026'),
         },
       ],
     },
@@ -72,10 +72,6 @@ export const headerData = {
         {
           text: 'Upcoming Events',
           href: getPermalink('/events'),
-        },
-        {
-          text: 'Fall Fundraiser 2026',
-          href: getPermalink('/events/fall-fundraiser-2026'),
         },
         //{
         //  text: 'Cambridge Science Carnival 2025',

@@ -1,11 +1,18 @@
 ---
 /**
  * NewBadge Component
- * Displays a "New" pill badge, typically positioned absolute at -top-2 -left-2 on a relative parent.
+ * Displays a "New" pill badge, positioned absolute at -top-2 -left-2 on a relative parent by default.
+ * Pass `class` to override that position, e.g. inside an overflow-hidden container (the blog
+ * carousel), where hanging off the corner would get clipped.
  */
+export interface Props {
+  class?: string;
+}
+
+const { class: className = 'absolute -top-2 -left-2 z-10' } = Astro.props;
 ---
 
-<span class="absolute -top-2 -left-2 z-10">
+<span class={className}>
   <span
     class="absolute inset-0 rounded-full dark:animate-ping bg-green-500 dark:bg-green-500 opacity-75"
     style="animation-duration: 2s;"></span>

@@ -11,7 +11,22 @@ Apply these when writing or revising section content:
 
 - **After adding any Tailwind class not already used elsewhere in the codebase** (arbitrary values like `bg-[#6d28d9]` or `scroll-mt-[80px]` are the common case), run `npm run build:css` before checking your work in the browser. This site precompiles Tailwind into a static `public/tailwind-built.css` rather than compiling it live (Local Norm 22 in `AGENTS.md`), so a first-time class has no visual effect — not even after a hard refresh — until that rebuild runs.
 
-- **Table of contents**: links use `#anchor-id`; each `##` section gets `<div id="..." class="scroll-mt-[80px]"></div>` immediately **before** the heading (not after). Anchor scrolling puts the anchor element at the top of the viewport — if the div comes after the heading, clicking the TOC link scrolls the heading itself out of view above the fold. The `scroll-mt-[80px]` class is required too: the site's sticky header covers the top of the viewport, and headings elsewhere get scroll offset via `prose-headings:scroll-mt-[80px]` on the prose wrapper, but that Tailwind Typography modifier only targets actual heading elements — since the anchor is a plain `<div>`, not a heading, it needs the same offset applied directly or the target lands underneath the header. Every `##` heading must have a corresponding TOC entry.
+- **Table of contents**: render it with the `<TableOfContents />` component (`~/components/newsletter/TableOfContents.astro`), not hand-written HTML — this keeps the `.mdx` source readable instead of ~50 lines of repeated `<li><a>` markup. Import it once near the top of the body and pass one `{ href, label }` entry per `##` section, in the order the sections appear:
+
+  ```mdx
+  import TableOfContents from '~/components/newsletter/TableOfContents.astro';
+
+  <TableOfContents
+    items={[
+      { href: '#fall-fundraiser', label: 'Fall Fundraiser: REGISTRATION OPEN' },
+      { href: '#get-involved', label: 'Get Involved' },
+    ]}
+  />
+  ```
+
+  It renders the "Here's what's inside this month" styled box (`border-l-4 border-primary bg-blue-50 dark:bg-slate-800`) — pass a `title` prop only if an issue needs different heading text than the default. `.mdx`-only (component import), so this doesn't apply to legacy `.md` issues (001–007), which keep the plain markdown bullet-list TOC.
+
+  Independently of how the TOC box itself is rendered, each `##` section still needs its own anchor target: `<div id="..." class="scroll-mt-[80px]"></div>` immediately **before** the heading (not after). Anchor scrolling puts the anchor element at the top of the viewport — if the div comes after the heading, clicking the TOC link scrolls the heading itself out of view above the fold. The `scroll-mt-[80px]` class is required too: the site's sticky header covers the top of the viewport, and headings elsewhere get scroll offset via `prose-headings:scroll-mt-[80px]` on the prose wrapper, but that Tailwind Typography modifier only targets actual heading elements — since the anchor is a plain `<div>`, not a heading, it needs the same offset applied directly or the target lands underneath the header. Every `##` heading must have a corresponding TOC entry.
 - **UTM tags**: internal `boston-wib.org` links get `?utm_source=newsletter&utm_medium=email&utm_campaign=<campaign>`. Ask the developer for the `utm_campaign` value before writing links. Naming conventions:
   - Lowercase, hyphens only (no spaces or underscores)
   - Pick a name that describes the initiative and keep it consistent across every channel so GA can aggregate across sources
@@ -44,6 +59,88 @@ Apply these when writing or revising section content:
   >
   ```
 
+**Callout boxes** — for a short highlighted note, a sponsor/tier list, or a closing CTA, render one of the three components below rather than hand-writing raw `<div>`/`<p>`/`<a>` HTML in the `.mdx` body.
+
+> **Why components, not raw HTML** — MDX's markdown parser (remark) decides paragraph boundaries by line position, not by JSX tag nesting. A hand-written block like `<div><p>text <a>link</a> more text</p></div>`, when its children span multiple lines, gets its text silently re-parented into stray sibling `<p>` tags (sometimes empty ones) instead of staying inside the `<p>` you wrote — this drops the class you put on that `<p>`, breaks inline flow (a link can end up outside the sentence entirely), and doesn't error at build time, so it's easy to ship. This bit an earlier draft of issue 010's Student Perk/Sponsor Tier boxes: `astro build` succeeded, but the built HTML had unstyled empty `<p>` tags. Passing content through a component **prop** (a string or a data array, as below) sidesteps this — remark never touches prop values, only literal JSX children — which is also why `<TableOfContents />` above never hit this problem. Never hand-roll one of these three patterns as inline `.mdx` HTML; add a prop to the component instead if it needs to support something new.
+
+All three live in `src/components/newsletter/` and use pastel tints (`bg-*-50` light / `dark:bg-slate-800` dark), never a solid brand-color fill — see `COLOR_PALETTE.md`'s rule that the four brand colors are text/border/icon colors, not section backgrounds.
+
+- **`<HighlightBox />`** (`HighlightBox.astro`) — a short highlighted note (e.g. a student discount, a deadline reminder): `border-l-4` accent bar + pastel fill. `tone="warm"` (`border-accent-warm bg-orange-50`, default) for a perk/discount, `tone="primary"` (`border-primary bg-blue-50`) for a neutral heads-up. `html` is a raw HTML string (may include an `<a>`), rendered via `set:html` — write it as a JS template literal (backticks) so plain double quotes can be used for the nested HTML attributes.
+
+  ```mdx
+  import HighlightBox from '~/components/newsletter/HighlightBox.astro';
+
+  <HighlightBox
+    tone="warm"
+    html={`<strong>Student perk:</strong> the first 25 student registrants get a FREE ticket to the <a href="https://boston-wib.org/events/womens-healthx-december-2026?utm_source=newsletter&utm_medium=email&utm_campaign=fall-fundraiser-2026" class="font-semibold text-primary dark:text-blue-300">Women's HealthX Conference</a> this December ($99 value).`}
+  />
+  ```
+
+- **`<SponsorTierList />`** (`SponsorTierList.astro`) — a `bg-slate-50 dark:bg-slate-800` box containing a table, one row per tier. Tier labels reuse the site's existing tier-color pattern from `Sponsors.astro` (`!text-{gold,silver,bronze}` plus a text-shadow inline style for contrast on light backgrounds) rather than inventing new tier colors. Pass `tiers` as structured data — the component joins each tier's sponsors with `, ` and a trailing `, and ` itself, so don't include separators in the sponsor names.
+
+  ```mdx
+  import SponsorTierList from '~/components/newsletter/SponsorTierList.astro';
+
+  <SponsorTierList
+    tiers={[
+      {
+        tier: 'gold',
+        label: 'Gold',
+        sponsors: [
+          { name: 'Sponsor Name', url: 'https://example.com/' },
+        ],
+      },
+    ]}
+  />
+  ```
+
+- **`<CTABox />`** (`CTABox.astro`) — a closing CTA box (e.g. Get Involved): bordered pastel box, centered text, ending in a `btn-primary` button. Use for a boilerplate section that ends in a single clear action rather than leaving it as bare paragraphs. `html` is a template-literal string (same reasoning as `HighlightBox`); `buttonHref`/`buttonLabel` render the button.
+
+  ```mdx
+  import CTABox from '~/components/newsletter/CTABox.astro';
+
+  <CTABox
+    html={`Message text with an inline <a href="https://example.com/" class="text-primary hover:underline dark:text-blue-300">link</a> if needed.`}
+    buttonHref="https://boston-wib.org/about/committees?utm_source=newsletter&utm_medium=email&utm_campaign=resource-page"
+    buttonLabel="Call to Action"
+  />
+  ```
+
+**Open roles / volunteer recruitment section:** render it with `<OpenRoles />` (`~/components/newsletter/OpenRoles.astro`) instead of one `###` section per committee with long bullet lists — readers skim a grid of committee cards rather than wading through every description. Pass `committees` as structured data: `name`, `href` (committee page, `utm_campaign=resource-page`), a one-sentence `pitch`, `roles` (`{ title, count?, detail?, lead?, time? }` — keep `detail` to one short line; `lead: true` adds a "Lead" badge for co-chair seats; `time` is a rough time-commitment tag like `'~1–2 hrs/mo'` — give ranges, not exact hours, and say in the intro that estimates are approximate), an optional `note`, and an optional `contact` (`{ label, href }`). A committee with more than 4 roles automatically spans the full width with a two-column role list; set `wide: true` on a committee to force that layout for a shorter one (`wide: false` opts out). List committees with leadership openings first.
+
+```mdx
+import OpenRoles from '~/components/newsletter/OpenRoles.astro';
+
+<OpenRoles
+  committees={[
+    {
+      name: 'Podcast',
+      href: 'https://boston-wib.org/about/committees/podcast?utm_source=newsletter&utm_medium=email&utm_campaign=resource-page',
+      pitch: 'Produce Coffee with CompBio.',
+      roles: [{ title: 'Co-chairs', count: '2', lead: true }, { title: 'Production Manager', detail: 'Edit and publish episodes.' }],
+      contact: { label: 'Email the co-chairs', href: 'mailto:podcast@boston-wib.org' },
+    },
+  ]}
+/>
+```
+
+**Blog Bytes section (`## Blog Bytes`):** (also used for the Women+ Leader Spotlight intro, with `emailImageWidth={200}` for the square headshot) render each post as a `<BlogCard />` (`~/components/newsletter/BlogCard.astro`), not a hand-written image + text flex block with a separate button below it. The card replaces the per-post `###` heading (its title is rendered as an `<h3>` inside the card). Cover image on the left (on top on mobile) is cropped with `object-cover` to the card's height, so a short blurb doesn't leave empty space beside a small image. `eyebrow` (optional) is the series/category line, e.g. `'Beyond the Pipeline · Part 1'`. `html` is a template-literal string (same reasoning as `HighlightBox`). Posts in a series with its own campaign use that campaign's `utm_campaign` (e.g. `beyond-the-pipeline`, `women-leader-spotlight`) instead of `newsletter-NNN`.
+
+```mdx
+import BlogCard from '~/components/newsletter/BlogCard.astro';
+
+<BlogCard
+  href="https://boston-wib.org/blog/deepdive/my-post?utm_source=newsletter&utm_medium=email&utm_campaign=newsletter-012"
+  image="/blog_images/my-post.png"
+  imageAlt="Cover art for My Post"
+  eyebrow="Deep Dive"
+  title="My Post"
+  author="Author Name"
+  authorUrl="https://www.linkedin.com/in/author/"
+  html={`One-paragraph blurb, may include an <a href="https://example.com/" class="text-primary hover:underline dark:text-blue-300">link</a>.`}
+/>
+```
+
 **Upcoming Events section (`## Events on the Horizon`):**
 
 - Each event is a `###` heading (never `##`)
@@ -72,13 +169,21 @@ Apply these when writing or revising section content:
 Event description paragraph.
 ```
 
+## Finding Source Content
+
+When a section needs real content pulled from the site rather than invented, use these locations:
+
+- **Upcoming events**: `src/content/meetups/<year>/<YYYYMMDD>*.md` — the leading `<YYYYMMDD>` in the filename is the event date. Filter to files dated after this issue's `publishDate` to find events still upcoming at send time; frontmatter (`title`, `dateTime`, `endDate`, `location`, `url`, `partnerEvent`, `partnerOrganization`, `slug`) has everything needed for the event table or Partner Events entry (partner events are the ones with `partnerEvent: true`).
+- **Latest podcast episode**: `src/content/post/coffeewithcompbio/` — the most recently dated file (filename prefix `YYYYMMDD`) is the latest episode; its frontmatter (`title`, `excerpt`, `slug`) and body give the description and Spotify/Apple links for the podcast section.
+- **A specific blog post**: if the user names a file directly (e.g. `src/content/post/20260821_post_Isha.mdx`), read that file's frontmatter (`title`, `slug`, `authors`, `image`) and body for the Blog Spotlight section instead of searching.
+
 ## Step 1 — Identify the File
 
 If not already clear from context, ask which issue (e.g. by issue number) is being edited.
 
 ## Step 2 — Write or Revise Section Content
 
-Apply the conventions above to any section the user wants written or changed. Do not touch the three boilerplate closing sections (`Get Involved`, `Executive Board`, `Social Media`) unless the user explicitly mentions a Slack invite update or other adjustment to `Get Involved`/`Social Media`.
+Apply the conventions above to any section the user wants written or changed. Do not touch the four boilerplate closing sections (`Get Involved`, `Don't Lose Us in Spam`, `Executive Board`, `Social Media`) unless the user explicitly mentions a Slack invite update or other adjustment to `Get Involved`/`Social Media`.
 
 **Executive Board is special** — in `.mdx` issues (008+), it renders live via `<ExecutiveBoard />` (`~/components/newsletter/ExecutiveBoard.astro`), which sources the current board directly from `exec` in `src/config/components/team.js`. It never needs manual edits — a board change is fixed by updating `team.js`, not the newsletter. Never replace it with a static image, and never add `<ExecutiveBoard />` to a plain `.md` issue (component imports only work in `.mdx` — see the `add-newsletter` command for why). Older issues (001–007) are `.md` and still use the static image; leave them as-is unless asked to migrate one.
 
@@ -87,7 +192,7 @@ Apply the conventions above to any section the user wants written or changed. Do
 Before finalizing, confirm:
 
 - Every `##` heading has a matching TOC entry, and every TOC entry points to a heading that exists
-- The three boilerplate sections are present, in order, at the end of the file, and listed in the TOC (`Get Involved` and `Social Media` verbatim; `Executive Board` as the `import ExecutiveBoard ...` + `<ExecutiveBoard />` component usage for `.mdx` issues, or the static image for legacy `.md` issues)
+- The four boilerplate sections are present, in order, at the end of the file, and listed in the TOC (`Get Involved` as the `<CTABox>`, `Don't Lose Us in Spam` inside `<WebOnly>` with `webOnly: true` on its TOC entry, and `Social Media`, all verbatim from the `add-newsletter` command; `Executive Board` as the `import ExecutiveBoard ...` + `<ExecutiveBoard />` component usage for `.mdx` issues, or the static image for legacy `.md` issues)
 - Every internal `boston-wib.org` link has the correct `utm_campaign` for this issue
 
 ## Step 4 — Freeze the Executive Board Snapshot (`.mdx` issues only, final step before sending)
@@ -112,6 +217,20 @@ Only do this once, right when the issue is truly ready to publish/send — not o
 
    <ExecutiveBoard members={execBoardSnapshot} />
    ```
+
+## Step 4b — Build the Email Version
+
+The issue is also sent by email (pasted into Gmail). The email is built from the same `.mdx` — see Local Norm 27 in `AGENTS.md`:
+
+```bash
+npm run email -- {issue}
+```
+
+- Check the script's warnings: images not live yet (the issue must be merged and deployed before sending, since images load from boston-wib.org) and the ~102 KB Gmail clipping limit. When images aren't live yet, the preview it opens uses local images (yellow banner) — fine for reviewing, but never copy from it; paste from the clipboard the script set.
+- For a pre-merge test send, pass the PR's Netlify deploy preview: `npm run email -- {issue} --site <deploy preview URL>`, paste into Gmail, and send it to yourself. Rebuild without `--site` before the real send.
+- Sections that make no sense in the email (e.g. "Don't Lose Us in Spam" — anyone reading the email already got past spam) go inside `<WebOnly>` (`import WebOnly from '~/components/newsletter/WebOnly.astro';`, blank line after the opening tag and before the closing tag), with `webOnly: true` on that section's TOC entry.
+- For a `<BlogCard />` with a square/portrait image (e.g. a headshot), pass `emailImageWidth={200}` so it doesn't render 600px tall in the email.
+- Never hand-write email-specific HTML in the issue; if something renders badly in the email, fix the component's email branch or the email page's `<style>` block.
 
 ## Step 5 — Run Prettier
 

@@ -18,15 +18,23 @@ const { Content } = await render(meeting);
   frontmatter={meeting.data}
   date={meeting.data.dateTime}
   endDate={meeting.data.endDate}
+  allDay={meeting.data.allDay}
   location={meeting.data.location}
+  locationUrl={meeting.data.locationUrl}
   imgsrc={meeting.data.image.src}
+  imgDarkSrc={meeting.data.image.darkSrc}
   imgalt={meeting.data.image.alt}
+  posterImage={meeting.data.posterImage}
   url={meeting.data.url}
+  urlButtonLabel={meeting.data['url-button-label']}
   data_luma_event_id={meeting.data.data_luma_event_id}
   cost={meeting.data.cost}
   partnerEvent={meeting.data.partnerEvent}
   partnerOrganization={meeting.data.partnerOrganization}
   slug={meeting.data.slug ?? meeting.id}
+  series={meeting.data.series}
+  seriesPart={meeting.data.seriesPart}
+  seriesTotal={meeting.data.seriesTotal}
 >
   <Content />
 </EventLayout>

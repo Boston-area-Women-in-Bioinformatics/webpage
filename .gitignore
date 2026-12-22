@@ -2,6 +2,7 @@
 dist/
 .output/
 public/tailwind-built.css
+newsletter-email/
 
 # dependencies
 node_modules/
@@ -22,6 +23,7 @@ pnpm-debug.log*
 
 # R session history
 .Rhistory
+config/components/.Rhistory
 
 pnpm-lock.yaml
 

@@ -41,7 +41,7 @@ Ask the user for the following. Collect all required fields before proceeding. U
 **Required:**
 
 - `title` — name of the event
-- `dateTime` — start date and time in New York time, format `YYYY-MM-DDTHH:mm` (e.g. `2026-09-15T18:00`). No timezone offset — it is applied automatically.
+- `dateTime` — start date and time in New York time, format `YYYY-MM-DDTHH:mm` (e.g. `2026-09-15T18:00`). No timezone offset — it is applied automatically. If times aren't known, use `YYYY-MM-DD` alone: the event is treated as all-day and shows dates only.
 - `location` — one or more address lines (e.g. `["123 Main St", "Boston, MA"]`)
 - `image.src` — path to the event image: a photo of the event goes in `public/photos/{YYYY}/` matching the event's year (e.g. `/photos/2026/my-event.jpg`); a sponsor/partner organization's logo goes in `public/sponsors/` instead (e.g. `/sponsors/acme-logo.png`)
 - `image.alt` — alt text describing the image's _purpose_, not its appearance. Do not include the words "image" or "photo".
@@ -49,9 +49,11 @@ Ask the user for the following. Collect all required fields before proceeding. U
 
 **Optional (ask if not provided; omit from file if not provided):**
 
-- `endDate` — end date and time, same format as `dateTime`. Required if the event spans multiple days or the end time should display.
+- `endDate` — end date and time, same format as `dateTime`. Required if the event spans multiple days or the end time should display. A date-only `endDate` counts as the end of that day.
+- `locationUrl` — link for the address (e.g. a venue or directions page). When set, the address renders as a link with a map-pin icon on the event page, `/events` cards, and the homepage hero (the past-events archive keeps it as plain text).
 - `url` — registration or event link (e.g. a Lu.ma URL). **Do not manually add UTM parameters to this URL** — the `Signup.astro` component automatically appends `utm_source=boston-wib&utm_medium=event-page&utm_campaign=<slug>` using the event's slug at build time.
 - `data_luma_event_id` — Lu.ma event ID for embedding a registration button
+- `posterImage` — `{ src, alt }`, a poster/flyer for the event's own page: it replaces `image` there; listing cards keep using `image`. Put it in `public/photos/{YYYY}/`. Since a flyer is mostly text, its `alt` should repeat the flyer's key details.
 - `imgpos` — Tailwind object-position class. Defaults to `object-top object-cover`. Common options: `object-center object-cover`, `object-bottom object-cover`, `object-contain`.
 - `cost` — ticket price in dollars as a number (omit for free events)
 - `partnerEvent` — `true` if hosted by a partner org rather than BWIB directly. Defaults to `false`.
@@ -60,6 +62,11 @@ Ask the user for the following. Collect all required fields before proceeding. U
   - Events that occur once a year: `fall-fundraiser-2026`
   - Events that occur multiple times a year: `byte-and-bite-may-2026`
   - Omit to use the filename instead.
+- `series` / `seriesPart` / `seriesTotal` — for a multi-part series (e.g. a 4-part workshop), set all three together: `series` is the shared name shown on every part, `seriesPart` is this event's position, `seriesTotal` is the number of parts. Renders as "Part `seriesPart` of `seriesTotal`" on the event page and as "(Part `seriesPart` of `seriesTotal`)" next to the title on `/events` listing cards. All three fields must be set together (the schema rejects a partial set) and `seriesPart` must be ≤ `seriesTotal`. There's no shared series collection or auto-numbering — each part is its own independent event file with these three fields set explicitly, so ask the user for each part's own date/time/location/etc. individually.
+- `hideFromHomepageHero` — set `true` if this event already has its own dedicated homepage promo section (as the October 2026 Return to Work Panel had) so it isn't also featured as the "next event" in the homepage hero. Defaults to `false`. Doesn't affect the `/events` page, the individual event page, or the past-events archive.
+- `detailsUrl` — overrides the link target used by listing cards' "MORE INFO"/"Learn More" buttons, which otherwise point at the event's own `/events/{slug}` page. Use this when a richer, hand-built page already exists for the event elsewhere (e.g. a custom `.astro` page) and this collection entry exists mainly so the event still appears in the past-events archive once it's over.
+
+**Creating multiple parts of a series at once:** if the user asks for several events that are part of the same series (e.g. "make 4 events part of a series"), gather the shared `title` and `series` name once, then ask for each part's own `dateTime` (and any other per-part details that differ, like `location`) individually — don't assume every part shares the same date/location. Create one file per part, each with the same `title`/`series`, `seriesTotal` set to the total count, and `seriesPart` set to that file's position (1, 2, 3, …).
 
 ## Step 2 — Determine File Path
 
@@ -82,15 +89,22 @@ image:
 location:
   - '...'
   - '...'
+locationUrl: 'https://...'
 url: 'https://...'
 data_luma_event_id: '...'
 imgpos: 'object-top object-cover'
+posterImage:
+  src: '/photos/{YYYY}/...'
+  alt: '...'
 tags:
   - '...'
 partnerEvent: false
 partnerOrganization: '...'
 cost: 10
 slug: 'event-name-month-year'
+series: 'Series Name'
+seriesPart: 1
+seriesTotal: 4
 ---
 MARKDOWN BODY (event description goes here)
 ```

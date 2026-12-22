@@ -162,25 +162,32 @@ The markdown file should follow a specific format. In between the top two `---` 
 **Required fields:**
 
 - `title`: name of the event
-- `dateTime`: start date and time of the event in New York time. Use `YYYY-MM-DDTHH:mm` (e.g., `2026-09-15T18:00`). The timezone is applied automatically — no offset needed.
+- `dateTime`: start date and time of the event in New York time. Use `YYYY-MM-DDTHH:mm` (e.g., `2026-09-15T18:00`). The timezone is applied automatically — no offset needed. If the times aren't known, use just the date, `YYYY-MM-DD`: the event then shows dates only, everywhere.
 - `location`: list of location strings (e.g., `["123 Main St", "Boston, MA"]`)
+- `locationUrl` (optional): link for the address, e.g. a venue or directions page. The address shows as a link with a map-pin icon on the event page, `/events` cards, and the homepage hero.
 - `image`: object with two fields:
   - `src`: path to the image (e.g., `/photos/my-event.jpg`)
   - `alt`: alt text for the image — describe the purpose, not the appearance. Do not include the words "image" or "photo".
+  - `darkSrc` (optional): a dark-mode version of the image, shown instead of `src` when the site is in dark mode. Use it for logos with white or light text: make `src` a transparent PNG with dark text and `darkSrc` the same logo with white text. It works on the listing cards, the homepage, the archive and the event's own page.
 - `tags`: list of tags (not currently displayed, but required — can be an empty list `[]`)
 
 **Optional fields:**
 
-- `endDate`: end date and time of the event, in the same `YYYY-MM-DDTHH:mm` format as `dateTime`. Required if the event spans multiple days or you want the end time to display.
+- `endDate`: end date and time of the event, in the same `YYYY-MM-DDTHH:mm` format as `dateTime`. Required if the event spans multiple days or you want the end time to display. A date-only `endDate` (`YYYY-MM-DD`) counts as the end of that day, so the event stays upcoming (with its Sign Up button) through its last day.
 - `url`: registration or event link (e.g., a Lu.ma URL)
+- `url-button-label`: overrides the registration button's text (defaults to "Sign Up"). Use this for events where `url` isn't a registration link (e.g., `'Learn More'` for a link to a partner org's event page).
 - `data_luma_event_id`: Lu.ma event ID, used to embed a registration button
 - `imgpos`: controls which part of the image is visible on the events listing page. Defaults to `object-top object-cover`. See [Tailwind object-position](https://tailwindcss.com/docs/object-position) for options.
+- `posterImage` (optional): a poster or flyer for the event's own page. When set, it replaces `image` there and shows full width below the event details; listing cards (/events, homepage, archive) keep using `image`. Same shape as `image` (`src` and `alt`). Because a flyer is mostly text, its `alt` should repeat the flyer's key details (date, place, who can join).
 - `cost`: ticket price in dollars as a number (e.g., `10`). Omit for free events.
 - `partnerEvent`: set to `true` if this event is hosted by a partner organization rather than BWIB directly. Defaults to `false`.
 - `partnerOrganization`: name of the partner organization hosting the event (only used when `partnerEvent: true`)
 - `slug`: a human-readable URL identifier for the event page (e.g., `byte-and-bite-may-2026`). If omitted, the filename is used instead. Use lowercase words separated by hyphens. Follow these conventions:
   - For events that occur once a year, include the year: `fall-fundraiser-2026`
   - For events that occur multiple times a year (at most once a month), include the month and year: `byte-and-bite-may-2026`
+- `series` / `seriesPart` / `seriesTotal`: for a multi-part series (e.g. a 4-part workshop), create one event file per part and set all three fields on each: `series` is the name shared by every part, `seriesPart` is that part's position, `seriesTotal` is the total number of parts. Must be set together (all three or none), and `seriesPart` must be less than or equal to `seriesTotal`. Renders as "Part `seriesPart` of `seriesTotal`" on the event page and as "(Part `seriesPart` of `seriesTotal`)" next to the title on the `/events` listing.
+- `hideFromHomepageHero`: set to `true` if this event already has its own dedicated homepage promo section (as the October 2026 Return to Work Panel had) so it isn't also featured as the "next event" in the homepage hero widget. Defaults to `false`. Only affects that one widget — the event still shows normally on the `/events` page, its own page, and (once past) the archive.
+- `detailsUrl`: overrides the link used by listing cards' "MORE INFO"/"Learn More" buttons, which otherwise point at the event's own `/events/{slug}` page. Use this when a richer, hand-built page already exists for the event elsewhere on the site and this collection entry exists mainly so the event appears in the past-events archive once it's over (e.g. `detailsUrl: '/events/fall-fundraiser-2026'`, pointing at a custom `.astro` page, while the collection entry itself quietly tracks the event for the archive). Once the custom page is retired, drop `detailsUrl` and give the collection entry's own `slug` the reclaimed URL instead.
 
 #### 3. Add an image
 
@@ -242,7 +249,8 @@ The markdown file should follow a specific format. In between the top two `---` 
 - author information (use one of the following, not both):
   - `author` + `authorUrl`: name and LinkedIn URL of a single author
   - `authors`: list of authors when there are multiple contributors, each with a `name` and optional `url`
-- `category`: category label for the post, e.g., `Deep Dive`, `Quick Take`, `Tutorial`, `Video`, `Podcast`
+- `acknowledgements`: optional list of people to credit at the end of the post (like a paper's acknowledgements), each with a `name`, optional `url` (LinkedIn profile), and `role` (e.g. `Edited`, `Reviewed`). Renders above the tags as "Edited by Jane Doe and Sam Lee · Reviewed by Alex Kim" — people sharing a `role` are grouped together, in the order listed.
+- `category`: category label for the post, e.g., `Deep Dive`, `Quick Take`, `Tutorial`, `Interview`, `Event Reflections`, `Video`, `Podcast`
 - `series`: title of the series this post belongs to (must match the `title` in the corresponding `src/content/series/` file). See [Add a new series](#add-a-new-series).
 - `tags`: list of tags associated with the post, e.g., `bioinformatics`, `career-advice`, `software-engineering`
 - `url`: external URL where the original post lives (used when cross-posting from another site)
@@ -381,6 +389,28 @@ git add src/content/post/{newblog}.md
 #  Commit new changes
 git push -u origin add-newsletter-{issue}
 ```
+
+#### 5. Build the email version
+
+For the email version wrap any section that shouldn't be in the email (e.g. "Don't Lose Us in Spam") in `<WebOnly>` and mark its table-of-contents entry `webOnly: true`.
+
+To send the issue by email (e.g. from Gmail), build an email-ready copy from the same file using `npm`.
+
+To first test, what the email will look like before the PR is merged to main you can run
+
+```
+npm run email -- {newsletter_issue_number} --site https://deploy-preview-{pr_id}--bwib.netlify.app
+```
+
+`pr_id` is the pull-request number. This writes `newsletter-email/issue-{NNN}.html` (gitignored), opens a preview, and on a Mac copies it to the clipboard. To test it, open a new Gmail compose window (not a Gmail layout) and paste. **DO NOT COPY FROM THE PREVIEW. ITS ALREADY ON YOUR CLIPBOARD**.
+
+Once the issue has been merged to main, run:
+
+```
+npm run email -- {issue number}   # e.g. npm run email -- 12
+```
+
+If some images aren't live yet, the preview that opens uses your local images and has a yellow banner. Again, don't copy from that page, paste from the clipboard instead. The copied email loads images from the live site, so merge and deploy the issue before sending; the script lists any image that isn't live yet.
 
 ### Modify Newsletter template
 
@@ -719,7 +749,13 @@ In `src/navigation.ts`, update the fundraiser entry in the Events dropdown to po
 
 #### 5. Handle the old page
 
-Decide whether to delete the old page or keep it as an archive at its existing URL. If deleting: `git rm src/pages/events/fall-fundraiser-2026.astro`.
+Once the old year's event has passed, retire its custom `.astro` page and fold it into the `event` content collection instead of just deleting it outright, so it still shows up in `/events/archive`:
+
+1. If a `src/content/meetups/{year}/{date}_fall-fundraiser-{year}.md` entry doesn't already exist for that year's event (see `detailsUrl` in the frontmatter docs above — it's common to create this entry while the event is still upcoming, pointing `detailsUrl` at the custom page so listing cards keep using the nicer page in the meantime), create one now with the event's real details.
+2. Remove the old custom page from the live site, but keep its source as a template for next year rather than deleting it outright: rename it with a leading underscore, e.g. `git mv src/pages/events/fall-fundraiser-{year}.astro src/pages/events/_fall-fundraiser-{year}.astro`. Astro excludes any file or directory under `src/pages/` whose name starts with `_` from routing entirely, so it no longer builds a page or competes for the URL, but the markup stays in the repo to copy from when building next year's page (Step 2 above).
+3. On the content-collection entry, add `slug: 'fall-fundraiser-{year}'` (reclaiming the page's old URL) and remove `detailsUrl` if it was set.
+
+This keeps the event's URL stable across the swap, gives it a permanent home in the archive, and keeps the old page's design/copy around as a starting point for next year — rather than losing it entirely or leaving a stale custom page live indefinitely.
 
 #### 6. Upload logos
 
