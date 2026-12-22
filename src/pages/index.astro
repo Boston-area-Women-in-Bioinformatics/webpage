@@ -113,36 +113,20 @@ const metadata = {
               welcome pre-career, early-career, and mid-career mentees, and mid-career and senior leaders as mentors.
             </p>
           </div>
-          <div class="flex flex-wrap justify-center lg:justify-start gap-4">
+          <div class="flex justify-center lg:justify-start">
             <div class="relative">
               {mentorshipRegistrationOpened >= thirtyDaysAgo && <NewBadge class="absolute -top-4 -left-3 z-10" />}
-              <a
-                href="https://docs.google.com/forms/d/e/1FAIpQLScy7-hNYJ-67xuaFuceVsPyJnc2ZMsKbdkAm-RkO5ojzWUaDQ/viewform"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn-primary"
-              >
-                Register as Mentee
-              </a>
-            </div>
-            <div class="relative">
-              {mentorshipRegistrationOpened >= thirtyDaysAgo && <NewBadge class="absolute -top-4 -left-3 z-10" />}
-              <a
-                href="https://docs.google.com/forms/d/e/1FAIpQLSfAGtkssC7aE_3eU6MAuXdLKY3xEApdziFv-Xu5Svktk4ZMOw/viewform"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn-secondary"
-              >
-                Register as Mentor
+              <a href={getPermalink('/resources/career-mentorship')} class="btn-primary">
+                Discover more in the 2027 Mentorship Program Portal
               </a>
             </div>
           </div>
           <div class="mt-6 text-center lg:text-left">
             <a
-              href="/resources/career-mentorship"
+              href={getPermalink('/about/committees/career-sponsorship')}
               class="text-primary dark:text-blue-400 hover:underline text-sm font-medium"
             >
-              Learn more about the program →
+              Learn more about the Mentorship Committee →
             </a>
           </div>
         </Fragment>
