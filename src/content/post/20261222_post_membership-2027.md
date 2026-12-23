@@ -3,7 +3,7 @@ publishDate: 2026-12-22
 title: 'Introducing BWIB Membership for 2027'
 draft: false
 slug: 'blog/quicktake/bwib-membership-2027'
-excerpt: 'Starting in January 2027, BWIB is offering annual memberships. Here is what dues pay for, what stays free, and how to join.'
+excerpt: 'Starting in January 2027, BWIB is offering annual memberships: $100/year standard, or $50/year for students and postdocs. There will still be a free tier.'
 image: '/blog_images/membership-2027-watercolor-table.jpg'
 imageAlt: 'A café table set for a group gathering, evoking a BWIB Byte and Bite lunch'
 imageDescription: 'Illustration generated with AI.'
