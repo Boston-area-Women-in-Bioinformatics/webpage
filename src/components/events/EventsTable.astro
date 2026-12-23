@@ -8,6 +8,7 @@ import FormattedDate from '~/components/events/FormattedDate.astro';
 import EventAddress from '~/components/events/EventAddress.astro';
 import EventImage from '~/components/events/EventImage.astro';
 import Button from '~/components/ui/Button.astro';
+import SubmitCallout from '~/components/widgets/SubmitCallout.astro';
 import Card from '~/components/ui/Card.astro';
 //import { Icon } from 'astro-icon/components';
 
@@ -33,6 +34,8 @@ const past_events = all_past_events.slice(0, 3);
 const bwib_events = future_events.filter((e) => !e.data.partnerEvent);
 const partner_future_events = future_events.filter((e) => e.data.partnerEvent);
 const hasBwibEvents = bwib_events.length > 0;
+const EVENT_SUBMISSION_FORM_URL =
+  'https://docs.google.com/forms/d/e/1FAIpQLScfcIfq8U-dxU5thavC41BDugozCk7hy4qIyR3w0d2L-INi5g/viewform';
 ---
 
 {
@@ -218,6 +221,17 @@ const hasBwibEvents = bwib_events.length > 0;
     </>
   )
 }
+
+<SubmitCallout
+  class="mb-10"
+  message="Is there an event missing from our list that you'd like to add? Submit it to be promoted on our site."
+  buttonText="Submit an Event"
+  href={EVENT_SUBMISSION_FORM_URL}
+>
+  Questions? Email <a href="mailto:events@boston-wib.org" class="text-primary dark:text-blue-300 hover:underline"
+    >events@boston-wib.org</a
+  >
+</SubmitCallout>
 
 <div class="text-center mb-8">
   <Button variant="secondary" href="/events/archive" text="View Events Archive" />

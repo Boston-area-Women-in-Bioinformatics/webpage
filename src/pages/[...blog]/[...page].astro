@@ -10,6 +10,7 @@ import { blogListRobots, getStaticPathsBlogListAll } from '~/utils/blog';
 import { getPermalink } from '~/utils/permalinks';
 import type { Post } from '~/types';
 import NewBadge from '~/components/ui/NewBadge.astro';
+import SubmitCallout from '~/components/widgets/SubmitCallout.astro';
 
 type SeriesCard = {
   slug: string;
@@ -176,7 +177,7 @@ const metadata = {
             >
               <div class={`${cat.textColor} mb-4`} set:html={cat.icon} />
               <h3 class={`text-xl font-bold mb-2 ${cat.textColor}`}>{cat.label}</h3>
-              <p class="text-sm text-gray-500 dark:text-gray-400 mb-4">{cat.description}</p>
+              <p class="text-base text-gray-500 dark:text-gray-400 mb-4">{cat.description}</p>
               <span class="text-xs font-semibold uppercase tracking-wide bg-gray-200 dark:bg-gray-700 text-gray-500 dark:text-gray-400 px-3 py-1 rounded-full">
                 Coming Soon
               </span>
@@ -191,7 +192,7 @@ const metadata = {
                 set:html={cat.icon}
               />
               <h3 class={`text-xl font-bold mb-2 ${cat.textColor}`}>{cat.label}</h3>
-              <p class="text-sm text-gray-500 dark:text-gray-400">{cat.description}</p>
+              <p class="text-base text-gray-500 dark:text-gray-400">{cat.description}</p>
             </a>
           )
         )
@@ -305,17 +306,17 @@ const metadata = {
       </p>
     </div>
 
-    <p class="text-sm text-muted dark:text-slate-400 text-center max-w-4xl mx-auto mt-12 mb-0">
-      Have content you want to submit? Contact <a
+    <SubmitCallout
+      class="mt-12"
+      message="Have content you want to submit? Fill out our form and we'll be in touch."
+      buttonText="Submit Content"
+      href="https://docs.google.com/forms/d/e/1FAIpQLSdmsqWJ7oHRC8kK7NIMgyGuGegNsIY1yVQpMeV8VTHXvsPstA/viewform?usp=header"
+    >
+      Questions? Email <a
         href="mailto:communications@boston-wib.org"
-        class="text-primary hover:underline">communications@boston-wib.org</a
-      > and fill out our <a
-        href="https://docs.google.com/forms/d/e/1FAIpQLSdmsqWJ7oHRC8kK7NIMgyGuGegNsIY1yVQpMeV8VTHXvsPstA/viewform?usp=header"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="text-primary hover:underline">Google Form</a
-      >.
-    </p>
+        class="text-primary dark:text-blue-300 hover:underline">communications@boston-wib.org</a
+      >
+    </SubmitCallout>
   </section>
 </Layout>
 
