@@ -22,13 +22,13 @@ metadata:
   description: 'Boston Women in Bioinformatics is introducing annual membership dues in 2027: $100/year standard, $50/year for students and postdocs, with a free tier and most events open to all.'
 ---
 
-Starting in January 2027, Boston Women in Bioinformatics is offering annual memberships: **$100/year** standard, or **$50/year** for students and postdocs. Dues will help cover the cost of running the organization.
+Starting in January 2027, BWIB will offer annual memberships: **$100/year** (standard) or **$50/year** (students and postdocs). Dues will help cover the cost of running the organization.
 
-There will still be a free tier, and you won't need a paid membership to attend most of our events.
+We will still have a free tier, and you won't need a paid membership to attend most of our events.
 
 ## How we got here
 
-BWIB started out as a casual lunch group where people could meet and support each other. Over the years, it has grown into a community for women in bioinformatics and computational biology in the Boston area and beyond. We now run technical and career development workshops, partner with conference organizers to obtain free and discounted conference registrations and volunteer opportunities for our members, and host scientific events like our Lightning Talks and the Fall Fundraiser.
+Boston Women in Bioinformatics began as an effort to bring more women into the scientific open-source community, mostly over informal lunches. Over the years, it has grown into a community for women in bioinformatics and computational biology in the Boston area and beyond. We now run technical and career development workshops, partner with conference organizers to obtain free and discounted conference registrations and volunteer opportunities for our members, and host scientific events like our Lightning Talks and the Fall Fundraiser.
 
 We are, and will continue to be, a volunteer-run organization. But volunteer hours alone can't pay for venues, food, recording equipment, podcast editing software, or the tools that keep us running, like website hosting and event software.
 
