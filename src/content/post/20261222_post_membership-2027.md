@@ -34,8 +34,6 @@ We are, and will continue to be, a volunteer-run organization. But volunteer hou
 
 Until now, we have paid for these things by finding sponsors one event at a time. That model may work for a single event, but not a growing, thriving organization, and it puts the same few volunteers under pressure to find sponsors again and again.
 
-## Why dues, and why now
-
 In 2025, BWIB became a 501(c)(3) nonprofit. Our status allows us to hold funds for ongoing costs, not just individual events, and enables us to accept tax-deductible donations from individuals and companies. While we will keep working with corporate sponsors and partners, starting in 2027 we will introduce membership dues that will give us a stable base to build on.
 
 Your dues help keep the lights on for the people BWIB exists for: the student at her first Byte and Bite, the postdoc weighing a move to industry, and the scientist coming back after time away. Most of our events will remain open to everyone, and Byte and Bites will stay free for all.
