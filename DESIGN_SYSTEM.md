@@ -129,7 +129,7 @@ Located in [`src/components/widgets/`](src/components/widgets/):
 - **Hero Variants**: `Hero.astro`, `Hero2.astro`, `HeroText.astro`
 - **Features**: `Features.astro`, `Features2.astro`, `Features3.astro`
 - **Content**: `Content.astro`, `Steps.astro`, `Steps2.astro`
-- **CTAs**: `CallToAction.astro`, `Contact.astro`
+- **CTAs**: `CallToAction.astro`, `Contact.astro`, `SubmitCallout.astro` (gray card with a purple `accent` outline and purple button, for "submit something to us" asks: the bottom of `/events` and the `/blog` list; reuse it rather than restyling a new one so these asks look the same site-wide)
 - **Data Display**: `Stats.astro`, `Pricing.astro`, `Testimonials.astro`
 - **Navigation**: `Header.astro`, `Footer.astro`
 
