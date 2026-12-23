@@ -59,6 +59,6 @@ If BWIB has helped you along the way, we hope you'll join as a member and help k
 
 Sign up at [luma.com/bwib](https://luma.com/bwib), or stop by our membership table at the **New Year's Mixer** in January 2027, where we'll answer questions and sign people up.
 
-Questions before then? Email [membership@boston-wib.org](mailto:membership@boston-wib.org).
+Our [membership FAQ](/about/faq) answers the practical questions: who counts as a student, whether dues are refundable, what stays free for everyone, and who can vote in our elections. Still stuck? Email [membership@boston-wib.org](mailto:membership@boston-wib.org).
 
 Thank you for being part of this community.
