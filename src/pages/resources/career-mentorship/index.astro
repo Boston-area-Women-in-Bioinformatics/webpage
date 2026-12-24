@@ -30,10 +30,13 @@ const metadata = {
             <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
             <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
           </span>
-          <span class="text-lg font-bold text-purple-900 dark:text-purple-100">2025-2026 Cohort Matches Are Out!</span>
+          <span class="text-lg font-bold text-purple-900 dark:text-purple-100"
+            >Now Open: 2027 Career Mentorship Program!</span
+          >
         </div>
         <p class="text-purple-800 dark:text-purple-200 text-sm">
-          The mentor-mentee matches have been sent out. Check your email for your match details and next steps!
+          Mentor and mentee registration is now open. <a href="#join" class="font-semibold underline">Register below</a
+          >.
         </p>
       </div>
     </div>
@@ -42,50 +45,61 @@ const metadata = {
   <!-- Program Description -->
   <section class="py-8">
     <div class="container max-w-4xl mx-auto px-4">
-      <div class="prose prose-lg dark:prose-invert max-w-none">
-        <h2 class="text-3xl font-bold mb-6 text-gray-900 dark:text-white">What is the Career Mentorship Program?</h2>
-        <div class="text-muted dark:text-slate-300 mb-6">
-          <p>
-            The Boston Women in Bioinformatics (BWIB) Career Mentorship Program is a new initiative designed to empower
-            women in bioinformatics to advance into leadership roles across academia and industry. This year-long
-            program pairs early- to mid-career professionals with senior mentors who are established leaders in the
-            field.
-          </p>
-          <p>
-            Through regular one-on-one mentorship meetings, mentees will receive personalized career guidance, strategic
-            advice, and advocacy from mentors who understand the challenges and opportunities within bioinformatics.
-            Mentors, in turn, will have the rewarding opportunity to support rising talent, share insights, and
-            strengthen the professional community of women in bioinformatics.
-          </p>
-          <p>
-            The program fosters meaningful, goal-oriented mentorship connections that focus on leadership development,
-            career transitions, networking, and skill building. Our goal is to create a lasting culture of
-            mentorship—where women not only mentor one another but also open doors to new opportunities.
-          </p>
-          <p class="hidden">
-            Applications are open through <strong>December 2025</strong> for both mentors and mentees. The program officially
-            launches in
-            <strong>January 2026</strong>.
-          </p>
-          <p>
-            <b>The 2025-2026 cohort matches have been sent out!</b> Thank you for your incredible support! We are inspired
-            by the high level of interest from aspiring mentees and the deep commitment shown by the BioPharma leaders who
-            have stepped forward as mentors. All participants should check their email for match details and next steps. We
-            can't wait to kick off this journey and make this pilot program a landmark success for Boston Women in Bioinformatics.
-          </p>
+      <p class="text-lg text-center text-muted dark:text-slate-300">
+        A year-long program pairing women in bioinformatics with experienced leaders for regular one-on-one meetings on
+        leadership, career transitions, networking, and skill building. Now in its second year, shaped by feedback from
+        our inaugural 2026 cohort.
+      </p>
+
+      <!-- 2027 mentorship ladder (copied from the 2026 annual report, which stays frozen) -->
+      <figure class="mt-10 rounded-lg border border-gray-200 bg-white p-6 dark:border-slate-600 dark:bg-slate-900">
+        <figcaption class="mb-5 text-center text-lg font-bold text-gray-900 dark:text-slate-100">
+          The 2027 mentorship ladder
+        </figcaption>
+        <div class="mx-auto flex max-w-md flex-col items-center">
+          <div
+            class="w-full rounded-lg border-2 border-blue-500 dark:border-blue-400 bg-blue-50 dark:bg-gray-800 p-4 text-center"
+          >
+            <div class="font-bold text-blue-700 dark:text-blue-300">Senior leaders</div>
+          </div>
+          <div class="flex items-center gap-2 py-1 text-sm text-gray-500 dark:text-slate-400" aria-hidden="true">
+            <span class="text-xl leading-none">&darr;</span><span>mentors</span>
+          </div>
+          <div
+            class="w-full rounded-lg border-2 border-purple-500 dark:border-purple-400 bg-purple-50 dark:bg-gray-800 p-4 text-center"
+          >
+            <div class="font-bold text-purple-700 dark:text-purple-300">Mid-career professionals</div>
+            <div class="mt-1 text-sm text-gray-700 dark:text-slate-300">Sign up as a mentee, a mentor, or both</div>
+          </div>
+          <div class="flex items-center gap-2 py-1 text-sm text-gray-500 dark:text-slate-400" aria-hidden="true">
+            <span class="text-xl leading-none">&darr;</span><span>mentors</span>
+          </div>
+          <div
+            class="relative w-full rounded-lg border-2 border-pink-500 dark:border-pink-400 bg-pink-50 dark:bg-gray-800 p-4 text-center"
+          >
+            <span class="absolute -top-3 right-3 rounded-full bg-pink-600 px-2 py-0.5 text-xs font-bold text-white"
+              >New in 2027</span
+            >
+            <div class="font-bold text-pink-700 dark:text-pink-300">Graduate students &amp; senior undergraduates</div>
+          </div>
         </div>
-      </div>
+        <p class="mt-5 text-center text-sm text-gray-600 dark:text-slate-400">
+          Applications close January 15 &middot; Second cohort starts February 2027
+        </p>
+      </figure>
     </div>
   </section>
 
   <!-- Registration Buttons -->
-  <section class="py-12 bg-gray-50 dark:bg-slate-800 hidden">
+  <section id="join" class="scroll-mt-[80px] py-12 bg-gray-50 dark:bg-slate-800">
     <div class="container max-w-4xl mx-auto px-4">
       <h2 class="text-3xl font-bold mb-8 text-center text-gray-900 dark:text-white">Join the Program</h2>
 
       <div class="grid md:grid-cols-2 gap-8">
         <!-- Sponsee Registration -->
-        <div class="bg-white dark:bg-slate-900 p-8 rounded-lg shadow-lg text-center border-2 border-primary">
+        <div
+          class="flex flex-col items-center bg-white dark:bg-slate-900 p-8 rounded-lg shadow-lg text-center border-2 border-primary"
+        >
           <div class="mb-6">
             <div class="w-20 h-20 mx-auto mb-4 bg-primary rounded-full flex items-center justify-center">
               <svg
@@ -99,21 +113,30 @@ const metadata = {
                 ></path>
               </svg>
             </div>
-            <h3 class="text-2xl font-bold mb-3 text-gray-900 dark:text-white">Seeking Mentorship</h3>
-            <p class="text-muted dark:text-slate-300 mb-6">
-              Ready to advance your career with the support of an experienced mentor? Register as a mentee.
+            <h3 class="text-2xl font-bold mb-1 text-gray-900 dark:text-white">Seeking Mentorship</h3>
+            <p class="text-sm text-muted dark:text-slate-300 mb-4">
+              Students and pre-, early-, and mid-career professionals
             </p>
+            <ul class="inline-block text-left list-disc pl-5 space-y-1 text-muted dark:text-slate-300">
+              <li>Personalized career guidance</li>
+              <li>A broader professional network</li>
+              <li>Advice from leaders who know the field</li>
+            </ul>
           </div>
           <a
-            href="https://givebutter.com/BWIBMentorship-mentee"
-            class="inline-block px-8 py-4 bg-primary text-white font-semibold rounded-lg hover:bg-primary-dark transition-colors duration-200 shadow-md hover:shadow-lg"
+            href="https://docs.google.com/forms/d/e/1FAIpQLScy7-hNYJ-67xuaFuceVsPyJnc2ZMsKbdkAm-RkO5ojzWUaDQ/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-auto inline-block px-8 py-4 bg-primary text-white font-semibold rounded-lg hover:bg-primary-dark transition-colors duration-200 shadow-md hover:shadow-lg"
           >
             Register as Mentee
           </a>
         </div>
 
         <!-- Sponsor Registration -->
-        <div class="bg-white dark:bg-slate-900 p-8 rounded-lg shadow-lg text-center border-2 border-accent">
+        <div
+          class="flex flex-col items-center bg-white dark:bg-slate-900 p-8 rounded-lg shadow-lg text-center border-2 border-accent"
+        >
           <div class="mb-6">
             <div class="w-20 h-20 mx-auto mb-4 bg-accent rounded-full flex items-center justify-center">
               <svg
@@ -131,14 +154,19 @@ const metadata = {
                 ></path>
               </svg>
             </div>
-            <h3 class="text-2xl font-bold mb-3 text-gray-900 dark:text-white">Become a Mentor</h3>
-            <p class="text-muted dark:text-slate-300 mb-6">
-              Share your expertise and guide the next generation of bioinformatics professionals. Register as a mentor.
-            </p>
+            <h3 class="text-2xl font-bold mb-1 text-gray-900 dark:text-white">Becoming a Mentor</h3>
+            <p class="text-sm text-muted dark:text-slate-300 mb-4">Mid-career professionals and senior leaders</p>
+            <ul class="inline-block text-left list-disc pl-5 space-y-1 text-muted dark:text-slate-300">
+              <li>Support rising talent</li>
+              <li>Share what you've learned</li>
+              <li>Help empower the next generation of women in bioinformatics</li>
+            </ul>
           </div>
           <a
-            href="https://givebutter.com/BWIBMentorship-mentor"
-            class="inline-block px-8 py-4 bg-accent text-white font-semibold rounded-lg hover:bg-accent/90 transition-colors duration-200 shadow-md hover:shadow-lg"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSfAGtkssC7aE_3eU6MAuXdLKY3xEApdziFv-Xu5Svktk4ZMOw/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-auto inline-block px-8 py-4 bg-accent text-white font-semibold rounded-lg hover:bg-accent/90 transition-colors duration-200 shadow-md hover:shadow-lg"
           >
             Register as Mentor
           </a>
@@ -148,8 +176,8 @@ const metadata = {
       <div class="mt-8 text-center">
         <p class="text-muted dark:text-slate-300">
           Questions about the program? Contact us at <a
-            href="mailto:communications@boston-wib.org"
-            class="text-primary hover:underline">communications@boston-wib.org</a
+            href="mailto:mentorship@boston-wib.org"
+            class="text-primary hover:underline">mentorship@boston-wib.org</a
           >
         </p>
       </div>
@@ -160,9 +188,7 @@ const metadata = {
   <section class="py-12">
     <div class="container max-w-4xl mx-auto px-4 text-center">
       <h3 class="text-2xl font-bold mb-4 text-gray-900 dark:text-white">Want to Learn More?</h3>
-      <p class="text-lg text-muted dark:text-slate-300 mb-6">
-        Visit our Career Mentorship committee page to learn more about the team behind this program.
-      </p>
+      <p class="text-lg text-muted dark:text-slate-300 mb-6">Meet the committee behind the program.</p>
       <a
         href="/about/committees/career-sponsorship"
         class="inline-block px-6 py-3 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary hover:text-white transition-colors duration-200"

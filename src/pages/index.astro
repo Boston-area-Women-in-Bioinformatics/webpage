@@ -2,7 +2,7 @@
 import Layout from '~/layouts/PageLayout.astro';
 import { SITE } from '~/config/site/config.js';
 import { SLACK_INVITE_URL, LINKEDIN_URL, INSTAGRAM_URL, LUMA_URL } from '~/config/social';
-// import Hero2 from '~/components/widgets/Hero2.astro'; // restore with mentorship section below
+import Hero2 from '~/components/widgets/Hero2.astro';
 import Features2 from '~/components/widgets/Features2.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
 //import eventImg from '~/../public/photos/2025/WIB_10Year_group_photo1.jpg'; // adjust path as needed
@@ -26,6 +26,8 @@ const latestPodcast = allLatestPosts.find((p) => p.category?.slug === 'podcast')
 
 const thirtyDaysAgo = new Date();
 thirtyDaysAgo.setDate(thirtyDaysAgo.getDate() - 30);
+// Date 2027 mentorship registration opened; drives the homepage "New" badge for 30 days
+const mentorshipRegistrationOpened = new Date('2026-12-21');
 
 const newsletterDate = latestNewsletter?.publishDate ? new Date(latestNewsletter.publishDate) : new Date(0);
 const podcastDate = latestPodcast?.publishDate ? new Date(latestPodcast.publishDate) : new Date(0);
@@ -88,14 +90,13 @@ const metadata = {
     </div>
   </section>
 
-  {
-    /* Career Mentorship Program Call to Action — uncomment to restore for next cohort announcement
+  <!-- Career Mentorship Program Call to Action -->
   <section class="py-10 md:py-14 bg-gray-50 dark:bg-slate-800">
     <div class="max-w-7xl mx-auto px-4 md:px-6">
       <Hero2
         title="Career Mentorship Program"
         subtitle="Empowering women in bioinformatics to advance into leadership roles across academia and industry."
-        tagline="2025-2026 Cohort Matches Are Out!"
+        tagline="2027 Registration Now Open!"
         imageBefore={false}
         imageGap="lg:gap-8"
         padding="py-8 md:py-10 lg:py-0"
@@ -108,24 +109,30 @@ const metadata = {
         <Fragment slot="content">
           <div class="text-center lg:text-left mb-6">
             <p class="text-lg text-gray-700 dark:text-gray-300 mb-4">
-              The mentor-mentee matches for our 2025-2026 cohort have been sent out! Check your email for your match
-              details and next steps.
+              Building on our inaugural 2026 cohort, registration for the 2027 Career Mentorship Program is now open! We
+              welcome pre-career, early-career, and mid-career mentees, and mid-career and senior leaders as mentors.
             </p>
+          </div>
+          <div class="flex justify-center lg:justify-start">
+            <div class="relative">
+              {mentorshipRegistrationOpened >= thirtyDaysAgo && <NewBadge class="absolute -top-4 -left-3 z-10" />}
+              <a href={getPermalink('/resources/career-mentorship')} class="btn-primary">
+                Discover more in the 2027 Mentorship Program Portal
+              </a>
+            </div>
           </div>
           <div class="mt-6 text-center lg:text-left">
             <a
-              href="/resources/career-mentorship"
+              href={getPermalink('/about/committees/career-sponsorship')}
               class="text-primary dark:text-blue-400 hover:underline text-sm font-medium"
             >
-              Learn more about the program →
+              Learn more about the Mentorship Committee →
             </a>
           </div>
         </Fragment>
       </Hero2>
     </div>
   </section>
-  */
-  }
 
   <!-- Upcoming Events Section -->
   <section class="py-10 md:py-14 bg-blue-50 dark:bg-blue-950 dark:text-gray-200">

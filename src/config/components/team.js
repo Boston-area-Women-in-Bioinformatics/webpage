@@ -508,6 +508,15 @@ const team = {
         github: 'https://github.com/Alrfooh-Aysheh',
       },
     },
+    // Dedeepya Mullapudi
+    {
+      name: 'Dedeepya Mullapudi',
+      nameLink: 'https://www.linkedin.com/in/dedeepyaurl/',
+      title: 'Career Mentorship Committee',
+      social: {
+        linkedin: 'https://www.linkedin.com/in/dedeepyaurl/',
+      },
+    },
     // Sharvari Narendra
     {
       name: 'Sharvari Narendra',
